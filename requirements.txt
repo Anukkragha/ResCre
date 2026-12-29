@@ -1,0 +1,10 @@
+# Pin versions with `pip freeze > requirements.txt` once the runs work.
+pandas
+numpy
+scikit-learn
+imbalanced-learn
+xgboost
+pyyaml
+pyarrow
+matplotlib
+seaborn

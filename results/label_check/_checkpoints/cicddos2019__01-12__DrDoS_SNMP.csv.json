@@ -1,0 +1,18 @@
+{
+ "file": "cicddos2019/01-12/DrDoS_SNMP.csv",
+ "dataset": "CICDDoS2019",
+ "script_version": "1",
+ "size_bytes": 2172579815,
+ "modified_unix": 1796287066.3029337,
+ "status": "ok",
+ "detail": "",
+ "records": 5161377,
+ "blank_rows": 0,
+ "malformed_rows": 0,
+ "csv_error_rows": 0,
+ "label_counts": {
+  "DrDoS_SNMP": 5159870,
+  "BENIGN": 1507
+ },
+ "seconds": 94.9
+}

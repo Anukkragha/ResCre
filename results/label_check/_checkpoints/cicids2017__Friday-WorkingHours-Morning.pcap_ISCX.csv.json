@@ -1,0 +1,18 @@
+{
+ "file": "cicids2017/Friday-WorkingHours-Morning.pcap_ISCX.csv",
+ "dataset": "CICIDS2017",
+ "script_version": "1",
+ "size_bytes": 58316725,
+ "modified_unix": 1795577826.3587751,
+ "status": "ok",
+ "detail": "",
+ "records": 191033,
+ "blank_rows": 0,
+ "malformed_rows": 0,
+ "csv_error_rows": 0,
+ "label_counts": {
+  "BENIGN": 189067,
+  "Bot": 1966
+ },
+ "seconds": 2.9
+}

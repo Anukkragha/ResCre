@@ -1,0 +1,970 @@
+{
+ "dataset": "CICIDS2017",
+ "file": "cicids2017/Tuesday-WorkingHours.pcap_ISCX.csv",
+ "size_bytes": 135078995,
+ "sha256": "52b8692ae8c7d2ed04671fe2b98335693c0a92c7ab157d8c8b534d6523080851",
+ "bom_found": false,
+ "status": "ok",
+ "failure_detail": "",
+ "header": [
+  " Destination Port",
+  " Flow Duration",
+  " Total Fwd Packets",
+  " Total Backward Packets",
+  "Total Length of Fwd Packets",
+  " Total Length of Bwd Packets",
+  " Fwd Packet Length Max",
+  " Fwd Packet Length Min",
+  " Fwd Packet Length Mean",
+  " Fwd Packet Length Std",
+  "Bwd Packet Length Max",
+  " Bwd Packet Length Min",
+  " Bwd Packet Length Mean",
+  " Bwd Packet Length Std",
+  "Flow Bytes/s",
+  " Flow Packets/s",
+  " Flow IAT Mean",
+  " Flow IAT Std",
+  " Flow IAT Max",
+  " Flow IAT Min",
+  "Fwd IAT Total",
+  " Fwd IAT Mean",
+  " Fwd IAT Std",
+  " Fwd IAT Max",
+  " Fwd IAT Min",
+  "Bwd IAT Total",
+  " Bwd IAT Mean",
+  " Bwd IAT Std",
+  " Bwd IAT Max",
+  " Bwd IAT Min",
+  "Fwd PSH Flags",
+  " Bwd PSH Flags",
+  " Fwd URG Flags",
+  " Bwd URG Flags",
+  " Fwd Header Length",
+  " Bwd Header Length",
+  "Fwd Packets/s",
+  " Bwd Packets/s",
+  " Min Packet Length",
+  " Max Packet Length",
+  " Packet Length Mean",
+  " Packet Length Std",
+  " Packet Length Variance",
+  "FIN Flag Count",
+  " SYN Flag Count",
+  " RST Flag Count",
+  " PSH Flag Count",
+  " ACK Flag Count",
+  " URG Flag Count",
+  " CWE Flag Count",
+  " ECE Flag Count",
+  " Down/Up Ratio",
+  " Average Packet Size",
+  " Avg Fwd Segment Size",
+  " Avg Bwd Segment Size",
+  " Fwd Header Length",
+  "Fwd Avg Bytes/Bulk",
+  " Fwd Avg Packets/Bulk",
+  " Fwd Avg Bulk Rate",
+  " Bwd Avg Bytes/Bulk",
+  " Bwd Avg Packets/Bulk",
+  "Bwd Avg Bulk Rate",
+  "Subflow Fwd Packets",
+  " Subflow Fwd Bytes",
+  " Subflow Bwd Packets",
+  " Subflow Bwd Bytes",
+  "Init_Win_bytes_forward",
+  " Init_Win_bytes_backward",
+  " act_data_pkt_fwd",
+  " min_seg_size_forward",
+  "Active Mean",
+  " Active Std",
+  " Active Max",
+  " Active Min",
+  "Idle Mean",
+  " Idle Std",
+  " Idle Max",
+  " Idle Min",
+  " Label"
+ ],
+ "column_count": 79,
+ "label_column_numbers": [
+  79
+ ],
+ "duplicate_names": [
+  {
+   "kind": "exact duplicate",
+   "name_as_in_header": "' Fwd Header Length'",
+   "column_numbers": [
+    35,
+    56
+   ]
+  }
+ ],
+ "raw_line_count": 445910,
+ "records_after_header": 445909,
+ "parsed_rows": 445909,
+ "malformed_rows": 0,
+ "blank_rows": 0,
+ "rows_counted_in_chunks": 445909,
+ "chunks": 3,
+ "lines_match": true,
+ "chunks_match": true,
+ "label_sum_match": true,
+ "validation_ok": true,
+ "repeated_headers": [],
+ "errors": [],
+ "seconds": 33.9,
+ "column_stats": [
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "88",
+    "389",
+    "49193"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "640",
+    "900",
+    "1205"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "7",
+    "9",
+    "15"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "4",
+    "6",
+    "12"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "440",
+    "600",
+    "2776"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "358",
+    "2944",
+    "2830"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "220",
+    "300",
+    "1388"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0",
+    "48",
+    "44"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "62.85714286",
+    "66.66666667",
+    "396.5714286"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "107.349008",
+    "132.2875656",
+    "677.2746506"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "179",
+    "1472",
+    "1415"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0",
+    "48",
+    "240"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "89.5",
+    "736",
+    "707.5"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "103.3456982",
+    "849.8595962",
+    "816.9506309"
+   ]
+  },
+  {
+   "missing": 201,
+   "inf_pos": 63,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "1246875",
+    "3937777.778",
+    "4652282.158"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 264,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "17187.5",
+    "14444.44444",
+    "9128.630705"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "64",
+    "75",
+    "120.5"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "135.557286",
+    "192.7952282",
+    "236.4333357"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "445",
+    "684",
+    "777"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "1",
+    "2",
+    "0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "640",
+    "900",
+    "1205"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "106.6666667",
+    "112.5",
+    "200.8333333"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "194.3251571",
+    "252.4112291",
+    "397.058392"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "497",
+    "734",
+    "1008"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "538",
+    "766",
+    "927"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "179.3333333",
+    "255.3333333",
+    "309"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "303.6862416",
+    "435.3232515",
+    "491.6472313"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "530",
+    "758",
+    "876"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "4",
+    "3",
+    "1"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0",
+    "1"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "164",
+    "204",
+    "324"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "104",
+    "144",
+    "264"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "10937.5",
+    "10000",
+    "5809.128631"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "6250",
+    "4444.444444",
+    "3319.502075"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0",
+    "48",
+    "44"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "220",
+    "1472",
+    "1415"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "66.5",
+    "253.1428571",
+    "467.1666667"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "99.00183653",
+    "527.4342623",
+    "690.0989169"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "9801.363636",
+    "278186.9011",
+    "476236.5152"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0",
+    "1"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0",
+    "1"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0",
+    "1"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "1",
+    "0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0",
+    "1"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0",
+    "1"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0",
+    "1"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0",
+    "1",
+    "3"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "72.54545455",
+    "272.6153846",
+    "509.6363636"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "62.85714286",
+    "66.66666667",
+    "396.5714286"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "89.5",
+    "736",
+    "707.5"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "164",
+    "204",
+    "324"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "7",
+    "9",
+    "15"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "440",
+    "600",
+    "2776"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "4",
+    "6",
+    "12"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "358",
+    "2944",
+    "2830"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "8192",
+    "0",
+    "253"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "2053",
+    "0",
+    "254"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "2",
+    "8",
+    "0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "20",
+    "32",
+    "0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0",
+    "114131",
+    "22761.33333"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0",
+    "39318.13089",
+    "2273625.292"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0",
+    "114131",
+    "68162"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0",
+    "114131",
+    "57"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0",
+    "9989850",
+    "30000000"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0",
+    "35592.50011",
+    "8154880.571"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0",
+    "9989850",
+    "30000000"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0",
+    "9989850",
+    "29900000"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "BENIGN",
+    "FTP-Patator",
+    "SSH-Patator"
+   ]
+  }
+ ],
+ "label_counts": {
+  "79": {
+   "BENIGN": 432074,
+   "FTP-Patator": 7938,
+   "SSH-Patator": 5897
+  }
+ },
+ "modified_unix": 1795577824.455377,
+ "script_version": "1"
+}

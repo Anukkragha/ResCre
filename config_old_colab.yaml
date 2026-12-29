@@ -1,0 +1,109 @@
+# One place for every setting the notebooks and src/ modules share.
+# TODO values need a decision; record each one in docs/decisions.md.
+# Check exact column and label spellings in your files. They differ between years,
+# and leading spaces in column names are common.
+
+seed: 42
+
+datasets:
+  cicids2017:
+    raw_dir: data/raw/cicids2017     # or your D:\ResCre path; keep one value per dataset
+    label_col: Label
+    benign_label: BENIGN             # check spelling
+  cicids2018:
+    raw_dir: data/raw/cicids2018
+    label_col: Label
+    benign_label: Benign             # 2018 spelling may differ; check
+  cicddos2019:
+    train_dir: data/raw/cicddos2019/01-12   # official training day
+    test_dir: data/raw/cicddos2019/03-11    # official testing day
+    label_col: Label
+    benign_label: BENIGN             # check spelling
+
+labels:
+  # Decided 2026-12-17 (decisions 1, 2 and 12 in docs/decisions.md).
+  # Binary task: DDoS = 1 (positive), benign = 0 (negative).
+  # Labels in excluded_attacks are removed from the binary task only.
+  # Raw files are never changed.
+  scope: binary
+  benign:
+    - BENIGN                         # CICIDS2017 and CICDDoS2019
+    - Benign                         # CICIDS2018
+  positive_ddos:
+    - DDoS                           # CICIDS2017
+    - DDOS attack-HOIC               # CICIDS2018
+    - DDoS attacks-LOIC-HTTP         # CICIDS2018
+    - DDOS attack-LOIC-UDP           # CICIDS2018
+    - DrDoS_DNS                      # CICDDoS2019
+    - DrDoS_LDAP
+    - DrDoS_MSSQL
+    - DrDoS_NetBIOS
+    - DrDoS_NTP
+    - DrDoS_SNMP
+    - DrDoS_SSDP
+    - DrDoS_UDP
+    - Syn
+    - TFTP
+    - UDP
+    - UDP-lag                        # spelling in 01-12
+    - UDPLag                         # spelling in 03-11
+    - WebDDoS
+    - LDAP
+    - MSSQL
+    - NetBIOS
+    - Portmap
+  excluded_attacks:                  # removed from the binary task only
+    - DoS Hulk                       # CICIDS2017
+    - DoS GoldenEye
+    - DoS slowloris
+    - DoS Slowhttptest
+    - Heartbleed
+    - Bot                            # CICIDS2017 and CICIDS2018
+    - FTP-Patator
+    - SSH-Patator
+    - PortScan
+    - Infiltration
+    - "Web Attack \uFFFD Brute Force"  # the dash is already damaged in the raw file
+    - "Web Attack \uFFFD XSS"
+    - "Web Attack \uFFFD Sql Injection"
+    - DoS attacks-Hulk               # CICIDS2018
+    - DoS attacks-SlowHTTPTest
+    - DoS attacks-GoldenEye
+    - DoS attacks-Slowloris
+    - FTP-BruteForce
+    - SSH-Bruteforce
+    - Brute Force -Web
+    - Brute Force -XSS
+    - SQL Injection
+    - Infilteration                  # CICIDS2018 spelling
+  header_copy:                       # repeated header rows; removed in Phase 4 (proposed)
+    - Label
+
+# Names differ by dataset. CICDDoS2019 has leading spaces (' Source IP', ' Timestamp').
+# CICIDS2017 has only Destination Port from this list. Check each file's header before dropping.
+identifier_columns:                  # dropped before modelling (proposed; check exact names)
+  - Flow ID
+  - Source IP
+  - Source Port
+  - Destination IP
+  - Destination Port
+  - Timestamp
+
+sampling:
+  max_rows_per_class: null           # TODO. CICDDoS2019 full data does not fit in Colab RAM
+
+split:
+  test_size: 0.30                    # paper: 70/30
+  stratify: true
+  day_based_test: true               # CICDDoS2019 only: train 01-12, test 03-11
+
+transform:
+  scaler: standard                   # fitted on training data only
+  pca_components: 25                 # CICIDS2017 baseline used 25; also record variance kept
+  smote_target: null                 # TODO. Applied to training data only
+
+models:
+  svm_max_train_rows: null           # TODO. Record the cap you use
+  knn_k: null                        # TODO. The paper does not report k
+  rf_trees: null                     # TODO. The paper does not report this
+  lr_solver: null                    # TODO. The paper does not report this

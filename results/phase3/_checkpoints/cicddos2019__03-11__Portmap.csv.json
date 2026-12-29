@@ -1,0 +1,505 @@
+{
+ "dataset": "CICDDoS2019",
+ "file": "cicddos2019/03-11/Portmap.csv",
+ "script_version": "1",
+ "status": "ok",
+ "failure_detail": "",
+ "size_bytes": 78611080,
+ "modified_unix": 1796288691.2704337,
+ "sha256": "d0148da21f3c645b32b21b59386721eddd497a16e3de4e2950391e575fca2e28",
+ "bom_found": false,
+ "header": [
+  "Unnamed: 0",
+  "Flow ID",
+  " Source IP",
+  " Source Port",
+  " Destination IP",
+  " Destination Port",
+  " Protocol",
+  " Timestamp",
+  " Flow Duration",
+  " Total Fwd Packets",
+  " Total Backward Packets",
+  "Total Length of Fwd Packets",
+  " Total Length of Bwd Packets",
+  " Fwd Packet Length Max",
+  " Fwd Packet Length Min",
+  " Fwd Packet Length Mean",
+  " Fwd Packet Length Std",
+  "Bwd Packet Length Max",
+  " Bwd Packet Length Min",
+  " Bwd Packet Length Mean",
+  " Bwd Packet Length Std",
+  "Flow Bytes/s",
+  " Flow Packets/s",
+  " Flow IAT Mean",
+  " Flow IAT Std",
+  " Flow IAT Max",
+  " Flow IAT Min",
+  "Fwd IAT Total",
+  " Fwd IAT Mean",
+  " Fwd IAT Std",
+  " Fwd IAT Max",
+  " Fwd IAT Min",
+  "Bwd IAT Total",
+  " Bwd IAT Mean",
+  " Bwd IAT Std",
+  " Bwd IAT Max",
+  " Bwd IAT Min",
+  "Fwd PSH Flags",
+  " Bwd PSH Flags",
+  " Fwd URG Flags",
+  " Bwd URG Flags",
+  " Fwd Header Length",
+  " Bwd Header Length",
+  "Fwd Packets/s",
+  " Bwd Packets/s",
+  " Min Packet Length",
+  " Max Packet Length",
+  " Packet Length Mean",
+  " Packet Length Std",
+  " Packet Length Variance",
+  "FIN Flag Count",
+  " SYN Flag Count",
+  " RST Flag Count",
+  " PSH Flag Count",
+  " ACK Flag Count",
+  " URG Flag Count",
+  " CWE Flag Count",
+  " ECE Flag Count",
+  " Down/Up Ratio",
+  " Average Packet Size",
+  " Avg Fwd Segment Size",
+  " Avg Bwd Segment Size",
+  " Fwd Header Length.1",
+  "Fwd Avg Bytes/Bulk",
+  " Fwd Avg Packets/Bulk",
+  " Fwd Avg Bulk Rate",
+  " Bwd Avg Bytes/Bulk",
+  " Bwd Avg Packets/Bulk",
+  "Bwd Avg Bulk Rate",
+  "Subflow Fwd Packets",
+  " Subflow Fwd Bytes",
+  " Subflow Bwd Packets",
+  " Subflow Bwd Bytes",
+  "Init_Win_bytes_forward",
+  " Init_Win_bytes_backward",
+  " act_data_pkt_fwd",
+  " min_seg_size_forward",
+  "Active Mean",
+  " Active Std",
+  " Active Max",
+  " Active Min",
+  "Idle Mean",
+  " Idle Std",
+  " Idle Max",
+  " Idle Min",
+  "SimillarHTTP",
+  " Inbound",
+  " Label"
+ ],
+ "roles": {
+  "duration": 8,
+  "bytes": 21,
+  "packets": 22,
+  "simhttp": 85,
+  "label": 87
+ },
+ "has_simhttp": true,
+ "simhttp_overflow": false,
+ "raw_line_count": 191695,
+ "records_after_header": 191694,
+ "blank_rows": 0,
+ "malformed_rows": 0,
+ "csv_error_rows": 0,
+ "rows_read": 191694,
+ "chunks": 1,
+ "lines_match": true,
+ "flush_match": true,
+ "combos": [
+  [
+   "BENIGN",
+   "positive",
+   "finite",
+   "finite",
+   4697
+  ],
+  [
+   "BENIGN",
+   "zero",
+   "+inf",
+   "+inf",
+   36
+  ],
+  [
+   "BENIGN",
+   "zero",
+   "nan",
+   "+inf",
+   1
+  ],
+  [
+   "Portmap",
+   "positive",
+   "finite",
+   "finite",
+   177197
+  ],
+  [
+   "Portmap",
+   "zero",
+   "+inf",
+   "+inf",
+   9763
+  ]
+ ],
+ "simhttp": [
+  [
+   "BENIGN",
+   "0",
+   4565
+  ],
+  [
+   "BENIGN",
+   "0.gravatar.com/avatar/?s=40&d=mm&r=g",
+   2
+  ],
+  [
+   "BENIGN",
+   "0.gravatar.com/avatar/?s=48&d=mm&r=g",
+   1
+  ],
+  [
+   "BENIGN",
+   "1.gravatar.com/avatar/?s=48&d=mm&r=g",
+   1
+  ],
+  [
+   "BENIGN",
+   "ar.drshno.com/%d9%85%d8%b9%d8%b1%d8%b6-%d8%a7%d9%84%d8%b5%d9%88%d8%b1/%d8%a7%d9%84%d8%ac%d9%85%d8%a7%d9%84/",
+   2
+  ],
+  [
+   "BENIGN",
+   "ar.drshno.com/favicon.ico",
+   2
+  ],
+  [
+   "BENIGN",
+   "ar.drshno.com/wp-content/themes/enfold/css/shortcodes.css?ver=2",
+   1
+  ],
+  [
+   "BENIGN",
+   "ar.drshno.com/wp-content/themes/enfold/js/mediaelement/skin-1/mediaelementplayer.css?ver=1",
+   1
+  ],
+  [
+   "BENIGN",
+   "au.download.windowsupdate.com/c/msdownload/update/software/defu/2018/11/am_delta_5274e47adeaab55df078d67c680437778c675808.exe",
+   1
+  ],
+  [
+   "BENIGN",
+   "detectportal.firefox.com/success.txt",
+   5
+  ],
+  [
+   "BENIGN",
+   "download.windowsupdate.com/d/msdownload/update/others/2018/11/27670991_313c97e556b2596a00da01e4792255eb6deec683.cab",
+   1
+  ],
+  [
+   "BENIGN",
+   "drmokhberi.ca/2017/09/11/config-sftp-server-on-ubuntu/",
+   1
+  ],
+  [
+   "BENIGN",
+   "drmokhberi.ca/2017/11/02/rsyslog-and-syslog-in-linux/",
+   1
+  ],
+  [
+   "BENIGN",
+   "drmokhberi.ca/2018/04/18/installing-docker-ce-on-ubuntu-17-10-artful-aardvark/",
+   2
+  ],
+  [
+   "BENIGN",
+   "drmokhberi.ca/favicon.ico",
+   3
+  ],
+  [
+   "BENIGN",
+   "drmokhberi.ca/wp-content/themes/donovan/assets/css/custom-fonts.css?ver=20180413",
+   3
+  ],
+  [
+   "BENIGN",
+   "en.drshno.com/",
+   2
+  ],
+  [
+   "BENIGN",
+   "en.drshno.com/index.php/2016/01/06/fut-how-many-grafts/",
+   1
+  ],
+  [
+   "BENIGN",
+   "en.drshno.com/index.php/aesthetics/aesthetics-of-chin/",
+   5
+  ],
+  [
+   "BENIGN",
+   "en.drshno.com/index.php/hair-transplant/dictionary-of-hair-transplantation/",
+   1
+  ],
+  [
+   "BENIGN",
+   "en.drshno.com/index.php/hair/hair-diseases/hair-diseases-in-general/",
+   1
+  ],
+  [
+   "BENIGN",
+   "en.drshno.com/wp-content/themes/enfold/config-layerslider/LayerSlider/static/layerslider/css/layerslider.css?ver=6.2.0",
+   1
+  ],
+  [
+   "BENIGN",
+   "en.drshno.com/wp-content/themes/enfold/config-layerslider/LayerSlider/static/layerslider/skins/fullwidth/skin.css",
+   1
+  ],
+  [
+   "BENIGN",
+   "en.drshno.com/wp-content/themes/enfold/config-templatebuilder/avia-template-builder/assets/fonts/entypo-fontello.woff?v=3",
+   3
+  ],
+  [
+   "BENIGN",
+   "en.drshno.com/wp-content/themes/enfold/css/custom.css?ver=2",
+   1
+  ],
+  [
+   "BENIGN",
+   "en.drshno.com/wp-content/themes/enfold/css/print.css?ver=1",
+   1
+  ],
+  [
+   "BENIGN",
+   "en.drshno.com/wp-content/themes/enfold/js/aviapopup/magnific-popup.css?ver=1",
+   1
+  ],
+  [
+   "BENIGN",
+   "en.drshno.com/wp-content/uploads/2016/01/chin-background-drshno-ahma.jpg",
+   3
+  ],
+  [
+   "BENIGN",
+   "en.drshno.com/wp-content/uploads/2016/01/favicon-16x16.png",
+   1
+  ],
+  [
+   "BENIGN",
+   "en.drshno.com/wp-content/uploads/2016/01/hair-graft-drshno.jpg",
+   1
+  ],
+  [
+   "BENIGN",
+   "en.drshno.com/wp-content/uploads/2016/01/kasht2-1500x443.jpg",
+   1
+  ],
+  [
+   "BENIGN",
+   "en.drshno.com/wp-content/uploads/2016/02/logo1.png",
+   2
+  ],
+  [
+   "BENIGN",
+   "en.drshno.com/wp-content/uploads/dynamic_avia/enfold.css?ver=5ba3cdb46af26",
+   1
+  ],
+  [
+   "BENIGN",
+   "ocsp.comodoca.com/",
+   8
+  ],
+  [
+   "BENIGN",
+   "ocsp.digicert.com/",
+   16
+  ],
+  [
+   "BENIGN",
+   "ocsp.godaddy.com/",
+   8
+  ],
+  [
+   "BENIGN",
+   "ocsp.int-x3.letsencrypt.org/",
+   2
+  ],
+  [
+   "BENIGN",
+   "ocsp.netsolssl.com/",
+   3
+  ],
+  [
+   "BENIGN",
+   "ocsp.pki.goog/GTSGIAG3",
+   26
+  ],
+  [
+   "BENIGN",
+   "ocsp.sca1b.amazontrust.com/",
+   5
+  ],
+  [
+   "BENIGN",
+   "ocsp.trustwave.com/",
+   1
+  ],
+  [
+   "BENIGN",
+   "ocsp.usertrust.com/",
+   1
+  ],
+  [
+   "BENIGN",
+   "pagead2.googlesyndication.com/pagead/gen_204?id=ama_success&c=2&wpc=ca-pub-7038428519218646&warn=12%2C13&w=1280&h=910&eatf=false&reatf=false&a=6%2C1%2C2%2C3%2C7&apv=20181024_142142&afm=0&as_count=0&d_count=0&ng_count=0&am_count=2&atf_count=0&su=en.drshno.com&r=0.1",
+   1
+  ],
+  [
+   "BENIGN",
+   "pagead2.googlesyndication.com/pagead/gen_204?id=ama_success&c=3&wpc=ca-pub-7038428519218646&w=1024&h=654&eatf=false&reatf=false&a=6%2C1%2C2%2C3%2C7&apv=20181031_152237&afm=0&as_count=0&d_count=0&ng_count=0&am_count=3&atf_count=1&su=talebi.ca&r=0.1",
+   1
+  ],
+  [
+   "BENIGN",
+   "pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+   2
+  ],
+  [
+   "BENIGN",
+   "s3.amazonaws.com/cdn.knightlab.com/libs/juxtapose/latest/css/juxtapose.css?ver=4.9.8",
+   2
+  ],
+  [
+   "BENIGN",
+   "s3.amazonaws.com/cdn.knightlab.com/libs/juxtapose/latest/js/juxtapose.js?ver=4.9.8",
+   2
+  ],
+  [
+   "BENIGN",
+   "status.rapidssl.com/",
+   2
+  ],
+  [
+   "BENIGN",
+   "status.thawte.com/",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/category/honeypot/",
+   2
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/conpot-installation-evaluation/",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/cowrie-honeypot-on-ubuntu/",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/how-to-set-up-password-authentication-with-apache-on-ubuntu-16-04/",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/making-ssh-connection-in-cisco/",
+   4
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/resume/",
+   4
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/t-pot-best-tools-to-make-honeypot/",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/wp-content/plugins/spin360/css/spin-style.css?ver=4.9.8",
+   2
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/wp-content/plugins/spin360/spin360.css?ver=4.9.8",
+   4
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/wp-content/plugins/wpdiscuz/assets/third-party/font-awesome-5.0.6/css/fontawesome-all.min.css?ver=5.1.5",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/wp-content/plugins/wpdiscuz/utils/captcha/captcha.php?key=c5bdd92a3a9399",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/wp-content/plugins/wpdiscuz/utils/captcha/captcha.php?key=c5bdd92a3a9716",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/wp-content/plugins/wpdiscuz/utils/captcha/captcha.php?key=c5bdd97be255be",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/wp-content/themes/enfold/css/print.css?ver=1",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/wp-content/uploads/2017/09/honeypot_big_logo-c551a80e-845x321.png",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/wp-content/uploads/2017/09/index-80x80.jpeg",
+   3
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/wp-content/uploads/2017/09/logo2.png",
+   3
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/wp-content/uploads/2018/02/index-80x80.jpeg",
+   2
+  ],
+  [
+   "Portmap",
+   "0",
+   186959
+  ],
+  [
+   "Portmap",
+   "192.168.50.4/",
+   1
+  ]
+ ],
+ "errors": [],
+ "seconds": 1.7
+}

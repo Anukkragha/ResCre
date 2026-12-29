@@ -1,0 +1,19 @@
+{
+ "file": "cicddos2019/03-11/LDAP.csv",
+ "dataset": "CICDDoS2019",
+ "script_version": "1",
+ "size_bytes": 871398918,
+ "modified_unix": 1796288675.5523498,
+ "status": "ok",
+ "detail": "",
+ "records": 2113234,
+ "blank_rows": 0,
+ "malformed_rows": 0,
+ "csv_error_rows": 0,
+ "label_counts": {
+  "NetBIOS": 202919,
+  "BENIGN": 5124,
+  "LDAP": 1905191
+ },
+ "seconds": 39.0
+}

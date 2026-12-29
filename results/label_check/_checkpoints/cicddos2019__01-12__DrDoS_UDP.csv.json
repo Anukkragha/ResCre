@@ -1,0 +1,18 @@
+{
+ "file": "cicddos2019/01-12/DrDoS_UDP.csv",
+ "dataset": "CICDDoS2019",
+ "script_version": "1",
+ "size_bytes": 1506039371,
+ "modified_unix": 1796287052.136909,
+ "status": "ok",
+ "detail": "",
+ "records": 3136802,
+ "blank_rows": 0,
+ "malformed_rows": 0,
+ "csv_error_rows": 0,
+ "label_counts": {
+  "DrDoS_UDP": 3134645,
+  "BENIGN": 2157
+ },
+ "seconds": 72.1
+}

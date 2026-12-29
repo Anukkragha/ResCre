@@ -1,0 +1,1066 @@
+{
+ "dataset": "CICDDoS2019",
+ "file": "cicddos2019/03-11/MSSQL.csv",
+ "size_bytes": 2386225228,
+ "sha256": "d13cf30e7b987f7e916c54643f2e03dd4c31fc4b2051be175d5ee83d392d8f88",
+ "bom_found": false,
+ "status": "ok",
+ "failure_detail": "",
+ "header": [
+  "Unnamed: 0",
+  "Flow ID",
+  " Source IP",
+  " Source Port",
+  " Destination IP",
+  " Destination Port",
+  " Protocol",
+  " Timestamp",
+  " Flow Duration",
+  " Total Fwd Packets",
+  " Total Backward Packets",
+  "Total Length of Fwd Packets",
+  " Total Length of Bwd Packets",
+  " Fwd Packet Length Max",
+  " Fwd Packet Length Min",
+  " Fwd Packet Length Mean",
+  " Fwd Packet Length Std",
+  "Bwd Packet Length Max",
+  " Bwd Packet Length Min",
+  " Bwd Packet Length Mean",
+  " Bwd Packet Length Std",
+  "Flow Bytes/s",
+  " Flow Packets/s",
+  " Flow IAT Mean",
+  " Flow IAT Std",
+  " Flow IAT Max",
+  " Flow IAT Min",
+  "Fwd IAT Total",
+  " Fwd IAT Mean",
+  " Fwd IAT Std",
+  " Fwd IAT Max",
+  " Fwd IAT Min",
+  "Bwd IAT Total",
+  " Bwd IAT Mean",
+  " Bwd IAT Std",
+  " Bwd IAT Max",
+  " Bwd IAT Min",
+  "Fwd PSH Flags",
+  " Bwd PSH Flags",
+  " Fwd URG Flags",
+  " Bwd URG Flags",
+  " Fwd Header Length",
+  " Bwd Header Length",
+  "Fwd Packets/s",
+  " Bwd Packets/s",
+  " Min Packet Length",
+  " Max Packet Length",
+  " Packet Length Mean",
+  " Packet Length Std",
+  " Packet Length Variance",
+  "FIN Flag Count",
+  " SYN Flag Count",
+  " RST Flag Count",
+  " PSH Flag Count",
+  " ACK Flag Count",
+  " URG Flag Count",
+  " CWE Flag Count",
+  " ECE Flag Count",
+  " Down/Up Ratio",
+  " Average Packet Size",
+  " Avg Fwd Segment Size",
+  " Avg Bwd Segment Size",
+  " Fwd Header Length.1",
+  "Fwd Avg Bytes/Bulk",
+  " Fwd Avg Packets/Bulk",
+  " Fwd Avg Bulk Rate",
+  " Bwd Avg Bytes/Bulk",
+  " Bwd Avg Packets/Bulk",
+  "Bwd Avg Bulk Rate",
+  "Subflow Fwd Packets",
+  " Subflow Fwd Bytes",
+  " Subflow Bwd Packets",
+  " Subflow Bwd Bytes",
+  "Init_Win_bytes_forward",
+  " Init_Win_bytes_backward",
+  " act_data_pkt_fwd",
+  " min_seg_size_forward",
+  "Active Mean",
+  " Active Std",
+  " Active Max",
+  " Active Min",
+  "Idle Mean",
+  " Idle Std",
+  " Idle Max",
+  " Idle Min",
+  "SimillarHTTP",
+  " Inbound",
+  " Label"
+ ],
+ "column_count": 88,
+ "label_column_numbers": [
+  88
+ ],
+ "duplicate_names": [],
+ "raw_line_count": 5775787,
+ "records_after_header": 5775786,
+ "parsed_rows": 5775786,
+ "malformed_rows": 0,
+ "blank_rows": 0,
+ "rows_counted_in_chunks": 5775786,
+ "chunks": 29,
+ "lines_match": true,
+ "chunks_match": true,
+ "label_sum_match": true,
+ "validation_ok": true,
+ "repeated_headers": [],
+ "errors": [],
+ "seconds": 415.6,
+ "column_stats": [
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "98115",
+    "137",
+    "98988"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 5775786,
+   "distinct": [
+    "172.16.0.5-192.168.50.4-615-28754-17",
+    "172.16.0.5-192.168.50.4-0-0-0",
+    "172.16.0.5-192.168.50.4-900-42364-17"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 5775786,
+   "distinct": [
+    "172.16.0.5",
+    "192.168.50.9",
+    "192.168.50.4"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "615",
+    "0",
+    "900"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 5775786,
+   "distinct": [
+    "192.168.50.4",
+    "72.21.91.29",
+    "172.16.0.5"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "28754",
+    "0",
+    "42364"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "17",
+    "0",
+    "6"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 5775786,
+   "distinct": [
+    "2018-11-03 10:29:52.072724",
+    "2018-11-03 10:29:52.072729",
+    "2018-11-03 10:29:52.072825"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "3",
+    "117876168",
+    "2"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "2",
+    "25274",
+    "4"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0",
+    "50",
+    "2"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "2944.0",
+    "0.0",
+    "2896.0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0.0",
+    "12.0",
+    "3600.0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "1472.0",
+    "0.0",
+    "1448.0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "1472.0",
+    "0.0",
+    "1448.0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "1472.0",
+    "0.0",
+    "1448.0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0.0",
+    "1117.119074484933",
+    "10.206207261596576"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0.0",
+    "6.0",
+    "438.0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0.0",
+    "6.0",
+    "46.0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0.0",
+    "6.0",
+    "81.81818181818184"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0.0",
+    "169.86879652786922",
+    "27.900851534314672"
+   ]
+  },
+  {
+   "missing": 7,
+   "inf_pos": 202210,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "9.813333333333333E8",
+    "0.0",
+    "1.472E9"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 202217,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "666666.6666666666",
+    "214.8356230921928",
+    "1000000.0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "3.0",
+    "4654.905342968843",
+    "2.0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0.0",
+    "87566.96868117136",
+    "126.15202468978977"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "3.0",
+    "6258062.0",
+    "2.0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "3.0",
+    "0.0",
+    "2.0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "3.0",
+    "117876168.0",
+    "2.0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "3.0",
+    "4664.114588691485",
+    "2.0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0.0",
+    "87654.13446137652",
+    "126.15202468978977"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "3.0",
+    "6258062.0",
+    "2.0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "3.0",
+    "0.0",
+    "2.0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0.0",
+    "114812108.0",
+    "1.0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0.0",
+    "2343104.24489796",
+    "1.0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0.0",
+    "4442052.878847659",
+    "4295471.8958551735"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0.0",
+    "15568642.0",
+    "1.0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0.0",
+    "1.0",
+    "50.0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0",
+    "1"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "-2",
+    "0",
+    "-4"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0",
+    "40",
+    "1120"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "666666.6666666665",
+    "214.4114491404233",
+    "1000000.0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0.0",
+    "0.4241739517694535",
+    "11428.571428571433"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "1472.0",
+    "0.0",
+    "1448.0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "1472.0",
+    "0.0",
+    "1448.0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "1472.0",
+    "0.0",
+    "1448.0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0.0",
+    "3.286335345030997",
+    "854.2772192901547"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0.0",
+    "10.8",
+    "729789.567398119"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0",
+    "1"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0",
+    "1"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0",
+    "1"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0",
+    "1"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0",
+    "1"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0.0",
+    "1.0",
+    "2.0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "2208.0",
+    "0.0",
+    "2172.0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "1472.0",
+    "0.0",
+    "1448.0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0.0",
+    "6.0",
+    "81.81818181818181"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "-2",
+    "0",
+    "-4"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "2",
+    "25274",
+    "4"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "2944",
+    "0",
+    "2896"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0",
+    "50",
+    "2"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0",
+    "12",
+    "3600"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "-1",
+    "241",
+    "285"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "-1",
+    "0",
+    "945"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "1",
+    "0",
+    "3"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "-1",
+    "0",
+    "32"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0.0",
+    "81408014.0",
+    "692.6666666666665"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0.0",
+    "1197.135887580576",
+    "180250.81723430924"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0.0",
+    "81408014.0",
+    "2075.0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0.0",
+    "81408014.0",
+    "1.0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0.0",
+    "6258062.0",
+    "36820316.333333336"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0.0",
+    "16379910.050235026",
+    "1509618.2230102138"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0.0",
+    "6258062.0",
+    "49901040.0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "0.0",
+    "6258062.0",
+    "18448959.0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 54,
+   "distinct": [
+    "0",
+    "en.drshno.com/index.php/aesthetics/aesthetics-of-chin/",
+    "en.drshno.com/wp-content/uploads/dynamic_avia/enfold.css?ver=5ba3cdb46af26"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "1",
+    "0"
+   ]
+  },
+  {
+   "missing": 0,
+   "inf_pos": 0,
+   "inf_neg": 0,
+   "nonnumeric": 0,
+   "distinct": [
+    "LDAP",
+    "BENIGN",
+    "MSSQL"
+   ]
+  }
+ ],
+ "label_counts": {
+  "88": {
+   "MSSQL": 5763061,
+   "LDAP": 9931,
+   "BENIGN": 2794
+  }
+ },
+ "modified_unix": 1796288685.5066762,
+ "script_version": "1"
+}

@@ -1,0 +1,77 @@
+﻿STAGE D REPORT (Gate 3 input). Status: PASS
+============================================================
+
+Seed 42. Median fill from training rows. Standard scaler and PCA (25 components) fitted on training rows. SMOTE with library defaults, seed 42, on training components only.
+scikit-learn 1.8.0, imbalanced-learn 0.14.2
+config.yaml SHA-256: ee966bd2bac2f72f15328a073789e26b7f69d4551ee2fcfa0e6899d75fafb36b
+
+1. Per dataset
+   CICIDS2017: training rows 14,000 before SMOTE, 14,000 after; test rows 6,000
+      missing values filled: 16 in training, 6 in test (columns: Flow Bytes/s, Flow Packets/s)
+      PCA: 25 components keep 0.9819 of the variance
+      SMOTE rows added: 0 (decision 9 expects 0)
+      columns with no spread (left unscaled): none
+   CICIDS2018: training rows 14,000 before SMOTE, 14,000 after; test rows 6,000
+      missing values filled: 82 in training, 42 in test (columns: Flow Byts/s, Flow Pkts/s)
+      PCA: 25 components keep 0.9845 of the variance
+      SMOTE rows added: 0 (decision 9 expects 0)
+      columns with no spread (left unscaled): Fwd URG Flags, CWE Flag Count
+   CICDDoS2019: training rows 14,000 before SMOTE, 14,000 after; test rows 6,000
+      missing values filled: 518 in training, 274 in test (columns: Flow Bytes/s, Flow Packets/s)
+      PCA: 25 components keep 0.9612 of the variance
+      SMOTE rows added: 0 (decision 9 expects 0)
+      columns with no spread (left unscaled): none
+
+2. Validation checks
+   [PASS] CICIDS2017: the split and the sample have the same sample_id values | expected yes, found yes
+   [PASS] CICIDS2017: binary labels agree between the split and the sample | expected yes, found yes
+   [PASS] CICIDS2017: every row is marked train or test | expected yes, found yes
+   [PASS] CICIDS2017: training rows 7,000 per class, test rows 3,000 per class | expected 7,000 / 7,000 and 3,000 / 3,000, found 7,000 / 7,000 and 3,000 / 3,000
+   [PASS] CICIDS2017: model inputs are numbers or empty cells | expected 0, found 0
+   [PASS] CICIDS2017: no infinite values in the model inputs | expected 0, found 0
+   [PASS] CICIDS2017: every model input has a training median | expected yes, found yes
+   [PASS] CICIDS2017: no missing values left after the median fill | expected 0, found 0
+   [PASS] CICIDS2017: scaled training columns have mean 0 and spread 1 | expected 0 and 1, found largest gaps 2.6e-16, 3.3e-16
+   [PASS] CICIDS2017: PCA keeps 25 components with a valid variance share | expected 25, found 25  (variance kept: 0.9819)
+   [PASS] CICIDS2017: no test row was used by any fit | expected 0, found 0
+   [PASS] CICIDS2017: each fit used exactly the training rows | expected yes, found yes
+   [PASS] CICIDS2017: SMOTE keeps the original training rows first and unchanged | expected yes, found yes
+   [PASS] CICIDS2017: rows added by SMOTE (decision 9 expects 0) | expected 0, found 0
+   [PASS] CICIDS2017: training classes equal after SMOTE | expected yes, found yes
+   [PASS] CICIDS2017: prepared values are finite (no NaN or infinity) | expected yes, found yes
+   [PASS] CICIDS2018: the split and the sample have the same sample_id values | expected yes, found yes
+   [PASS] CICIDS2018: binary labels agree between the split and the sample | expected yes, found yes
+   [PASS] CICIDS2018: every row is marked train or test | expected yes, found yes
+   [PASS] CICIDS2018: training rows 7,000 per class, test rows 3,000 per class | expected 7,000 / 7,000 and 3,000 / 3,000, found 7,000 / 7,000 and 3,000 / 3,000
+   [PASS] CICIDS2018: model inputs are numbers or empty cells | expected 0, found 0
+   [PASS] CICIDS2018: no infinite values in the model inputs | expected 0, found 0
+   [PASS] CICIDS2018: every model input has a training median | expected yes, found yes
+   [PASS] CICIDS2018: no missing values left after the median fill | expected 0, found 0
+   [PASS] CICIDS2018: scaled training columns have mean 0 and spread 1 | expected 0 and 1, found largest gaps 1.4e-16, 2.2e-16  (columns with no spread (left unscaled): Fwd URG Flags, CWE Flag Count)
+   [PASS] CICIDS2018: PCA keeps 25 components with a valid variance share | expected 25, found 25  (variance kept: 0.9845)
+   [PASS] CICIDS2018: no test row was used by any fit | expected 0, found 0
+   [PASS] CICIDS2018: each fit used exactly the training rows | expected yes, found yes
+   [PASS] CICIDS2018: SMOTE keeps the original training rows first and unchanged | expected yes, found yes
+   [PASS] CICIDS2018: rows added by SMOTE (decision 9 expects 0) | expected 0, found 0
+   [PASS] CICIDS2018: training classes equal after SMOTE | expected yes, found yes
+   [PASS] CICIDS2018: prepared values are finite (no NaN or infinity) | expected yes, found yes
+   [PASS] CICDDoS2019: the split and the sample have the same sample_id values | expected yes, found yes
+   [PASS] CICDDoS2019: binary labels agree between the split and the sample | expected yes, found yes
+   [PASS] CICDDoS2019: every row is marked train or test | expected yes, found yes
+   [PASS] CICDDoS2019: training rows 7,000 per class, test rows 3,000 per class | expected 7,000 / 7,000 and 3,000 / 3,000, found 7,000 / 7,000 and 3,000 / 3,000
+   [PASS] CICDDoS2019: model inputs are numbers or empty cells | expected 0, found 0
+   [PASS] CICDDoS2019: no infinite values in the model inputs | expected 0, found 0
+   [PASS] CICDDoS2019: every model input has a training median | expected yes, found yes
+   [PASS] CICDDoS2019: no missing values left after the median fill | expected 0, found 0
+   [PASS] CICDDoS2019: scaled training columns have mean 0 and spread 1 | expected 0 and 1, found largest gaps 1.3e-16, 3.3e-16
+   [PASS] CICDDoS2019: PCA keeps 25 components with a valid variance share | expected 25, found 25  (variance kept: 0.9612)
+   [PASS] CICDDoS2019: no test row was used by any fit | expected 0, found 0
+   [PASS] CICDDoS2019: each fit used exactly the training rows | expected yes, found yes
+   [PASS] CICDDoS2019: SMOTE keeps the original training rows first and unchanged | expected yes, found yes
+   [PASS] CICDDoS2019: rows added by SMOTE (decision 9 expects 0) | expected 0, found 0
+   [PASS] CICDDoS2019: training classes equal after SMOTE | expected yes, found yes
+   [PASS] CICDDoS2019: prepared values are finite (no NaN or infinity) | expected yes, found yes
+
+3. Not done in Stage D (by design)
+   - No model training and no test grading (Stages E and F).
+   - No duplicate removal (decision 19).

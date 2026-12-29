@@ -1,0 +1,19 @@
+{
+ "file": "cicddos2019/01-12/UDPLag.csv",
+ "dataset": "CICDDoS2019",
+ "script_version": "1",
+ "size_bytes": 157968770,
+ "modified_unix": 1796287005.7688663,
+ "status": "ok",
+ "detail": "",
+ "records": 370605,
+ "blank_rows": 0,
+ "malformed_rows": 0,
+ "csv_error_rows": 0,
+ "label_counts": {
+  "UDP-lag": 366461,
+  "BENIGN": 3705,
+  "WebDDoS": 439
+ },
+ "seconds": 8.1
+}

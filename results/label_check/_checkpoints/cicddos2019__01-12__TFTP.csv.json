@@ -1,0 +1,18 @@
+{
+ "file": "cicddos2019/01-12/TFTP.csv",
+ "dataset": "CICDDoS2019",
+ "script_version": "1",
+ "size_bytes": 9302011115,
+ "modified_unix": 1796287043.2877483,
+ "status": "ok",
+ "detail": "",
+ "records": 20107827,
+ "blank_rows": 0,
+ "malformed_rows": 0,
+ "csv_error_rows": 0,
+ "label_counts": {
+  "TFTP": 20082580,
+  "BENIGN": 25247
+ },
+ "seconds": 401.7
+}

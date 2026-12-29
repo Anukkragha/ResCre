@@ -1,0 +1,316 @@
+{
+ "dataset": "CICDDoS2019",
+ "file": "cicddos2019/03-11/MSSQL.csv",
+ "script_version": "1",
+ "status": "ok",
+ "failure_detail": "",
+ "size_bytes": 2386225228,
+ "modified_unix": 1796288685.5066762,
+ "sha256": "d13cf30e7b987f7e916c54643f2e03dd4c31fc4b2051be175d5ee83d392d8f88",
+ "bom_found": false,
+ "header": [
+  "Unnamed: 0",
+  "Flow ID",
+  " Source IP",
+  " Source Port",
+  " Destination IP",
+  " Destination Port",
+  " Protocol",
+  " Timestamp",
+  " Flow Duration",
+  " Total Fwd Packets",
+  " Total Backward Packets",
+  "Total Length of Fwd Packets",
+  " Total Length of Bwd Packets",
+  " Fwd Packet Length Max",
+  " Fwd Packet Length Min",
+  " Fwd Packet Length Mean",
+  " Fwd Packet Length Std",
+  "Bwd Packet Length Max",
+  " Bwd Packet Length Min",
+  " Bwd Packet Length Mean",
+  " Bwd Packet Length Std",
+  "Flow Bytes/s",
+  " Flow Packets/s",
+  " Flow IAT Mean",
+  " Flow IAT Std",
+  " Flow IAT Max",
+  " Flow IAT Min",
+  "Fwd IAT Total",
+  " Fwd IAT Mean",
+  " Fwd IAT Std",
+  " Fwd IAT Max",
+  " Fwd IAT Min",
+  "Bwd IAT Total",
+  " Bwd IAT Mean",
+  " Bwd IAT Std",
+  " Bwd IAT Max",
+  " Bwd IAT Min",
+  "Fwd PSH Flags",
+  " Bwd PSH Flags",
+  " Fwd URG Flags",
+  " Bwd URG Flags",
+  " Fwd Header Length",
+  " Bwd Header Length",
+  "Fwd Packets/s",
+  " Bwd Packets/s",
+  " Min Packet Length",
+  " Max Packet Length",
+  " Packet Length Mean",
+  " Packet Length Std",
+  " Packet Length Variance",
+  "FIN Flag Count",
+  " SYN Flag Count",
+  " RST Flag Count",
+  " PSH Flag Count",
+  " ACK Flag Count",
+  " URG Flag Count",
+  " CWE Flag Count",
+  " ECE Flag Count",
+  " Down/Up Ratio",
+  " Average Packet Size",
+  " Avg Fwd Segment Size",
+  " Avg Bwd Segment Size",
+  " Fwd Header Length.1",
+  "Fwd Avg Bytes/Bulk",
+  " Fwd Avg Packets/Bulk",
+  " Fwd Avg Bulk Rate",
+  " Bwd Avg Bytes/Bulk",
+  " Bwd Avg Packets/Bulk",
+  "Bwd Avg Bulk Rate",
+  "Subflow Fwd Packets",
+  " Subflow Fwd Bytes",
+  " Subflow Bwd Packets",
+  " Subflow Bwd Bytes",
+  "Init_Win_bytes_forward",
+  " Init_Win_bytes_backward",
+  " act_data_pkt_fwd",
+  " min_seg_size_forward",
+  "Active Mean",
+  " Active Std",
+  " Active Max",
+  " Active Min",
+  "Idle Mean",
+  " Idle Std",
+  " Idle Max",
+  " Idle Min",
+  "SimillarHTTP",
+  " Inbound",
+  " Label"
+ ],
+ "roles": {
+  "duration": 8,
+  "bytes": 21,
+  "packets": 22,
+  "simhttp": 85,
+  "label": 87
+ },
+ "has_simhttp": true,
+ "simhttp_overflow": false,
+ "raw_line_count": 5775787,
+ "records_after_header": 5775786,
+ "blank_rows": 0,
+ "malformed_rows": 0,
+ "csv_error_rows": 0,
+ "rows_read": 5775786,
+ "chunks": 29,
+ "lines_match": true,
+ "flush_match": true,
+ "combos": [
+  [
+   "BENIGN",
+   "positive",
+   "finite",
+   "finite",
+   2771
+  ],
+  [
+   "BENIGN",
+   "zero",
+   "+inf",
+   "+inf",
+   20
+  ],
+  [
+   "BENIGN",
+   "zero",
+   "nan",
+   "+inf",
+   3
+  ],
+  [
+   "LDAP",
+   "positive",
+   "finite",
+   "finite",
+   9924
+  ],
+  [
+   "LDAP",
+   "zero",
+   "+inf",
+   "+inf",
+   7
+  ],
+  [
+   "MSSQL",
+   "positive",
+   "finite",
+   "finite",
+   5560874
+  ],
+  [
+   "MSSQL",
+   "zero",
+   "+inf",
+   "+inf",
+   202183
+  ],
+  [
+   "MSSQL",
+   "zero",
+   "nan",
+   "+inf",
+   4
+  ]
+ ],
+ "simhttp": [
+  [
+   "BENIGN",
+   "0",
+   2740
+  ],
+  [
+   "BENIGN",
+   "detectportal.firefox.com/success.txt",
+   2
+  ],
+  [
+   "BENIGN",
+   "drmokhberi.ca/2017/09/11/config-sftp-server-on-ubuntu/",
+   1
+  ],
+  [
+   "BENIGN",
+   "drmokhberi.ca/2018/07/23/how-to-add-user-in-linux/",
+   1
+  ],
+  [
+   "BENIGN",
+   "drmokhberi.ca/favicon.ico",
+   1
+  ],
+  [
+   "BENIGN",
+   "drmokhberi.ca/wp-content/themes/donovan/assets/css/custom-fonts.css?ver=20180413",
+   2
+  ],
+  [
+   "BENIGN",
+   "en.drshno.com/index.php/aesthetics/aesthetics-of-chin/",
+   1
+  ],
+  [
+   "BENIGN",
+   "en.drshno.com/wp-content/themes/enfold/config-layerslider/LayerSlider/static/layerslider/skins/fullwidth/skin.css",
+   1
+  ],
+  [
+   "BENIGN",
+   "en.drshno.com/wp-content/uploads/2016/01/favicon-16x16.png",
+   1
+  ],
+  [
+   "BENIGN",
+   "en.drshno.com/wp-content/uploads/dynamic_avia/enfold.css?ver=5ba3cdb46af26",
+   1
+  ],
+  [
+   "BENIGN",
+   "ocsp.comodoca.com/",
+   5
+  ],
+  [
+   "BENIGN",
+   "ocsp.digicert.com/",
+   8
+  ],
+  [
+   "BENIGN",
+   "ocsp.godaddy.com/",
+   6
+  ],
+  [
+   "BENIGN",
+   "ocsp.netsolssl.com/",
+   1
+  ],
+  [
+   "BENIGN",
+   "ocsp.pki.goog/GTSGIAG3",
+   9
+  ],
+  [
+   "BENIGN",
+   "ocsp.sca1b.amazontrust.com/",
+   3
+  ],
+  [
+   "BENIGN",
+   "pagead2.googlesyndication.com/pagead/gen_204?id=ama_success&c=5&wpc=ca-pub-7038428519218646&w=1024&h=654&eatf=false&reatf=false&a=6%2C1%2C2%2C3%2C7&apv=20181031_152237&afm=0&as_count=0&d_count=0&ng_count=0&am_count=5&atf_count=1&su=drmokhberi.ca&r=0.1",
+   1
+  ],
+  [
+   "BENIGN",
+   "status.rapidssl.com/",
+   2
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/category/honeypot/",
+   2
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/making-ssh-connection-in-cisco/",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/t-pot-best-tools-to-make-honeypot/",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/wp-content/themes/enfold/css/custom.css?ver=2",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/wp-content/uploads/2016/01/hamid.png",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/wp-content/uploads/2017/09/index-80x80.jpeg",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/wp-content/uploads/2017/09/logo2.png",
+   1
+  ],
+  [
+   "LDAP",
+   "0",
+   9931
+  ],
+  [
+   "MSSQL",
+   "0",
+   5763061
+  ]
+ ],
+ "errors": [],
+ "seconds": 48.4
+}

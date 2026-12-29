@@ -1,0 +1,6 @@
+﻿dataset,label,label_is_benign,duration_is_zero,bytes_is_nonfinite,packets_is_nonfinite,rows,share_of_label_rows
+CICIDS2018,Benign,yes,no,no,no,235778,0.99051
+CICIDS2018,Benign,yes,yes,yes,yes,2259,0.00949
+CICIDS2018,Infilteration,no,no,no,no,92403,0.992908
+CICIDS2018,Infilteration,no,yes,yes,yes,660,0.007092
+CICIDS2018,Label,no,no,no,no,25,1.0

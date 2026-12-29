@@ -1,0 +1,51 @@
+﻿dataset,label,role,matched_after_trimming_spaces,rows,negative_duration_rows,removed_rows,excluded_skipped_rows,kept_rows
+CICIDS2017,BENIGN,benign,no,2273097,115,115,0,2272982
+CICIDS2017,Bot,excluded_attacks,no,1966,0,0,1966,0
+CICIDS2017,DDoS,positive_ddos,no,128027,0,0,0,128027
+CICIDS2017,DoS GoldenEye,excluded_attacks,no,10293,0,0,10293,0
+CICIDS2017,DoS Hulk,excluded_attacks,no,231073,0,0,231073,0
+CICIDS2017,DoS Slowhttptest,excluded_attacks,no,5499,0,0,5499,0
+CICIDS2017,DoS slowloris,excluded_attacks,no,5796,0,0,5796,0
+CICIDS2017,FTP-Patator,excluded_attacks,no,7938,0,0,7938,0
+CICIDS2017,Heartbleed,excluded_attacks,no,11,0,0,11,0
+CICIDS2017,Infiltration,excluded_attacks,no,36,0,0,36,0
+CICIDS2017,PortScan,excluded_attacks,no,158930,0,0,158930,0
+CICIDS2017,SSH-Patator,excluded_attacks,no,5897,0,0,5897,0
+CICIDS2017,Web Attack � Brute Force,excluded_attacks,no,1507,0,0,1507,0
+CICIDS2017,Web Attack � Sql Injection,excluded_attacks,no,21,0,0,21,0
+CICIDS2017,Web Attack � XSS,excluded_attacks,no,652,0,0,652,0
+CICIDS2018,Benign,benign,no,13484708,14,14,0,13484694
+CICIDS2018,Bot,excluded_attacks,no,286191,0,0,286191,0
+CICIDS2018,Brute Force -Web,excluded_attacks,no,611,0,0,611,0
+CICIDS2018,Brute Force -XSS,excluded_attacks,no,230,0,0,230,0
+CICIDS2018,DDOS attack-HOIC,positive_ddos,no,686012,0,0,0,686012
+CICIDS2018,DDOS attack-LOIC-UDP,positive_ddos,no,1730,0,0,0,1730
+CICIDS2018,DDoS attacks-LOIC-HTTP,positive_ddos,no,576191,0,0,0,576191
+CICIDS2018,DoS attacks-GoldenEye,excluded_attacks,no,41508,0,0,41508,0
+CICIDS2018,DoS attacks-Hulk,excluded_attacks,no,461912,0,0,461912,0
+CICIDS2018,DoS attacks-SlowHTTPTest,excluded_attacks,no,139890,0,0,139890,0
+CICIDS2018,DoS attacks-Slowloris,excluded_attacks,no,10990,0,0,10990,0
+CICIDS2018,FTP-BruteForce,excluded_attacks,no,193360,0,0,193360,0
+CICIDS2018,Infilteration,excluded_attacks,no,161934,0,0,161934,0
+CICIDS2018,Label,header_copy,no,59,0,59,0,0
+CICIDS2018,SQL Injection,excluded_attacks,no,87,0,0,87,0
+CICIDS2018,SSH-Bruteforce,excluded_attacks,no,187589,0,0,187589,0
+CICDDoS2019,BENIGN,benign,no,113828,0,0,0,113828
+CICDDoS2019,DrDoS_DNS,positive_ddos,no,5071011,0,0,0,5071011
+CICDDoS2019,DrDoS_LDAP,positive_ddos,no,2179930,0,0,0,2179930
+CICDDoS2019,DrDoS_MSSQL,positive_ddos,no,4522492,0,0,0,4522492
+CICDDoS2019,DrDoS_NTP,positive_ddos,no,1202642,0,0,0,1202642
+CICDDoS2019,DrDoS_NetBIOS,positive_ddos,no,4093279,0,0,0,4093279
+CICDDoS2019,DrDoS_SNMP,positive_ddos,no,5159870,0,0,0,5159870
+CICDDoS2019,DrDoS_SSDP,positive_ddos,no,2610611,0,0,0,2610611
+CICDDoS2019,DrDoS_UDP,positive_ddos,no,3134645,0,0,0,3134645
+CICDDoS2019,LDAP,positive_ddos,no,1915122,0,0,0,1915122
+CICDDoS2019,MSSQL,positive_ddos,no,5787453,0,0,0,5787453
+CICDDoS2019,NetBIOS,positive_ddos,no,3657497,0,0,0,3657497
+CICDDoS2019,Portmap,positive_ddos,no,186960,0,0,0,186960
+CICDDoS2019,Syn,positive_ddos,no,6473789,0,0,0,6473789
+CICDDoS2019,TFTP,positive_ddos,no,20082580,0,0,0,20082580
+CICDDoS2019,UDP,positive_ddos,no,3867155,0,0,0,3867155
+CICDDoS2019,UDP-lag,positive_ddos,no,366461,0,0,0,366461
+CICDDoS2019,UDPLag,positive_ddos,no,1873,0,0,0,1873
+CICDDoS2019,WebDDoS,positive_ddos,no,439,0,0,0,439

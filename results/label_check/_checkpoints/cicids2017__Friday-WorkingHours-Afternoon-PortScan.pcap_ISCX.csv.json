@@ -1,0 +1,18 @@
+{
+ "file": "cicids2017/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+ "dataset": "CICIDS2017",
+ "script_version": "1",
+ "size_bytes": 76906168,
+ "modified_unix": 1795577826.6583388,
+ "status": "ok",
+ "detail": "",
+ "records": 286467,
+ "blank_rows": 0,
+ "malformed_rows": 0,
+ "csv_error_rows": 0,
+ "label_counts": {
+  "BENIGN": 127537,
+  "PortScan": 158930
+ },
+ "seconds": 3.9
+}

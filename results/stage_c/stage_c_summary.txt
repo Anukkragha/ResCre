@@ -1,0 +1,64 @@
+﻿STAGE C REPORT (Gate 2 input). Status: PASS
+============================================================
+
+Seed 42, test size 0.3, stratified on the full label (Benign plus each DDoS label), one split per dataset.
+scikit-learn 1.8.0  (the split file is the record; keep it with this report)
+config.yaml SHA-256: ee966bd2bac2f72f15328a073789e26b7f69d4551ee2fcfa0e6899d75fafb36b
+
+1. Split sizes
+   CICIDS2017: train 14,000, test 6,000
+   CICIDS2018: train 14,000, test 6,000
+   CICDDoS2019: train 14,000, test 6,000
+
+2. Duplicates between test and training rows (counted, not removed; decision 19)
+   CICIDS2017: 98 test rows have model inputs equal to a training row; 0 of those have a different binary label
+   CICIDS2018: 258 test rows have model inputs equal to a training row; 0 of those have a different binary label
+   CICDDoS2019: 2,043 test rows have model inputs equal to a training row; 0 of those have a different binary label
+
+3. Validation checks
+   [PASS] CICIDS2017: rows in sample_cleaned.csv and sample_index.csv | expected 20000, found 20000
+   [PASS] CICIDS2017: the same sample_id values in both sample files | expected yes, found yes
+   [PASS] CICIDS2017: the two sample files agree row by row (file, line, label, binary) | expected yes, found yes
+   [PASS] CICIDS2017: benign and DDoS rows in the sample | expected 10,000 / 10,000, found 10,000 / 10,000
+   [PASS] CICIDS2017: sample ids unique | expected yes, found yes
+   [PASS] CICIDS2017: rows per allocation group equal Stage B's quotas | expected 20,000, found 20,000
+   [PASS] CICIDS2017: model inputs contain only numbers or empty cells | expected 0, found 0
+   [PASS] CICIDS2017: train and test rows cover the sample exactly once | expected 20000, found 20000
+   [PASS] CICIDS2017: test rows = 30% of the sample | expected 6,000, found 6,000
+   [PASS] CICIDS2017: benign rows in test (expected 3,000 of 10,000) | expected 3,000, found 3,000
+   [PASS] CICIDS2017: benign rows in train (expected 7,000 of 10,000) | expected 7,000, found 7,000
+   [PASS] CICIDS2017: DDoS rows in test (expected 3,000 of 10,000) | expected 3,000, found 3,000
+   [PASS] CICIDS2017: DDoS rows in train (expected 7,000 of 10,000) | expected 7,000, found 7,000
+   [PASS] CICIDS2017: each label's test count within 1 row of 30% | expected all labels, found largest gap 0.0 rows
+   [PASS] CICIDS2018: rows in sample_cleaned.csv and sample_index.csv | expected 20000, found 20000
+   [PASS] CICIDS2018: the same sample_id values in both sample files | expected yes, found yes
+   [PASS] CICIDS2018: the two sample files agree row by row (file, line, label, binary) | expected yes, found yes
+   [PASS] CICIDS2018: benign and DDoS rows in the sample | expected 10,000 / 10,000, found 10,000 / 10,000
+   [PASS] CICIDS2018: sample ids unique | expected yes, found yes
+   [PASS] CICIDS2018: rows per allocation group equal Stage B's quotas | expected 20,000, found 20,000
+   [PASS] CICIDS2018: model inputs contain only numbers or empty cells | expected 0, found 0
+   [PASS] CICIDS2018: train and test rows cover the sample exactly once | expected 20000, found 20000
+   [PASS] CICIDS2018: test rows = 30% of the sample | expected 6,000, found 6,000
+   [PASS] CICIDS2018: benign rows in test (expected 3,000 of 10,000) | expected 3,000, found 3,000
+   [PASS] CICIDS2018: benign rows in train (expected 7,000 of 10,000) | expected 7,000, found 7,000
+   [PASS] CICIDS2018: DDoS rows in test (expected 3,000 of 10,000) | expected 3,000, found 3,000
+   [PASS] CICIDS2018: DDoS rows in train (expected 7,000 of 10,000) | expected 7,000, found 7,000
+   [PASS] CICIDS2018: each label's test count within 1 row of 30% | expected all labels, found largest gap 0.5 rows
+   [PASS] CICDDoS2019: rows in sample_cleaned.csv and sample_index.csv | expected 20000, found 20000
+   [PASS] CICDDoS2019: the same sample_id values in both sample files | expected yes, found yes
+   [PASS] CICDDoS2019: the two sample files agree row by row (file, line, label, binary) | expected yes, found yes
+   [PASS] CICDDoS2019: benign and DDoS rows in the sample | expected 10,000 / 10,000, found 10,000 / 10,000
+   [PASS] CICDDoS2019: sample ids unique | expected yes, found yes
+   [PASS] CICDDoS2019: rows per allocation group equal Stage B's quotas | expected 20,000, found 20,000
+   [PASS] CICDDoS2019: model inputs contain only numbers or empty cells | expected 0, found 0
+   [PASS] CICDDoS2019: train and test rows cover the sample exactly once | expected 20000, found 20000
+   [PASS] CICDDoS2019: test rows = 30% of the sample | expected 6,000, found 6,000
+   [PASS] CICDDoS2019: benign rows in test (expected 3,000 of 10,000) | expected 3,000, found 3,000
+   [PASS] CICDDoS2019: benign rows in train (expected 7,000 of 10,000) | expected 7,000, found 7,000
+   [PASS] CICDDoS2019: DDoS rows in test (expected 3,000 of 10,000) | expected 3,000, found 3,000
+   [PASS] CICDDoS2019: DDoS rows in train (expected 7,000 of 10,000) | expected 7,000, found 7,000
+   [PASS] CICDDoS2019: each label's test count within 1 row of 30% | expected all labels, found largest gap 0.6 rows
+
+4. Not done in Stage C (by design)
+   - No duplicate removal (Gate 2 decides).
+   - No median fill, scaling, PCA, SMOTE or model training (Stages D to F).

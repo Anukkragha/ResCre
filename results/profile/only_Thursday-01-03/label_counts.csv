@@ -1,0 +1,4 @@
+﻿dataset,file,label_column_number,label_text,count,share_of_parsed_rows
+CICIDS2018,cicids2018/Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv,80,'Benign',238037,0.718874
+CICIDS2018,cicids2018/Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv,80,'Infilteration',93063,0.281051
+CICIDS2018,cicids2018/Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv,80,'Label',25,7.6e-05

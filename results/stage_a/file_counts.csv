@@ -1,0 +1,37 @@
+﻿dataset,file,status,rows_read,benign_rows,ddos_rows,excluded_rows,repeated_header_rows,rows_add_up,benign_negative_removed,ddos_negative_flagged,excluded_negative,clean_binary_rows,blank_rows,malformed_rows,csv_error_rows,lines_match,columns_in_header,header_vs_reference,names_missing_vs_reference,names_extra_vs_reference,nan_or_empty_cells,plus_inf_cells,minus_inf_cells,lines_with_bytes_not_utf8,bom_found,seconds
+CICDDoS2019,cicddos2019/01-12/DrDoS_DNS.csv,ok,5074413,3402,5071011,0,0,yes,0,0,0,5074413,0,0,0,yes,88,same as reference,,,31,324757,0,0,no,404.0
+CICDDoS2019,cicddos2019/01-12/DrDoS_LDAP.csv,ok,2181542,1612,2179930,0,0,yes,0,0,0,2181542,0,0,0,yes,88,same as reference,,,12,77288,0,0,no,356.5
+CICDDoS2019,cicddos2019/01-12/DrDoS_MSSQL.csv,ok,4524498,2006,4522492,0,0,yes,0,0,0,4524498,0,0,0,yes,88,same as reference,,,14,252918,0,0,no,771.4
+CICDDoS2019,cicddos2019/01-12/DrDoS_NetBIOS.csv,ok,4094986,1707,4093279,0,0,yes,0,0,0,4094986,0,0,0,yes,88,same as reference,,,8,259698,0,0,no,711.3
+CICDDoS2019,cicddos2019/01-12/DrDoS_NTP.csv,ok,1217007,14365,1202642,0,0,yes,0,0,0,1217007,0,0,0,yes,88,same as reference,,,31,14061,0,0,no,266.1
+CICDDoS2019,cicddos2019/01-12/DrDoS_SNMP.csv,ok,5161377,1507,5159870,0,0,yes,0,0,0,5161377,0,0,0,yes,88,same as reference,,,12,21234,0,0,no,911.5
+CICDDoS2019,cicddos2019/01-12/DrDoS_SSDP.csv,ok,2611374,763,2610611,0,0,yes,0,0,0,2611374,0,0,0,yes,88,same as reference,,,2,84098,0,0,no,555.5
+CICDDoS2019,cicddos2019/01-12/DrDoS_UDP.csv,ok,3136802,2157,3134645,0,0,yes,0,0,0,3136802,0,0,0,yes,88,same as reference,,,8,81338,0,0,no,3721.3
+CICDDoS2019,cicddos2019/01-12/Syn.csv,ok,1582681,392,1582289,0,0,yes,0,0,0,1582681,0,0,0,yes,88,same as reference,,,202277,202357,0,0,no,270.4
+CICDDoS2019,cicddos2019/01-12/TFTP.csv,ok,20107827,25247,20082580,0,0,yes,0,0,0,20107827,0,0,0,yes,88,same as reference,,,10497,1123025,0,0,no,4362.3
+CICDDoS2019,cicddos2019/01-12/UDPLag.csv,ok,370605,3705,366900,0,0,yes,0,0,0,370605,0,0,0,yes,88,same as reference,,,36132,36674,0,0,no,44.9
+CICDDoS2019,cicddos2019/03-11/LDAP.csv,ok,2113234,5124,2108110,0,0,yes,0,0,0,2113234,0,0,0,yes,88,same as reference,,,13,108211,0,0,no,350.6
+CICDDoS2019,cicddos2019/03-11/MSSQL.csv,ok,5775786,2794,5772992,0,0,yes,0,0,0,5775786,0,0,0,yes,88,same as reference,,,7,404427,0,0,no,1010.2
+CICDDoS2019,cicddos2019/03-11/NetBIOS.csv,ok,3455899,1321,3454578,0,0,yes,0,0,0,3455899,0,0,0,yes,88,same as reference,,,6,261114,0,0,no,590.2
+CICDDoS2019,cicddos2019/03-11/Portmap.csv,ok,191694,4734,186960,0,0,yes,0,0,0,191694,0,0,0,yes,88,same as reference,,,1,19599,0,0,no,11.5
+CICDDoS2019,cicddos2019/03-11/Syn.csv,ok,4320541,35790,4284751,0,0,yes,0,0,0,4320541,0,0,0,yes,88,same as reference,,,94,566058,0,0,no,306.5
+CICDDoS2019,cicddos2019/03-11/UDP.csv,ok,3782206,3134,3779072,0,0,yes,0,0,0,3782206,0,0,0,yes,88,same as reference,,,4,154090,0,0,no,338.9
+CICDDoS2019,cicddos2019/03-11/UDPLag.csv,ok,725165,4068,721097,0,0,yes,0,0,0,725165,0,0,0,yes,88,same as reference,,,3,101401,0,0,no,51.0
+CICIDS2017,cicids2017/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,ok,225745,97718,128027,0,0,yes,2,0,0,225743,0,0,0,yes,79,same as reference,,,4,64,0,0,no,14.1
+CICIDS2017,cicids2017/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,ok,286467,127537,0,158930,0,yes,36,0,0,127501,0,0,0,yes,79,same as reference,,,15,727,0,0,no,16.1
+CICIDS2017,cicids2017/Friday-WorkingHours-Morning.pcap_ISCX.csv,ok,191033,189067,0,1966,0,yes,9,0,0,189058,0,0,0,yes,79,same as reference,,,28,216,0,0,no,12.3
+CICIDS2017,cicids2017/Monday-WorkingHours.pcap_ISCX.csv,ok,529918,529918,0,0,0,yes,15,0,0,529903,0,0,0,yes,79,same as reference,,,64,810,0,0,no,34.3
+CICIDS2017,cicids2017/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,ok,288602,288566,0,36,0,yes,4,0,0,288562,0,0,0,yes,79,same as reference,,,18,396,0,0,no,17.4
+CICIDS2017,cicids2017/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,ok,170366,168186,0,2180,0,yes,11,0,0,168175,0,0,0,yes,79,same as reference,,,20,250,0,0,no,10.9
+CICIDS2017,cicids2017/Tuesday-WorkingHours.pcap_ISCX.csv,ok,445909,432074,0,13835,0,yes,17,0,0,432057,0,0,0,yes,79,same as reference,,,201,327,0,0,no,30.0
+CICIDS2017,cicids2017/Wednesday-workingHours.pcap_ISCX.csv,ok,692703,440031,0,252672,0,yes,21,0,0,440010,0,0,0,yes,79,same as reference,,,1008,1586,0,0,no,45.4
+CICIDS2018,cicids2018/Friday-02-03-2018_TrafficForML_CICFlowMeter.csv,ok,1048575,762384,0,286191,0,yes,0,0,0,762384,0,0,0,yes,80,same as reference,,,2558,5542,0,0,no,68.9
+CICIDS2018,cicids2018/Friday-16-02-2018_TrafficForML_CICFlowMeter.csv,ok,1048575,446772,0,601802,1,yes,0,0,0,446772,0,0,0,yes,80,same as reference,,,0,0,0,0,no,64.7
+CICIDS2018,cicids2018/Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,ok,1048575,1048009,0,566,0,yes,0,0,0,1048009,0,0,0,yes,80,same as reference,,,3754,7662,0,0,no,67.5
+CICIDS2018,cicids2018/Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv,ok,7948748,7372557,576191,0,0,yes,0,0,0,7948748,0,0,0,yes,84,names differ,,flow id; src ip; src port; dst ip,36767,82139,0,0,no,575.0
+CICIDS2018,cicids2018/Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv,ok,331125,238037,0,93063,25,yes,0,0,0,238037,0,0,0,yes,80,same as reference,,,1834,4004,0,0,no,21.0
+CICIDS2018,cicids2018/Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,ok,1048575,996077,0,52498,0,yes,0,0,0,996077,0,0,0,yes,80,same as reference,,,4921,11133,0,0,no,69.1
+CICIDS2018,cicids2018/Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,ok,1048575,1048213,0,362,0,yes,9,0,0,1048204,0,0,0,yes,80,same as reference,,,3569,7651,0,0,no,67.2
+CICIDS2018,cicids2018/Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,ok,1048575,667626,0,380949,0,yes,5,0,0,667621,0,0,0,yes,80,same as reference,,,2277,5371,0,0,no,63.9
+CICIDS2018,cicids2018/Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,ok,1048575,360833,687742,0,0,yes,0,0,0,1048575,0,0,0,yes,80,same as reference,,,0,0,0,0,no,64.8
+CICIDS2018,cicids2018/Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv,ok,613104,544200,0,68871,33,yes,0,0,0,544200,0,0,0,yes,80,same as reference,,,4041,8297,0,0,no,40.7

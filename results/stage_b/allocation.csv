@@ -1,0 +1,23 @@
+﻿dataset,label,kept_pool_count,quota,method
+CICIDS2017,DDoS,128027,10000,even share
+CICIDS2018,DDOS attack-LOIC-UDP,1730,1730,taken whole
+CICIDS2018,DDOS attack-HOIC,686012,4135,even share
+CICIDS2018,DDoS attacks-LOIC-HTTP,576191,4135,even share
+CICDDoS2019,WebDDoS,439,439,taken whole
+CICDDoS2019,DrDoS_DNS,5071011,563,"even share, +1 extra"
+CICDDoS2019,DrDoS_LDAP,2179930,563,"even share, +1 extra"
+CICDDoS2019,DrDoS_MSSQL,4522492,563,"even share, +1 extra"
+CICDDoS2019,DrDoS_NTP,1202642,563,"even share, +1 extra"
+CICDDoS2019,DrDoS_NetBIOS,4093279,563,"even share, +1 extra"
+CICDDoS2019,DrDoS_SNMP,5159870,563,"even share, +1 extra"
+CICDDoS2019,DrDoS_SSDP,2610611,563,"even share, +1 extra"
+CICDDoS2019,DrDoS_UDP,3134645,562,even share
+CICDDoS2019,LDAP,1915122,562,even share
+CICDDoS2019,MSSQL,5787453,562,even share
+CICDDoS2019,NetBIOS,3657497,562,even share
+CICDDoS2019,Portmap,186960,562,even share
+CICDDoS2019,Syn,6473789,562,even share
+CICDDoS2019,TFTP,20082580,562,even share
+CICDDoS2019,UDP,3867155,562,even share
+CICDDoS2019,UDP-lag,366461,562,even share
+CICDDoS2019,UDPLag,1873,562,even share

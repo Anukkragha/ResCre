@@ -1,0 +1,19 @@
+{
+ "file": "cicddos2019/03-11/UDP.csv",
+ "dataset": "CICDDoS2019",
+ "script_version": "1",
+ "size_bytes": 1792797298,
+ "modified_unix": 1796288672.4942653,
+ "status": "ok",
+ "detail": "",
+ "records": 3782206,
+ "blank_rows": 0,
+ "malformed_rows": 0,
+ "csv_error_rows": 0,
+ "label_counts": {
+  "MSSQL": 24392,
+  "BENIGN": 3134,
+  "UDP": 3754680
+ },
+ "seconds": 69.9
+}

@@ -1,0 +1,20 @@
+{
+ "file": "cicddos2019/03-11/UDPLag.csv",
+ "dataset": "CICDDoS2019",
+ "script_version": "1",
+ "size_bytes": 319793413,
+ "modified_unix": 1796288664.8195353,
+ "status": "ok",
+ "detail": "",
+ "records": 725165,
+ "blank_rows": 0,
+ "malformed_rows": 0,
+ "csv_error_rows": 0,
+ "label_counts": {
+  "UDP": 112475,
+  "BENIGN": 4068,
+  "UDPLag": 1873,
+  "Syn": 606749
+ },
+ "seconds": 14.5
+}

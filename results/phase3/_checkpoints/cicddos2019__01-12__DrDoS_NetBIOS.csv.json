@@ -1,0 +1,417 @@
+{
+ "dataset": "CICDDoS2019",
+ "file": "cicddos2019/01-12/DrDoS_NetBIOS.csv",
+ "script_version": "1",
+ "status": "ok",
+ "failure_detail": "",
+ "size_bytes": 1697479829,
+ "modified_unix": 1796287075.646545,
+ "sha256": "b0dbf6d712a021380cade45f753531a5860d0bfd4d338b4013ea5566d968329e",
+ "bom_found": false,
+ "header": [
+  "Unnamed: 0",
+  "Flow ID",
+  " Source IP",
+  " Source Port",
+  " Destination IP",
+  " Destination Port",
+  " Protocol",
+  " Timestamp",
+  " Flow Duration",
+  " Total Fwd Packets",
+  " Total Backward Packets",
+  "Total Length of Fwd Packets",
+  " Total Length of Bwd Packets",
+  " Fwd Packet Length Max",
+  " Fwd Packet Length Min",
+  " Fwd Packet Length Mean",
+  " Fwd Packet Length Std",
+  "Bwd Packet Length Max",
+  " Bwd Packet Length Min",
+  " Bwd Packet Length Mean",
+  " Bwd Packet Length Std",
+  "Flow Bytes/s",
+  " Flow Packets/s",
+  " Flow IAT Mean",
+  " Flow IAT Std",
+  " Flow IAT Max",
+  " Flow IAT Min",
+  "Fwd IAT Total",
+  " Fwd IAT Mean",
+  " Fwd IAT Std",
+  " Fwd IAT Max",
+  " Fwd IAT Min",
+  "Bwd IAT Total",
+  " Bwd IAT Mean",
+  " Bwd IAT Std",
+  " Bwd IAT Max",
+  " Bwd IAT Min",
+  "Fwd PSH Flags",
+  " Bwd PSH Flags",
+  " Fwd URG Flags",
+  " Bwd URG Flags",
+  " Fwd Header Length",
+  " Bwd Header Length",
+  "Fwd Packets/s",
+  " Bwd Packets/s",
+  " Min Packet Length",
+  " Max Packet Length",
+  " Packet Length Mean",
+  " Packet Length Std",
+  " Packet Length Variance",
+  "FIN Flag Count",
+  " SYN Flag Count",
+  " RST Flag Count",
+  " PSH Flag Count",
+  " ACK Flag Count",
+  " URG Flag Count",
+  " CWE Flag Count",
+  " ECE Flag Count",
+  " Down/Up Ratio",
+  " Average Packet Size",
+  " Avg Fwd Segment Size",
+  " Avg Bwd Segment Size",
+  " Fwd Header Length.1",
+  "Fwd Avg Bytes/Bulk",
+  " Fwd Avg Packets/Bulk",
+  " Fwd Avg Bulk Rate",
+  " Bwd Avg Bytes/Bulk",
+  " Bwd Avg Packets/Bulk",
+  "Bwd Avg Bulk Rate",
+  "Subflow Fwd Packets",
+  " Subflow Fwd Bytes",
+  " Subflow Bwd Packets",
+  " Subflow Bwd Bytes",
+  "Init_Win_bytes_forward",
+  " Init_Win_bytes_backward",
+  " act_data_pkt_fwd",
+  " min_seg_size_forward",
+  "Active Mean",
+  " Active Std",
+  " Active Max",
+  " Active Min",
+  "Idle Mean",
+  " Idle Std",
+  " Idle Max",
+  " Idle Min",
+  "SimillarHTTP",
+  " Inbound",
+  " Label"
+ ],
+ "roles": {
+  "duration": 8,
+  "bytes": 21,
+  "packets": 22,
+  "simhttp": 85,
+  "label": 87
+ },
+ "has_simhttp": true,
+ "simhttp_overflow": false,
+ "raw_line_count": 4094987,
+ "records_after_header": 4094986,
+ "blank_rows": 0,
+ "malformed_rows": 0,
+ "csv_error_rows": 0,
+ "rows_read": 4094986,
+ "chunks": 21,
+ "lines_match": true,
+ "flush_match": true,
+ "combos": [
+  [
+   "BENIGN",
+   "positive",
+   "finite",
+   "finite",
+   1687
+  ],
+  [
+   "BENIGN",
+   "zero",
+   "+inf",
+   "+inf",
+   18
+  ],
+  [
+   "BENIGN",
+   "zero",
+   "nan",
+   "+inf",
+   2
+  ],
+  [
+   "DrDoS_NetBIOS",
+   "positive",
+   "finite",
+   "finite",
+   3963446
+  ],
+  [
+   "DrDoS_NetBIOS",
+   "zero",
+   "+inf",
+   "+inf",
+   129827
+  ],
+  [
+   "DrDoS_NetBIOS",
+   "zero",
+   "nan",
+   "+inf",
+   6
+  ]
+ ],
+ "simhttp": [
+  [
+   "BENIGN",
+   "0",
+   1648
+  ],
+  [
+   "BENIGN",
+   "0.gravatar.com/avatar/?s=40&d=mm&r=g",
+   1
+  ],
+  [
+   "BENIGN",
+   "1.gravatar.com/avatar/?s=40&d=mm&r=g",
+   1
+  ],
+  [
+   "BENIGN",
+   "1.gravatar.com/avatar/?s=48&d=mm&r=g",
+   2
+  ],
+  [
+   "BENIGN",
+   "2.gravatar.com/avatar/?s=40&d=mm&r=g",
+   1
+  ],
+  [
+   "BENIGN",
+   "2.gravatar.com/avatar/?s=48&d=mm&r=g",
+   1
+  ],
+  [
+   "BENIGN",
+   "detectportal.firefox.com/success.txt",
+   2
+  ],
+  [
+   "BENIGN",
+   "drmokhberi.ca/2018/04/18/installing-docker-ce-on-ubuntu-17-10-artful-aardvark/",
+   1
+  ],
+  [
+   "BENIGN",
+   "drmokhberi.ca/2018/07/22/how-to-set-up-password-authentication-with-apache-on-ubuntu-16-04/",
+   1
+  ],
+  [
+   "BENIGN",
+   "drmokhberi.ca/favicon.ico",
+   2
+  ],
+  [
+   "BENIGN",
+   "drmokhberi.ca/wp-content/themes/donovan/assets/icons/genericons-neue.svg",
+   1
+  ],
+  [
+   "BENIGN",
+   "drmokhberi.ca/wp-content/uploads/2018/07/linux_copy.jpg",
+   1
+  ],
+  [
+   "BENIGN",
+   "en.drshno.com/",
+   1
+  ],
+  [
+   "BENIGN",
+   "en.drshno.com/index.php/hair-transplant/dictionary-of-hair-transplantation/",
+   1
+  ],
+  [
+   "BENIGN",
+   "en.drshno.com/index.php/hair/hair-diseases/hair-diseases-in-general/",
+   1
+  ],
+  [
+   "BENIGN",
+   "en.drshno.com/wp-content/themes/enfold/config-layerslider/LayerSlider/static/layerslider/skins/fullwidth/skin.css",
+   2
+  ],
+  [
+   "BENIGN",
+   "en.drshno.com/wp-content/themes/enfold/config-templatebuilder/avia-template-builder/assets/fonts/entypo-fontello.woff?v=3",
+   1
+  ],
+  [
+   "BENIGN",
+   "en.drshno.com/wp-content/themes/enfold/css/grid.css?ver=2",
+   1
+  ],
+  [
+   "BENIGN",
+   "en.drshno.com/wp-content/uploads/2015/12/sa1-1030x304.jpg",
+   1
+  ],
+  [
+   "BENIGN",
+   "ocsp.comodoca.com/",
+   4
+  ],
+  [
+   "BENIGN",
+   "ocsp.digicert.com/",
+   5
+  ],
+  [
+   "BENIGN",
+   "ocsp.netsolssl.com/",
+   1
+  ],
+  [
+   "BENIGN",
+   "ocsp.pki.goog/GTSGIAG3",
+   12
+  ],
+  [
+   "BENIGN",
+   "pagead2.googlesyndication.com/pagead/gen_204?id=ama&atf=1&url=http%3A%2F%2Fen.drshno.com%2F",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/conpot-installation-evaluation/",
+   2
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/cowrie-honeypot-on-ubuntu/",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/resume/",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/wp-content/plugins/spin360/spin360.css?ver=4.9.8",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/wp-content/plugins/wpdiscuz/utils/captcha/captcha.php?key=c5c02ad6ccfa19",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/wp-content/plugins/wpdiscuz/utils/captcha/captcha.php?key=c5c02ad6ccfe01",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/wp-content/plugins/wpdiscuz/utils/captcha/captcha.php?key=c5c02ae7d73910",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/wp-content/plugins/wpdiscuz/utils/captcha/captcha.php?key=c5c02af64aca9e",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/wp-content/plugins/wpdiscuz/utils/captcha/captcha.php?key=c5c02af64acd1d",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/wp-content/themes/enfold/css/custom.css?ver=2",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/wp-content/uploads/2017/09/honeypot_big_logo-c551a80e-845x321.png",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/wp-content/uploads/2017/09/logo2.png",
+   1
+  ],
+  [
+   "BENIGN",
+   "tile-service.weather.microsoft.com/en-US/livetile/preinstall?region=US&appid=C98EA5B0842DBB9405BBF071E1DA76512D21FE36&FORM=Threshold",
+   1
+  ],
+  [
+   "DrDoS_NetBIOS",
+   "0",
+   4093215
+  ],
+  [
+   "DrDoS_NetBIOS",
+   "192.168.50.1/",
+   2
+  ],
+  [
+   "DrDoS_NetBIOS",
+   "205.174.165.72/c.php",
+   51
+  ],
+  [
+   "DrDoS_NetBIOS",
+   "205.174.165.72/c.php?ip=100.102.229.123",
+   1
+  ],
+  [
+   "DrDoS_NetBIOS",
+   "205.174.165.72/c.php?ip=192.105.0.2",
+   1
+  ],
+  [
+   "DrDoS_NetBIOS",
+   "205.174.165.72/c.php?ip=192.168.0.11",
+   1
+  ],
+  [
+   "DrDoS_NetBIOS",
+   "205.174.165.72/c.php?ip=192.168.1.11",
+   1
+  ],
+  [
+   "DrDoS_NetBIOS",
+   "205.174.165.72/c.php?ip=192.168.1.69",
+   1
+  ],
+  [
+   "DrDoS_NetBIOS",
+   "205.174.165.72/c.php?ip=192.168.2.102",
+   1
+  ],
+  [
+   "DrDoS_NetBIOS",
+   "205.174.165.72/c.php?ip=192.168.5.101",
+   1
+  ],
+  [
+   "DrDoS_NetBIOS",
+   "205.174.165.72/c.php?ip=196.225.61.240",
+   1
+  ],
+  [
+   "DrDoS_NetBIOS",
+   "205.174.165.72:80/",
+   1
+  ],
+  [
+   "DrDoS_NetBIOS",
+   "205.174.165.72null",
+   2
+  ]
+ ],
+ "errors": [],
+ "seconds": 47.7
+}

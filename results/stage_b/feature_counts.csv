@@ -1,0 +1,4 @@
+﻿dataset,files,raw_columns_min,raw_columns_max,identifiers_dropped,constants_dropped,repeated_columns_dropped,simillarhttp_in_clean_data,label_columns,model_inputs
+CICIDS2017,8,79,79,Destination Port,8,Fwd Header Length,no,1,68
+CICIDS2018,10,80,84,"Dst IP, Dst Port, Flow ID, Src IP, Src Port, Timestamp",8,none,no,1,69
+CICDDoS2019,18,88,88,"Destination IP, Destination Port, Flow ID, Source IP, Source Port, Timestamp, Unnamed: 0",12,none,yes,1,67

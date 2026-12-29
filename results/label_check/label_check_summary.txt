@@ -1,0 +1,320 @@
+LABEL CHECK: which labels are in which raw file (observation O8)
+========================================================================
+Read-only. The raw CSV files were not changed and nothing was removed.
+Labels are shown as written in the file. ascii() makes hidden spaces and
+odd characters visible, so 'DDoS ' shows its trailing space.
+
+1. EACH FILE
+
+cicddos2019/01-12/DrDoS_DNS.csv   (CICDDoS2019)   status: ok
+    rows counted: 5,074,413   same as Phase 3: yes
+    distinct labels: 2   most common: 'DrDoS_DNS' (99.93%)
+      'DrDoS_DNS'                                  5,071,011    99.93%  positive_ddos
+      'BENIGN'                                         3,402     0.07%  benign
+
+cicddos2019/01-12/DrDoS_LDAP.csv   (CICDDoS2019)   status: ok
+    rows counted: 2,181,542   same as Phase 3: yes
+    distinct labels: 2   most common: 'DrDoS_LDAP' (99.93%)
+      'DrDoS_LDAP'                                 2,179,930    99.93%  positive_ddos
+      'BENIGN'                                         1,612     0.07%  benign
+
+cicddos2019/01-12/DrDoS_MSSQL.csv   (CICDDoS2019)   status: ok
+    rows counted: 4,524,498   same as Phase 3: yes
+    distinct labels: 2   most common: 'DrDoS_MSSQL' (99.96%)
+      'DrDoS_MSSQL'                                4,522,492    99.96%  positive_ddos
+      'BENIGN'                                         2,006     0.04%  benign
+
+cicddos2019/01-12/DrDoS_NetBIOS.csv   (CICDDoS2019)   status: ok
+    rows counted: 4,094,986   same as Phase 3: yes
+    distinct labels: 2   most common: 'DrDoS_NetBIOS' (99.96%)
+      'DrDoS_NetBIOS'                              4,093,279    99.96%  positive_ddos
+      'BENIGN'                                         1,707     0.04%  benign
+
+cicddos2019/01-12/DrDoS_NTP.csv   (CICDDoS2019)   status: ok
+    rows counted: 1,217,007   same as Phase 3: yes
+    distinct labels: 2   most common: 'DrDoS_NTP' (98.82%)
+      'DrDoS_NTP'                                  1,202,642    98.82%  positive_ddos
+      'BENIGN'                                        14,365     1.18%  benign
+
+cicddos2019/01-12/DrDoS_SNMP.csv   (CICDDoS2019)   status: ok
+    rows counted: 5,161,377   same as Phase 3: yes
+    distinct labels: 2   most common: 'DrDoS_SNMP' (99.97%)
+      'DrDoS_SNMP'                                 5,159,870    99.97%  positive_ddos
+      'BENIGN'                                         1,507     0.03%  benign
+
+cicddos2019/01-12/DrDoS_SSDP.csv   (CICDDoS2019)   status: ok
+    rows counted: 2,611,374   same as Phase 3: yes
+    distinct labels: 2   most common: 'DrDoS_SSDP' (99.97%)
+      'DrDoS_SSDP'                                 2,610,611    99.97%  positive_ddos
+      'BENIGN'                                           763     0.03%  benign
+
+cicddos2019/01-12/DrDoS_UDP.csv   (CICDDoS2019)   status: ok
+    rows counted: 3,136,802   same as Phase 3: yes
+    distinct labels: 2   most common: 'DrDoS_UDP' (99.93%)
+      'DrDoS_UDP'                                  3,134,645    99.93%  positive_ddos
+      'BENIGN'                                         2,157     0.07%  benign
+
+cicddos2019/01-12/Syn.csv   (CICDDoS2019)   status: ok
+    rows counted: 1,582,681   same as Phase 3: yes
+    distinct labels: 2   most common: 'Syn' (99.98%)
+      'Syn'                                        1,582,289    99.98%  positive_ddos
+      'BENIGN'                                           392     0.02%  benign
+
+cicddos2019/01-12/TFTP.csv   (CICDDoS2019)   status: ok
+    rows counted: 20,107,827   same as Phase 3: yes
+    distinct labels: 2   most common: 'TFTP' (99.87%)
+      'TFTP'                                      20,082,580    99.87%  positive_ddos
+      'BENIGN'                                        25,247     0.13%  benign
+
+cicddos2019/01-12/UDPLag.csv   (CICDDoS2019)   status: ok
+    rows counted: 370,605   same as Phase 3: yes
+    distinct labels: 3   most common: 'UDP-lag' (98.88%)
+      'UDP-lag'                                      366,461    98.88%  positive_ddos
+      'BENIGN'                                         3,705     1.00%  benign
+      'WebDDoS'                                          439     0.12%  positive_ddos
+
+cicddos2019/03-11/LDAP.csv   (CICDDoS2019)   status: ok
+    rows counted: 2,113,234   same as Phase 3: yes
+    distinct labels: 3   most common: 'LDAP' (90.16%)
+      'LDAP'                                       1,905,191    90.16%  positive_ddos
+      'NetBIOS'                                      202,919     9.60%  positive_ddos
+      'BENIGN'                                         5,124     0.24%  benign
+
+cicddos2019/03-11/MSSQL.csv   (CICDDoS2019)   status: ok
+    rows counted: 5,775,786   same as Phase 3: yes
+    distinct labels: 3   most common: 'MSSQL' (99.78%)
+      'MSSQL'                                      5,763,061    99.78%  positive_ddos
+      'LDAP'                                           9,931     0.17%  positive_ddos
+      'BENIGN'                                         2,794     0.05%  benign
+
+cicddos2019/03-11/NetBIOS.csv   (CICDDoS2019)   status: ok
+    rows counted: 3,455,899   same as Phase 3: yes
+    distinct labels: 2   most common: 'NetBIOS' (99.96%)
+      'NetBIOS'                                    3,454,578    99.96%  positive_ddos
+      'BENIGN'                                         1,321     0.04%  benign
+
+cicddos2019/03-11/Portmap.csv   (CICDDoS2019)   status: ok
+    rows counted: 191,694   same as Phase 3: yes
+    distinct labels: 2   most common: 'Portmap' (97.53%)
+      'Portmap'                                      186,960    97.53%  positive_ddos
+      'BENIGN'                                         4,734     2.47%  benign
+
+cicddos2019/03-11/Syn.csv   (CICDDoS2019)   status: ok
+    rows counted: 4,320,541   same as Phase 3: yes
+    distinct labels: 2   most common: 'Syn' (99.17%)
+      'Syn'                                        4,284,751    99.17%  positive_ddos
+      'BENIGN'                                        35,790     0.83%  benign
+
+cicddos2019/03-11/UDP.csv   (CICDDoS2019)   status: ok
+    rows counted: 3,782,206   same as Phase 3: yes
+    distinct labels: 3   most common: 'UDP' (99.27%)
+      'UDP'                                        3,754,680    99.27%  positive_ddos
+      'MSSQL'                                         24,392     0.64%  positive_ddos
+      'BENIGN'                                         3,134     0.08%  benign
+
+cicddos2019/03-11/UDPLag.csv   (CICDDoS2019)   status: ok
+    rows counted: 725,165   same as Phase 3: yes
+    distinct labels: 4   most common: 'Syn' (83.67%)
+      'Syn'                                          606,749    83.67%  positive_ddos
+      'UDP'                                          112,475    15.51%  positive_ddos
+      'BENIGN'                                         4,068     0.56%  benign
+      'UDPLag'                                         1,873     0.26%  positive_ddos
+
+cicids2017/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv   (CICIDS2017)   status: ok
+    rows counted: 225,745   same as Phase 3: yes
+    distinct labels: 2   most common: 'DDoS' (56.71%)
+      'DDoS'                                         128,027    56.71%  positive_ddos
+      'BENIGN'                                        97,718    43.29%  benign
+
+cicids2017/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv   (CICIDS2017)   status: ok
+    rows counted: 286,467   same as Phase 3: yes
+    distinct labels: 2   most common: 'PortScan' (55.48%)
+      'PortScan'                                     158,930    55.48%  excluded_attacks
+      'BENIGN'                                       127,537    44.52%  benign
+
+cicids2017/Friday-WorkingHours-Morning.pcap_ISCX.csv   (CICIDS2017)   status: ok
+    rows counted: 191,033   same as Phase 3: yes
+    distinct labels: 2   most common: 'BENIGN' (98.97%)
+      'BENIGN'                                       189,067    98.97%  benign
+      'Bot'                                            1,966     1.03%  excluded_attacks
+
+cicids2017/Monday-WorkingHours.pcap_ISCX.csv   (CICIDS2017)   status: ok
+    rows counted: 529,918   same as Phase 3: yes
+    distinct labels: 1   most common: 'BENIGN' (100.00%)
+      'BENIGN'                                       529,918   100.00%  benign
+
+cicids2017/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv   (CICIDS2017)   status: ok
+    rows counted: 288,602   same as Phase 3: yes
+    distinct labels: 2   most common: 'BENIGN' (99.99%)
+      'BENIGN'                                       288,566    99.99%  benign
+      'Infiltration'                                      36     0.01%  excluded_attacks
+
+cicids2017/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv   (CICIDS2017)   status: ok
+    rows counted: 170,366   same as Phase 3: yes
+    distinct labels: 4   most common: 'BENIGN' (98.72%)
+      'BENIGN'                                       168,186    98.72%  benign
+      'Web Attack \ufffd Brute Force'                  1,507     0.88%  excluded_attacks
+      'Web Attack \ufffd XSS'                            652     0.38%  excluded_attacks
+      'Web Attack \ufffd Sql Injection'                   21     0.01%  excluded_attacks
+
+cicids2017/Tuesday-WorkingHours.pcap_ISCX.csv   (CICIDS2017)   status: ok
+    rows counted: 445,909   same as Phase 3: yes
+    distinct labels: 3   most common: 'BENIGN' (96.90%)
+      'BENIGN'                                       432,074    96.90%  benign
+      'FTP-Patator'                                    7,938     1.78%  excluded_attacks
+      'SSH-Patator'                                    5,897     1.32%  excluded_attacks
+
+cicids2017/Wednesday-workingHours.pcap_ISCX.csv   (CICIDS2017)   status: ok
+    rows counted: 692,703   same as Phase 3: yes
+    distinct labels: 6   most common: 'BENIGN' (63.52%)
+      'BENIGN'                                       440,031    63.52%  benign
+      'DoS Hulk'                                     231,073    33.36%  excluded_attacks
+      'DoS GoldenEye'                                 10,293     1.49%  excluded_attacks
+      'DoS slowloris'                                  5,796     0.84%  excluded_attacks
+      'DoS Slowhttptest'                               5,499     0.79%  excluded_attacks
+      'Heartbleed'                                        11     0.00%  excluded_attacks
+
+cicids2018/Friday-02-03-2018_TrafficForML_CICFlowMeter.csv   (CICIDS2018)   status: ok
+    rows counted: 1,048,575   same as Phase 3: yes
+    distinct labels: 2   most common: 'Benign' (72.71%)
+      'Benign'                                       762,384    72.71%  benign
+      'Bot'                                          286,191    27.29%  excluded_attacks
+
+cicids2018/Friday-16-02-2018_TrafficForML_CICFlowMeter.csv   (CICIDS2018)   status: ok
+    rows counted: 1,048,575   same as Phase 3: yes
+    distinct labels: 4   most common: 'DoS attacks-Hulk' (44.05%)
+      'DoS attacks-Hulk'                             461,912    44.05%  excluded_attacks
+      'Benign'                                       446,772    42.61%  benign
+      'DoS attacks-SlowHTTPTest'                     139,890    13.34%  excluded_attacks
+      'Label'                                              1     0.00%  header_copy
+
+cicids2018/Friday-23-02-2018_TrafficForML_CICFlowMeter.csv   (CICIDS2018)   status: ok
+    rows counted: 1,048,575   same as Phase 3: yes
+    distinct labels: 4   most common: 'Benign' (99.95%)
+      'Benign'                                     1,048,009    99.95%  benign
+      'Brute Force -Web'                                 362     0.03%  excluded_attacks
+      'Brute Force -XSS'                                 151     0.01%  excluded_attacks
+      'SQL Injection'                                     53     0.01%  excluded_attacks
+
+cicids2018/Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv   (CICIDS2018)   status: ok
+    rows counted: 7,948,748   same as Phase 3: yes
+    distinct labels: 2   most common: 'Benign' (92.75%)
+      'Benign'                                     7,372,557    92.75%  benign
+      'DDoS attacks-LOIC-HTTP'                       576,191     7.25%  positive_ddos
+
+cicids2018/Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv   (CICIDS2018)   status: ok
+    rows counted: 331,125   same as Phase 3: yes
+    distinct labels: 3   most common: 'Benign' (71.89%)
+      'Benign'                                       238,037    71.89%  benign
+      'Infilteration'                                 93,063    28.11%  excluded_attacks
+      'Label'                                             25     0.01%  header_copy
+
+cicids2018/Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv   (CICIDS2018)   status: ok
+    rows counted: 1,048,575   same as Phase 3: yes
+    distinct labels: 3   most common: 'Benign' (94.99%)
+      'Benign'                                       996,077    94.99%  benign
+      'DoS attacks-GoldenEye'                         41,508     3.96%  excluded_attacks
+      'DoS attacks-Slowloris'                         10,990     1.05%  excluded_attacks
+
+cicids2018/Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv   (CICIDS2018)   status: ok
+    rows counted: 1,048,575   same as Phase 3: yes
+    distinct labels: 4   most common: 'Benign' (99.97%)
+      'Benign'                                     1,048,213    99.97%  benign
+      'Brute Force -Web'                                 249     0.02%  excluded_attacks
+      'Brute Force -XSS'                                  79     0.01%  excluded_attacks
+      'SQL Injection'                                     34     0.00%  excluded_attacks
+
+cicids2018/Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv   (CICIDS2018)   status: ok
+    rows counted: 1,048,575   same as Phase 3: yes
+    distinct labels: 3   most common: 'Benign' (63.67%)
+      'Benign'                                       667,626    63.67%  benign
+      'FTP-BruteForce'                               193,360    18.44%  excluded_attacks
+      'SSH-Bruteforce'                               187,589    17.89%  excluded_attacks
+
+cicids2018/Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv   (CICIDS2018)   status: ok
+    rows counted: 1,048,575   same as Phase 3: yes
+    distinct labels: 3   most common: 'DDOS attack-HOIC' (65.42%)
+      'DDOS attack-HOIC'                             686,012    65.42%  positive_ddos
+      'Benign'                                       360,833    34.41%  benign
+      'DDOS attack-LOIC-UDP'                           1,730     0.16%  positive_ddos
+
+cicids2018/Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv   (CICIDS2018)   status: ok
+    rows counted: 613,104   same as Phase 3: yes
+    distinct labels: 3   most common: 'Benign' (88.76%)
+      'Benign'                                       544,200    88.76%  benign
+      'Infilteration'                                 68,871    11.23%  excluded_attacks
+      'Label'                                             33     0.01%  header_copy
+
+2. EACH LABEL ACROSS ALL FILES
+   (files = how many of the 36 files contain this label)
+    'Benign'                                    13,484,708   in 10 file(s)   benign
+    'BENIGN'                                     2,386,925   in 26 file(s)   benign
+    'DoS attacks-Hulk'                             461,912   in  1 file(s)   excluded_attacks
+    'Bot'                                          288,157   in  2 file(s)   excluded_attacks
+    'DoS Hulk'                                     231,073   in  1 file(s)   excluded_attacks
+    'FTP-BruteForce'                               193,360   in  1 file(s)   excluded_attacks
+    'SSH-Bruteforce'                               187,589   in  1 file(s)   excluded_attacks
+    'Infilteration'                                161,934   in  2 file(s)   excluded_attacks
+    'PortScan'                                     158,930   in  1 file(s)   excluded_attacks
+    'DoS attacks-SlowHTTPTest'                     139,890   in  1 file(s)   excluded_attacks
+    'DoS attacks-GoldenEye'                         41,508   in  1 file(s)   excluded_attacks
+    'DoS attacks-Slowloris'                         10,990   in  1 file(s)   excluded_attacks
+    'DoS GoldenEye'                                 10,293   in  1 file(s)   excluded_attacks
+    'FTP-Patator'                                    7,938   in  1 file(s)   excluded_attacks
+    'SSH-Patator'                                    5,897   in  1 file(s)   excluded_attacks
+    'DoS slowloris'                                  5,796   in  1 file(s)   excluded_attacks
+    'DoS Slowhttptest'                               5,499   in  1 file(s)   excluded_attacks
+    'Web Attack \ufffd Brute Force'                  1,507   in  1 file(s)   excluded_attacks
+    'Web Attack \ufffd XSS'                            652   in  1 file(s)   excluded_attacks
+    'Brute Force -Web'                                 611   in  2 file(s)   excluded_attacks
+    'Brute Force -XSS'                                 230   in  2 file(s)   excluded_attacks
+    'SQL Injection'                                     87   in  2 file(s)   excluded_attacks
+    'Infiltration'                                      36   in  1 file(s)   excluded_attacks
+    'Web Attack \ufffd Sql Injection'                   21   in  1 file(s)   excluded_attacks
+    'Heartbleed'                                        11   in  1 file(s)   excluded_attacks
+    'Label'                                             59   in  3 file(s)   header_copy
+    'TFTP'                                      20,082,580   in  1 file(s)   positive_ddos
+    'Syn'                                        6,473,789   in  3 file(s)   positive_ddos
+    'MSSQL'                                      5,787,453   in  2 file(s)   positive_ddos
+    'DrDoS_SNMP'                                 5,159,870   in  1 file(s)   positive_ddos
+    'DrDoS_DNS'                                  5,071,011   in  1 file(s)   positive_ddos
+    'DrDoS_MSSQL'                                4,522,492   in  1 file(s)   positive_ddos
+    'DrDoS_NetBIOS'                              4,093,279   in  1 file(s)   positive_ddos
+    'UDP'                                        3,867,155   in  2 file(s)   positive_ddos
+    'NetBIOS'                                    3,657,497   in  2 file(s)   positive_ddos
+    'DrDoS_UDP'                                  3,134,645   in  1 file(s)   positive_ddos
+    'DrDoS_SSDP'                                 2,610,611   in  1 file(s)   positive_ddos
+    'DrDoS_LDAP'                                 2,179,930   in  1 file(s)   positive_ddos
+    'LDAP'                                       1,915,122   in  2 file(s)   positive_ddos
+    'DrDoS_NTP'                                  1,202,642   in  1 file(s)   positive_ddos
+    'DDOS attack-HOIC'                             686,012   in  1 file(s)   positive_ddos
+    'DDoS attacks-LOIC-HTTP'                       576,191   in  1 file(s)   positive_ddos
+    'UDP-lag'                                      366,461   in  1 file(s)   positive_ddos
+    'Portmap'                                      186,960   in  1 file(s)   positive_ddos
+    'DDoS'                                         128,027   in  1 file(s)   positive_ddos
+    'UDPLag'                                         1,873   in  1 file(s)   positive_ddos
+    'DDOS attack-LOIC-UDP'                           1,730   in  1 file(s)   positive_ddos
+    'WebDDoS'                                          439   in  1 file(s)   positive_ddos
+
+3. CHECKS
+    files counted: 36 of 36
+    files whose row count differs from Phase 3: none
+    files with more than one label: 35
+
+    Dataset totals (Stage A expects):
+      CICIDS2017       2,830,743   expected      2,830,743   OK
+      CICIDS2018      16,233,002   expected     16,233,002   OK
+      CICDDoS2019     70,427,637   expected     70,427,637   OK
+
+    Role totals (Stage A expects):
+      benign                15,871,633   expected     15,871,633   OK
+      positive_ddos         71,705,769   expected     71,705,769   OK
+      excluded_attacks       1,913,921   expected      1,913,921   OK
+      header_copy                   59   expected             59   OK
+
+    Labels not in config.yaml: none
+
+4. HOW TO READ THIS
+    Compare each file's labels with its file name (section 1).
+    A file that holds labels from another attack is the mismatch in observation O8.
+    This check changes nothing. It only records what the files contain.

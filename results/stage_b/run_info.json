@@ -1,0 +1,19 @@
+{
+  "script_version": "1",
+  "status": "PASS",
+  "python": "3.14.2",
+  "pandas": "3.0.2",
+  "numpy": "2.4.4",
+  "seed": 42,
+  "sample_rows_per_class": 10000,
+  "chunk_size": 200000,
+  "config_sha256": "ee966bd2bac2f72f15328a073789e26b7f69d4551ee2fcfa0e6899d75fafb36b",
+  "constants_file_sha256": "87658807b25c54c34044113c65109cae5a884544b2a5fd05ef32677869bce631",
+  "raw_root": "D:\\ResCre\\ddos-research-credit\\ddos-research-credit\\data\\raw",
+  "test_mode": false,
+  "files_read_ok": 36,
+  "files_total": 36,
+  "seconds": 7521.0,
+  "samples_written": true,
+  "stopped_at": ""
+}

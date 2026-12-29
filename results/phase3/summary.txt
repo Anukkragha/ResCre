@@ -1,0 +1,114 @@
+PHASE 3 SUMMARY - zero flow duration and non-finite flow rates
+Read-only check: no raw file was changed, cleaned, dropped or replaced.
+
+Files: 36 | read to the end: 36 | skipped: 0
+Rows analysed: 89,491,382 (same row rule as Phase 1 'parsed_rows')
+
+1. ZERO FLOW DURATION (Flow Duration = 0)
+   CICDDoS2019: 2,170,750 of 70,427,637 rows (3.0822%)
+   CICIDS2017: 2,867 of 2,830,743 rows (0.1013%)
+   CICIDS2018: 95,760 of 16,233,002 rows (0.5899%)
+   All datasets: 2,269,377 of 89,491,382 rows (2.5359%)
+   Counts per label: duration_by_label.csv
+
+2. NON-FINITE FLOW RATES (number of rows)
+   CICDDoS2019 (rows: 70,427,637)
+     Flow Bytes/s:   NaN 249,152 | +inf 1,921,598 | -inf 0
+     Flow Packets/s: NaN 0 | +inf 2,170,750 | -inf 0
+   CICIDS2017 (rows: 2,830,743)
+     Flow Bytes/s:   NaN 1,358 | +inf 1,509 | -inf 0
+     Flow Packets/s: NaN 0 | +inf 2,867 | -inf 0
+   CICIDS2018 (rows: 16,233,002)
+     Flow Bytes/s:   NaN 59,721 | +inf 36,039 | -inf 0
+     Flow Packets/s: NaN 0 | +inf 95,760 | -inf 0
+   Counts per label: flow_rates_by_label.csv
+
+3. DOES ZERO DURATION EXPLAIN THE NON-FINITE VALUES?
+   Non-finite = NaN, +inf or -inf. If zero duration causes them, every non-finite
+   row should have zero duration (tests A and B), and no zero-duration row should
+   have a finite rate (test C).
+   CICDDoS2019
+     A. non-finite Flow Bytes/s rows with zero duration: 2,170,750 of 2,170,750 rows (100.0000%)
+     B. non-finite Flow Packets/s rows with zero duration: 2,170,750 of 2,170,750 rows (100.0000%)
+     C. zero-duration rows with a finite rate (expected 0): 0
+     D. non-finite rows (either column) with non-zero duration: 0
+     Verdict: SUPPORTED by these counts (rows occur together; this is not proof of cause)
+   CICIDS2017
+     A. non-finite Flow Bytes/s rows with zero duration: 2,867 of 2,867 rows (100.0000%)
+     B. non-finite Flow Packets/s rows with zero duration: 2,867 of 2,867 rows (100.0000%)
+     C. zero-duration rows with a finite rate (expected 0): 0
+     D. non-finite rows (either column) with non-zero duration: 0
+     Verdict: SUPPORTED by these counts (rows occur together; this is not proof of cause)
+   CICIDS2018
+     A. non-finite Flow Bytes/s rows with zero duration: 95,760 of 95,760 rows (100.0000%)
+     B. non-finite Flow Packets/s rows with zero duration: 95,760 of 95,760 rows (100.0000%)
+     C. zero-duration rows with a finite rate (expected 0): 0
+     D. non-finite rows (either column) with non-zero duration: 0
+     Verdict: SUPPORTED by these counts (rows occur together; this is not proof of cause)
+   Count identity seen in Phase 1 (bytes NaN + bytes +inf = packets +inf) holds in 36 of 36 files.
+
+4. BENIGN ROWS AND LABELS
+   CICDDoS2019: benign rows 113,828; benign rows with a non-finite rate: 1,097 of 113,828 rows (0.9637%)
+     TFTP (non-benign): 566,609 of 20,082,580 rows (2.8214%) affected
+     Syn (non-benign): 534,973 of 6,473,789 rows (8.2637%) affected
+     MSSQL (non-benign): 202,982 of 5,787,453 rows (3.5073%) affected
+     DrDoS_DNS (non-benign): 162,346 of 5,071,011 rows (3.2015%) affected
+     NetBIOS (non-benign): 141,603 of 3,657,497 rows (3.8716%) affected
+   CICIDS2017: benign rows 2,273,097; benign rows with a non-finite rate: 1,777 of 2,273,097 rows (0.0782%)
+     BENIGN (benign): 1,777 of 2,273,097 rows (0.0782%) affected
+     DoS Hulk (non-benign): 949 of 231,073 rows (0.4107%) affected
+     PortScan (non-benign): 126 of 158,930 rows (0.0793%) affected
+     Bot (non-benign): 10 of 1,966 rows (0.5086%) affected
+     FTP-Patator (non-benign): 3 of 7,938 rows (0.0378%) affected
+   CICIDS2018: benign rows 13,484,708; benign rows with a non-finite rate: 94,459 of 13,484,708 rows (0.7005%)
+     Benign (benign): 94,459 of 13,484,708 rows (0.7005%) affected
+     Infilteration (non-benign): 1,295 of 161,934 rows (0.7997%) affected
+     FTP-BruteForce (non-benign): 6 of 193,360 rows (0.0031%) affected
+
+5. SIMILLARHTTP (distinct values and how often they occur)
+   CICDDoS2019: distinct values 670; rows counted 70,427,637; values that do not parse as numbers: 669 distinct, 6,145 rows
+     Top 10 values (value: rows):
+       '0': 70,421,492 (99.9913%)
+       '205.174.165.72/c.php': 1,906 (0.0027%)
+       'ocsp.pki.goog/GTSGIAG3': 665 (0.0009%)
+       'ocsp.digicert.com/': 503 (0.0007%)
+       'ocsp.comodoca.com/': 142 (0.0002%)
+       'drmokhberi.ca/favicon.ico': 126 (0.0002%)
+       'detectportal.firefox.com/success.txt': 107 (0.0002%)
+       'ocsp.godaddy.com/': 106 (0.0002%)
+       '205.174.165.72null': 102 (0.0001%)
+       'drmokhberi.ca/wp-content/themes/donovan/assets/css/custom-fonts.css?ver=20180413': 89 (0.0001%)
+   Full lists: simillarhttp_totals.csv and simillarhttp_by_label.csv
+
+6. INTEGRITY CHECKS
+   SHA-256 of each raw file vs Phase 1: yes 36 | NO 0 | not available 0
+   rows read vs Phase 1 parsed_rows: yes 36 | NO 0 | not available 0
+   NaN/+inf/-inf counts vs Phase 1 (per column): yes 36 | NO 0 | not available 0
+   label counts vs Phase 1: yes 36 | NO 0 | not available 0
+   Line counts and row counts agree inside this script: 36 of 36 files
+   'not available' means no Phase 1 result exists for that file or column.
+   Raw files were opened in read-only binary mode. Nothing was written to the raw folder.
+
+7. OPTIONS FOR DECISION 15 (non-finite flow rates). Nothing has been applied.
+   A. Keep these rows and values as they are in the raw files. Handle the values
+      inside preprocessing, after the train/test split, using training data only.
+   B. Drop every row with a non-finite Flow Bytes/s or Flow Packets/s value.
+      Simple, but it removes rows from every label that has them.
+   C. Keep every row. Turn non-finite values into missing values (NaN), then fill
+      them using statistics from the training split only. Document the fill rule.
+
+   Provisional recommendation: no dataset has more than 5% of benign rows affected,
+   so option B would remove few benign rows. It is still your decision. Option C
+   keeps every row.
+   The 5% level is a review threshold chosen for this summary, not a value from the paper.
+
+8. LIMITATIONS
+   Counts describe the raw files as they were read here. Nothing was corrected.
+   Zero duration and non-finite rates occur together. The tests above show consistency,
+   not cause.
+   The Phase 1 comparison uses the same definitions as this script. It shows that both
+   read the same values the same way. It cannot detect a wrong source file.
+   Labels are grouped by exact text (spaces and capitals kept), as in Phase 1.
+   Label-file mismatches found in Phase 1 are not corrected here.
+   Distinct SimillarHTTP pairs are capped per run; see the warning in section 5 if it applied.
+   Text cells in other columns (Flow ID, IPs, Timestamp) are not analysed.

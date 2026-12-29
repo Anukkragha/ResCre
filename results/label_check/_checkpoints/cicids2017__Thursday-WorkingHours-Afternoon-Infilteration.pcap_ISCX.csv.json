@@ -1,0 +1,18 @@
+{
+ "file": "cicids2017/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+ "dataset": "CICIDS2017",
+ "script_version": "1",
+ "size_bytes": 83102436,
+ "modified_unix": 1795577825.1274884,
+ "status": "ok",
+ "detail": "",
+ "records": 288602,
+ "blank_rows": 0,
+ "malformed_rows": 0,
+ "csv_error_rows": 0,
+ "label_counts": {
+  "BENIGN": 288566,
+  "Infiltration": 36
+ },
+ "seconds": 4.2
+}

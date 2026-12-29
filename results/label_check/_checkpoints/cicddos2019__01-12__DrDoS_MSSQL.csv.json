@@ -1,0 +1,18 @@
+{
+ "file": "cicddos2019/01-12/DrDoS_MSSQL.csv",
+ "dataset": "CICDDoS2019",
+ "script_version": "1",
+ "size_bytes": 1889181756,
+ "modified_unix": 1796287083.4328916,
+ "status": "ok",
+ "detail": "",
+ "records": 4524498,
+ "blank_rows": 0,
+ "malformed_rows": 0,
+ "csv_error_rows": 0,
+ "label_counts": {
+  "DrDoS_MSSQL": 4522492,
+  "BENIGN": 2006
+ },
+ "seconds": 67.0
+}

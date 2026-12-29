@@ -1,0 +1,20 @@
+{
+ "file": "cicids2017/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+ "dataset": "CICIDS2017",
+ "script_version": "1",
+ "size_bytes": 52023263,
+ "modified_unix": 1795577824.7255163,
+ "status": "ok",
+ "detail": "",
+ "records": 170366,
+ "blank_rows": 0,
+ "malformed_rows": 0,
+ "csv_error_rows": 0,
+ "label_counts": {
+  "BENIGN": 168186,
+  "Web Attack � Brute Force": 1507,
+  "Web Attack � XSS": 652,
+  "Web Attack � Sql Injection": 21
+ },
+ "seconds": 3.0
+}

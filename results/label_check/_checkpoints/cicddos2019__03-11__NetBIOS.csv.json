@@ -1,0 +1,18 @@
+{
+ "file": "cicddos2019/03-11/NetBIOS.csv",
+ "dataset": "CICDDoS2019",
+ "script_version": "1",
+ "size_bytes": 1418468105,
+ "modified_unix": 1796288690.7726831,
+ "status": "ok",
+ "detail": "",
+ "records": 3455899,
+ "blank_rows": 0,
+ "malformed_rows": 0,
+ "csv_error_rows": 0,
+ "label_counts": {
+  "NetBIOS": 3454578,
+  "BENIGN": 1321
+ },
+ "seconds": 62.5
+}

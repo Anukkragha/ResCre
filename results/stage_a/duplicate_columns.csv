@@ -1,0 +1,2 @@
+﻿dataset,column_key,column_name,column_numbers,rows_compared,identical_text,same_number_text_differs,different,verdict,example_differences
+CICIDS2017,fwd header length (copy 2),Fwd Header Length,35 and 56,2830743,2830743,0,0,IDENTICAL on every row,

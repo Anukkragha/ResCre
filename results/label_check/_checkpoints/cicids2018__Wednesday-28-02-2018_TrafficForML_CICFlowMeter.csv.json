@@ -1,0 +1,19 @@
+{
+ "file": "cicids2018/Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv",
+ "dataset": "CICIDS2018",
+ "script_version": "1",
+ "size_bytes": 209249758,
+ "modified_unix": 1539274233.0,
+ "status": "ok",
+ "detail": "",
+ "records": 613104,
+ "blank_rows": 0,
+ "malformed_rows": 0,
+ "csv_error_rows": 0,
+ "label_counts": {
+  "Benign": 544200,
+  "Label": 33,
+  "Infilteration": 68871
+ },
+ "seconds": 5.1
+}

@@ -1,0 +1,18 @@
+{
+ "file": "cicddos2019/01-12/DrDoS_NTP.csv",
+ "dataset": "CICDDoS2019",
+ "script_version": "1",
+ "size_bytes": 645008606,
+ "modified_unix": 1796287069.4615839,
+ "status": "ok",
+ "detail": "",
+ "records": 1217007,
+ "blank_rows": 0,
+ "malformed_rows": 0,
+ "csv_error_rows": 0,
+ "label_counts": {
+  "DrDoS_NTP": 1202642,
+  "BENIGN": 14365
+ },
+ "seconds": 26.3
+}

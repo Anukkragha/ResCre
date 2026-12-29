@@ -1,0 +1,23 @@
+{
+  "script": "stage_a_audit.py",
+  "script_version": "1",
+  "started": "2026-12-23 19:03:08",
+  "finished": "2026-12-23 20:09:38",
+  "minutes": 66.5,
+  "python": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.4.4",
+  "pandas": "3.0.2",
+  "pyyaml": "6.0.3",
+  "config_file": "D:\\ResCre\\ddos-research-credit\\ddos-research-credit\\config.yaml",
+  "config_sha256": "1104ec9a8e8abd18fb8c76295201a7b8cb01c33402d3e2318e64b533daa0e42e",
+  "inventory_file": "D:\\ResCre\\ddos-research-credit\\ddos-research-credit\\results\\phase3\\per_file_checks.csv",
+  "raw_root": "D:\\ResCre\\ddos-research-credit\\ddos-research-credit\\data\\raw",
+  "results_folder": "D:\\ResCre\\ddos-research-credit\\ddos-research-credit\\results\\stage_a",
+  "chunk_size": 200000,
+  "files_expected": 36,
+  "files_read_to_end": 36,
+  "result": "PASS",
+  "failed_checks": 0,
+  "review_items": 24
+}

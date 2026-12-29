@@ -1,0 +1,19 @@
+{
+ "file": "cicddos2019/03-11/MSSQL.csv",
+ "dataset": "CICDDoS2019",
+ "script_version": "1",
+ "size_bytes": 2386225228,
+ "modified_unix": 1796288685.5066762,
+ "status": "ok",
+ "detail": "",
+ "records": 5775786,
+ "blank_rows": 0,
+ "malformed_rows": 0,
+ "csv_error_rows": 0,
+ "label_counts": {
+  "LDAP": 9931,
+  "BENIGN": 2794,
+  "MSSQL": 5763061
+ },
+ "seconds": 115.4
+}

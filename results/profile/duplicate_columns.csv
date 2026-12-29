@@ -1,0 +1,9 @@
+﻿dataset,file,kind,name_as_in_header,column_numbers,occurrences
+CICIDS2017,cicids2017/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,exact duplicate,' Fwd Header Length',35; 56,2
+CICIDS2017,cicids2017/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,exact duplicate,' Fwd Header Length',35; 56,2
+CICIDS2017,cicids2017/Friday-WorkingHours-Morning.pcap_ISCX.csv,exact duplicate,' Fwd Header Length',35; 56,2
+CICIDS2017,cicids2017/Monday-WorkingHours.pcap_ISCX.csv,exact duplicate,' Fwd Header Length',35; 56,2
+CICIDS2017,cicids2017/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,exact duplicate,' Fwd Header Length',35; 56,2
+CICIDS2017,cicids2017/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,exact duplicate,' Fwd Header Length',35; 56,2
+CICIDS2017,cicids2017/Tuesday-WorkingHours.pcap_ISCX.csv,exact duplicate,' Fwd Header Length',35; 56,2
+CICIDS2017,cicids2017/Wednesday-workingHours.pcap_ISCX.csv,exact duplicate,' Fwd Header Length',35; 56,2

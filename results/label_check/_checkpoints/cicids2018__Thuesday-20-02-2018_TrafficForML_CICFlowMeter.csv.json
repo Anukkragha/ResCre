@@ -1,0 +1,18 @@
+{
+ "file": "cicids2018/Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv",
+ "dataset": "CICIDS2018",
+ "script_version": "1",
+ "size_bytes": 4054925350,
+ "modified_unix": 1539273839.0,
+ "status": "ok",
+ "detail": "",
+ "records": 7948748,
+ "blank_rows": 0,
+ "malformed_rows": 0,
+ "csv_error_rows": 0,
+ "label_counts": {
+  "Benign": 7372557,
+  "DDoS attacks-LOIC-HTTP": 576191
+ },
+ "seconds": 175.1
+}

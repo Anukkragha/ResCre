@@ -1,0 +1,22 @@
+{
+ "file": "cicids2017/Wednesday-workingHours.pcap_ISCX.csv",
+ "dataset": "CICIDS2017",
+ "script_version": "1",
+ "size_bytes": 225166395,
+ "modified_unix": 1795577823.727842,
+ "status": "ok",
+ "detail": "",
+ "records": 692703,
+ "blank_rows": 0,
+ "malformed_rows": 0,
+ "csv_error_rows": 0,
+ "label_counts": {
+  "BENIGN": 440031,
+  "DoS slowloris": 5796,
+  "DoS Slowhttptest": 5499,
+  "DoS Hulk": 231073,
+  "DoS GoldenEye": 10293,
+  "Heartbleed": 11
+ },
+ "seconds": 10.7
+}

@@ -1,0 +1,517 @@
+{
+ "dataset": "CICDDoS2019",
+ "file": "cicddos2019/01-12/DrDoS_DNS.csv",
+ "script_version": "1",
+ "status": "ok",
+ "failure_detail": "",
+ "size_bytes": 2133307948,
+ "modified_unix": 1796287094.4057584,
+ "sha256": "eee1a2cf10be29129f00930e250236c237b97d2941e8cea766006db82047df83",
+ "bom_found": false,
+ "header": [
+  "Unnamed: 0",
+  "Flow ID",
+  " Source IP",
+  " Source Port",
+  " Destination IP",
+  " Destination Port",
+  " Protocol",
+  " Timestamp",
+  " Flow Duration",
+  " Total Fwd Packets",
+  " Total Backward Packets",
+  "Total Length of Fwd Packets",
+  " Total Length of Bwd Packets",
+  " Fwd Packet Length Max",
+  " Fwd Packet Length Min",
+  " Fwd Packet Length Mean",
+  " Fwd Packet Length Std",
+  "Bwd Packet Length Max",
+  " Bwd Packet Length Min",
+  " Bwd Packet Length Mean",
+  " Bwd Packet Length Std",
+  "Flow Bytes/s",
+  " Flow Packets/s",
+  " Flow IAT Mean",
+  " Flow IAT Std",
+  " Flow IAT Max",
+  " Flow IAT Min",
+  "Fwd IAT Total",
+  " Fwd IAT Mean",
+  " Fwd IAT Std",
+  " Fwd IAT Max",
+  " Fwd IAT Min",
+  "Bwd IAT Total",
+  " Bwd IAT Mean",
+  " Bwd IAT Std",
+  " Bwd IAT Max",
+  " Bwd IAT Min",
+  "Fwd PSH Flags",
+  " Bwd PSH Flags",
+  " Fwd URG Flags",
+  " Bwd URG Flags",
+  " Fwd Header Length",
+  " Bwd Header Length",
+  "Fwd Packets/s",
+  " Bwd Packets/s",
+  " Min Packet Length",
+  " Max Packet Length",
+  " Packet Length Mean",
+  " Packet Length Std",
+  " Packet Length Variance",
+  "FIN Flag Count",
+  " SYN Flag Count",
+  " RST Flag Count",
+  " PSH Flag Count",
+  " ACK Flag Count",
+  " URG Flag Count",
+  " CWE Flag Count",
+  " ECE Flag Count",
+  " Down/Up Ratio",
+  " Average Packet Size",
+  " Avg Fwd Segment Size",
+  " Avg Bwd Segment Size",
+  " Fwd Header Length.1",
+  "Fwd Avg Bytes/Bulk",
+  " Fwd Avg Packets/Bulk",
+  " Fwd Avg Bulk Rate",
+  " Bwd Avg Bytes/Bulk",
+  " Bwd Avg Packets/Bulk",
+  "Bwd Avg Bulk Rate",
+  "Subflow Fwd Packets",
+  " Subflow Fwd Bytes",
+  " Subflow Bwd Packets",
+  " Subflow Bwd Bytes",
+  "Init_Win_bytes_forward",
+  " Init_Win_bytes_backward",
+  " act_data_pkt_fwd",
+  " min_seg_size_forward",
+  "Active Mean",
+  " Active Std",
+  " Active Max",
+  " Active Min",
+  "Idle Mean",
+  " Idle Std",
+  " Idle Max",
+  " Idle Min",
+  "SimillarHTTP",
+  " Inbound",
+  " Label"
+ ],
+ "roles": {
+  "duration": 8,
+  "bytes": 21,
+  "packets": 22,
+  "simhttp": 85,
+  "label": 87
+ },
+ "has_simhttp": true,
+ "simhttp_overflow": false,
+ "raw_line_count": 5074414,
+ "records_after_header": 5074413,
+ "blank_rows": 0,
+ "malformed_rows": 0,
+ "csv_error_rows": 0,
+ "rows_read": 5074413,
+ "chunks": 26,
+ "lines_match": true,
+ "flush_match": true,
+ "combos": [
+  [
+   "BENIGN",
+   "positive",
+   "finite",
+   "finite",
+   3354
+  ],
+  [
+   "BENIGN",
+   "zero",
+   "+inf",
+   "+inf",
+   26
+  ],
+  [
+   "BENIGN",
+   "zero",
+   "nan",
+   "+inf",
+   22
+  ],
+  [
+   "DrDoS_DNS",
+   "positive",
+   "finite",
+   "finite",
+   4908665
+  ],
+  [
+   "DrDoS_DNS",
+   "zero",
+   "+inf",
+   "+inf",
+   162337
+  ],
+  [
+   "DrDoS_DNS",
+   "zero",
+   "nan",
+   "+inf",
+   9
+  ]
+ ],
+ "simhttp": [
+  [
+   "BENIGN",
+   "0",
+   3286
+  ],
+  [
+   "BENIGN",
+   "1.gravatar.com/avatar/?s=40&d=mm&r=g",
+   1
+  ],
+  [
+   "BENIGN",
+   "2.gravatar.com/avatar/?s=48&d=mm&r=g",
+   1
+  ],
+  [
+   "BENIGN",
+   "au.download.windowsupdate.com/d/msdownload/update/software/defu/2018/12/am_delta_26bf9684bd194f8592707ba39560dcb5d693916d.exe",
+   4
+  ],
+  [
+   "BENIGN",
+   "ci.archive.ubuntu.com/ubuntu/dists/xenial/InRelease",
+   1
+  ],
+  [
+   "BENIGN",
+   "detectportal.firefox.com/success.txt",
+   5
+  ],
+  [
+   "BENIGN",
+   "download.windowsupdate.com/c/msdownload/update/others/2018/12/27860431_93b7ef53827ac3421db3346aa6c6d86eb55818f7.cab",
+   1
+  ],
+  [
+   "BENIGN",
+   "drmokhberi.ca/2017/09/11/config-sftp-server-on-ubuntu/",
+   2
+  ],
+  [
+   "BENIGN",
+   "drmokhberi.ca/2017/11/02/rsyslog-and-syslog-in-linux/",
+   2
+  ],
+  [
+   "BENIGN",
+   "drmokhberi.ca/2018/04/18/installing-docker-ce-on-ubuntu-17-10-artful-aardvark/",
+   3
+  ],
+  [
+   "BENIGN",
+   "drmokhberi.ca/2018/07/22/how-to-set-up-password-authentication-with-apache-on-ubuntu-16-04/",
+   2
+  ],
+  [
+   "BENIGN",
+   "drmokhberi.ca/2018/07/23/how-to-add-user-in-linux/",
+   2
+  ],
+  [
+   "BENIGN",
+   "drmokhberi.ca/favicon.ico",
+   8
+  ],
+  [
+   "BENIGN",
+   "drmokhberi.ca/wp-content/themes/donovan/assets/css/custom-fonts.css?ver=20180413",
+   5
+  ],
+  [
+   "BENIGN",
+   "drmokhberi.ca/wp-content/themes/donovan/assets/fonts/quicksand-v7-latin-ext_latin-regular.woff2",
+   2
+  ],
+  [
+   "BENIGN",
+   "drmokhberi.ca/wp-content/themes/donovan/assets/fonts/raleway-v12-latin-ext_latin-700.woff2",
+   1
+  ],
+  [
+   "BENIGN",
+   "drmokhberi.ca/wp-content/themes/donovan/assets/fonts/raleway-v12-latin-ext_latin-regular.woff2",
+   2
+  ],
+  [
+   "BENIGN",
+   "drmokhberi.ca/wp-content/themes/donovan/assets/icons/genericons-neue.svg",
+   2
+  ],
+  [
+   "BENIGN",
+   "drmokhberi.ca/wp-content/uploads/2018/07/linux_copy.jpg",
+   1
+  ],
+  [
+   "BENIGN",
+   "en-US.appex-rf.msn.com/cgtile/v1/en-US/HealthAndFitness/Home.xml?cgversion=v6",
+   1
+  ],
+  [
+   "BENIGN",
+   "en-US.appex-rf.msn.com/cgtile/v1/en-US/News/Today.xml",
+   1
+  ],
+  [
+   "BENIGN",
+   "en.drshno.com/",
+   2
+  ],
+  [
+   "BENIGN",
+   "en.drshno.com/wp-content/themes/enfold/config-layerslider/LayerSlider/static/layerslider/css/layerslider.css?ver=6.2.0",
+   2
+  ],
+  [
+   "BENIGN",
+   "en.drshno.com/wp-content/themes/enfold/config-templatebuilder/avia-template-builder/assets/fonts/entypo-fontello.woff?v=3",
+   1
+  ],
+  [
+   "BENIGN",
+   "en.drshno.com/wp-content/uploads/2016/01/how-many-fut-grafts-2-270x270.jpg",
+   1
+  ],
+  [
+   "BENIGN",
+   "finance.services.appex.bing.com/Market.svc/AppTileV2?symbols=&contentType=-1&tileType=0&locale=en-US",
+   1
+  ],
+  [
+   "BENIGN",
+   "foodanddrink.tile.appex.bing.com/api/feed/?view-name=data&name=livetile&market=en-US&version=2_0&format=xml",
+   1
+  ],
+  [
+   "BENIGN",
+   "ocsp.comodoca.com/",
+   3
+  ],
+  [
+   "BENIGN",
+   "ocsp.digicert.com/",
+   15
+  ],
+  [
+   "BENIGN",
+   "ocsp.netsolssl.com/",
+   2
+  ],
+  [
+   "BENIGN",
+   "ocsp.pki.goog/GTSGIAG3",
+   26
+  ],
+  [
+   "BENIGN",
+   "pagead2.googlesyndication.com/pagead/gen_204?id=ama&atf=1&url=http%3A%2F%2Ftalebi.ca%2Fcategory%2Fnetwork%2F",
+   1
+  ],
+  [
+   "BENIGN",
+   "pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+   1
+  ],
+  [
+   "BENIGN",
+   "security.ubuntu.com/ubuntu/dists/xenial-security/InRelease",
+   1
+  ],
+  [
+   "BENIGN",
+   "service.weather.microsoft.com/appex/DesktopTile/PreInstallLiveTile?lang=en-US&region=US&appid=C98EA5B0842DBB9405BBF071E1DA76512D21FE36&FORM=APXWEA",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/category/network/",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/cowrie-honeypot-on-ubuntu/",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/making-ssh-connection-in-cisco/",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/resume/",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/wp-content/plugins/wpdiscuz/utils/captcha/captcha.php?key=c5c02a37de6933",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/wp-content/themes/enfold/config-templatebuilder/avia-template-builder/assets/fonts/entypo-fontello.woff?v=3",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/wp-content/themes/enfold/css/layout.css?ver=2",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/wp-content/themes/enfold/images/background-images/grain_top.png",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/wp-content/themes/enfold/js/mediaelement/skin-1/mediaelementplayer.css?ver=1",
+   1
+  ],
+  [
+   "BENIGN",
+   "talebi.ca/wp-content/uploads/2017/09/honeypot_big_logo-c551a80e-845x321.png",
+   1
+  ],
+  [
+   "BENIGN",
+   "tile-service.weather.microsoft.com/en-US/livetile/preinstall?region=US&appid=C98EA5B0842DBB9405BBF071E1DA76512D21FE36&FORM=Threshold",
+   1
+  ],
+  [
+   "DrDoS_DNS",
+   "0",
+   5070865
+  ],
+  [
+   "DrDoS_DNS",
+   "192.168.50.1/robots.txt",
+   1
+  ],
+  [
+   "DrDoS_DNS",
+   "205.174.165.72/",
+   2
+  ],
+  [
+   "DrDoS_DNS",
+   "205.174.165.72/c.php",
+   111
+  ],
+  [
+   "DrDoS_DNS",
+   "205.174.165.72/c.php?ip=10.181.12.86",
+   1
+  ],
+  [
+   "DrDoS_DNS",
+   "205.174.165.72/c.php?ip=10.218.16.215",
+   1
+  ],
+  [
+   "DrDoS_DNS",
+   "205.174.165.72/c.php?ip=100.78.8.71",
+   1
+  ],
+  [
+   "DrDoS_DNS",
+   "205.174.165.72/c.php?ip=192.168.0.100",
+   1
+  ],
+  [
+   "DrDoS_DNS",
+   "205.174.165.72/c.php?ip=192.168.0.11",
+   1
+  ],
+  [
+   "DrDoS_DNS",
+   "205.174.165.72/c.php?ip=192.168.0.2",
+   2
+  ],
+  [
+   "DrDoS_DNS",
+   "205.174.165.72/c.php?ip=192.168.1.13",
+   1
+  ],
+  [
+   "DrDoS_DNS",
+   "205.174.165.72/c.php?ip=192.168.1.19",
+   1
+  ],
+  [
+   "DrDoS_DNS",
+   "205.174.165.72/c.php?ip=192.168.1.3",
+   1
+  ],
+  [
+   "DrDoS_DNS",
+   "205.174.165.72/c.php?ip=192.168.1.36",
+   1
+  ],
+  [
+   "DrDoS_DNS",
+   "205.174.165.72/c.php?ip=192.168.1.4",
+   1
+  ],
+  [
+   "DrDoS_DNS",
+   "205.174.165.72/c.php?ip=192.168.1.5",
+   1
+  ],
+  [
+   "DrDoS_DNS",
+   "205.174.165.72/c.php?ip=192.168.1.67",
+   1
+  ],
+  [
+   "DrDoS_DNS",
+   "205.174.165.72/c.php?ip=192.168.1.8",
+   2
+  ],
+  [
+   "DrDoS_DNS",
+   "205.174.165.72/c.php?ip=192.168.100.8",
+   1
+  ],
+  [
+   "DrDoS_DNS",
+   "205.174.165.72/c.php?ip=192.168.15.12",
+   1
+  ],
+  [
+   "DrDoS_DNS",
+   "205.174.165.72/c.php?ip=192.168.2.33",
+   1
+  ],
+  [
+   "DrDoS_DNS",
+   "205.174.165.72/c.php?ip=192.168.43.1",
+   1
+  ],
+  [
+   "DrDoS_DNS",
+   "205.174.165.72null",
+   11
+  ],
+  [
+   "DrDoS_DNS",
+   "null/GponForm/diag_Form?images/",
+   1
+  ]
+ ],
+ "errors": [],
+ "seconds": 59.4
+}

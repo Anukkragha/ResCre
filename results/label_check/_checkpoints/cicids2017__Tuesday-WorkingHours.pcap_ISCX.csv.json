@@ -1,0 +1,19 @@
+{
+ "file": "cicids2017/Tuesday-WorkingHours.pcap_ISCX.csv",
+ "dataset": "CICIDS2017",
+ "script_version": "1",
+ "size_bytes": 135078995,
+ "modified_unix": 1795577824.455377,
+ "status": "ok",
+ "detail": "",
+ "records": 445909,
+ "blank_rows": 0,
+ "malformed_rows": 0,
+ "csv_error_rows": 0,
+ "label_counts": {
+  "BENIGN": 432074,
+  "FTP-Patator": 7938,
+  "SSH-Patator": 5897
+ },
+ "seconds": 7.3
+}

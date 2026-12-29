@@ -1,0 +1,4 @@
+﻿dataset,sample_rows,rows_in_duplicate_groups,extra_copies,duplicate_groups,conflict_groups,conflict_rows,attack_label_differs_groups
+CICIDS2017,20000,399,300,99,0,0,0
+CICIDS2018,20000,1117,644,473,0,0,0
+CICDDoS2019,20000,7057,6223,834,0,0,307

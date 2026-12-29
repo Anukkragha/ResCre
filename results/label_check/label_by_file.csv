@@ -1,0 +1,96 @@
+﻿file,dataset,label_as_written,role,matched_after_trimming,rows,share_of_file
+cicddos2019/01-12/DrDoS_DNS.csv,CICDDoS2019,'DrDoS_DNS',positive_ddos,no,5071011,0.99933
+cicddos2019/01-12/DrDoS_DNS.csv,CICDDoS2019,'BENIGN',benign,no,3402,0.00067
+cicddos2019/01-12/DrDoS_LDAP.csv,CICDDoS2019,'DrDoS_LDAP',positive_ddos,no,2179930,0.999261
+cicddos2019/01-12/DrDoS_LDAP.csv,CICDDoS2019,'BENIGN',benign,no,1612,0.000739
+cicddos2019/01-12/DrDoS_MSSQL.csv,CICDDoS2019,'DrDoS_MSSQL',positive_ddos,no,4522492,0.999557
+cicddos2019/01-12/DrDoS_MSSQL.csv,CICDDoS2019,'BENIGN',benign,no,2006,0.000443
+cicddos2019/01-12/DrDoS_NetBIOS.csv,CICDDoS2019,'DrDoS_NetBIOS',positive_ddos,no,4093279,0.999583
+cicddos2019/01-12/DrDoS_NetBIOS.csv,CICDDoS2019,'BENIGN',benign,no,1707,0.000417
+cicddos2019/01-12/DrDoS_NTP.csv,CICDDoS2019,'DrDoS_NTP',positive_ddos,no,1202642,0.988196
+cicddos2019/01-12/DrDoS_NTP.csv,CICDDoS2019,'BENIGN',benign,no,14365,0.011804
+cicddos2019/01-12/DrDoS_SNMP.csv,CICDDoS2019,'DrDoS_SNMP',positive_ddos,no,5159870,0.999708
+cicddos2019/01-12/DrDoS_SNMP.csv,CICDDoS2019,'BENIGN',benign,no,1507,0.000292
+cicddos2019/01-12/DrDoS_SSDP.csv,CICDDoS2019,'DrDoS_SSDP',positive_ddos,no,2610611,0.999708
+cicddos2019/01-12/DrDoS_SSDP.csv,CICDDoS2019,'BENIGN',benign,no,763,0.000292
+cicddos2019/01-12/DrDoS_UDP.csv,CICDDoS2019,'DrDoS_UDP',positive_ddos,no,3134645,0.999312
+cicddos2019/01-12/DrDoS_UDP.csv,CICDDoS2019,'BENIGN',benign,no,2157,0.000688
+cicddos2019/01-12/Syn.csv,CICDDoS2019,'Syn',positive_ddos,no,1582289,0.999752
+cicddos2019/01-12/Syn.csv,CICDDoS2019,'BENIGN',benign,no,392,0.000248
+cicddos2019/01-12/TFTP.csv,CICDDoS2019,'TFTP',positive_ddos,no,20082580,0.998744
+cicddos2019/01-12/TFTP.csv,CICDDoS2019,'BENIGN',benign,no,25247,0.001256
+cicddos2019/01-12/UDPLag.csv,CICDDoS2019,'UDP-lag',positive_ddos,no,366461,0.988818
+cicddos2019/01-12/UDPLag.csv,CICDDoS2019,'BENIGN',benign,no,3705,0.009997
+cicddos2019/01-12/UDPLag.csv,CICDDoS2019,'WebDDoS',positive_ddos,no,439,0.001185
+cicddos2019/03-11/LDAP.csv,CICDDoS2019,'LDAP',positive_ddos,no,1905191,0.901552
+cicddos2019/03-11/LDAP.csv,CICDDoS2019,'NetBIOS',positive_ddos,no,202919,0.096023
+cicddos2019/03-11/LDAP.csv,CICDDoS2019,'BENIGN',benign,no,5124,0.002425
+cicddos2019/03-11/MSSQL.csv,CICDDoS2019,'MSSQL',positive_ddos,no,5763061,0.997797
+cicddos2019/03-11/MSSQL.csv,CICDDoS2019,'LDAP',positive_ddos,no,9931,0.001719
+cicddos2019/03-11/MSSQL.csv,CICDDoS2019,'BENIGN',benign,no,2794,0.000484
+cicddos2019/03-11/NetBIOS.csv,CICDDoS2019,'NetBIOS',positive_ddos,no,3454578,0.999618
+cicddos2019/03-11/NetBIOS.csv,CICDDoS2019,'BENIGN',benign,no,1321,0.000382
+cicddos2019/03-11/Portmap.csv,CICDDoS2019,'Portmap',positive_ddos,no,186960,0.975304
+cicddos2019/03-11/Portmap.csv,CICDDoS2019,'BENIGN',benign,no,4734,0.024696
+cicddos2019/03-11/Syn.csv,CICDDoS2019,'Syn',positive_ddos,no,4284751,0.991716
+cicddos2019/03-11/Syn.csv,CICDDoS2019,'BENIGN',benign,no,35790,0.008284
+cicddos2019/03-11/UDP.csv,CICDDoS2019,'UDP',positive_ddos,no,3754680,0.992722
+cicddos2019/03-11/UDP.csv,CICDDoS2019,'MSSQL',positive_ddos,no,24392,0.006449
+cicddos2019/03-11/UDP.csv,CICDDoS2019,'BENIGN',benign,no,3134,0.000829
+cicddos2019/03-11/UDPLag.csv,CICDDoS2019,'Syn',positive_ddos,no,606749,0.836705
+cicddos2019/03-11/UDPLag.csv,CICDDoS2019,'UDP',positive_ddos,no,112475,0.155103
+cicddos2019/03-11/UDPLag.csv,CICDDoS2019,'BENIGN',benign,no,4068,0.00561
+cicddos2019/03-11/UDPLag.csv,CICDDoS2019,'UDPLag',positive_ddos,no,1873,0.002583
+cicids2017/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,CICIDS2017,'DDoS',positive_ddos,no,128027,0.567131
+cicids2017/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,CICIDS2017,'BENIGN',benign,no,97718,0.432869
+cicids2017/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,CICIDS2017,'PortScan',excluded_attacks,no,158930,0.554793
+cicids2017/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,CICIDS2017,'BENIGN',benign,no,127537,0.445207
+cicids2017/Friday-WorkingHours-Morning.pcap_ISCX.csv,CICIDS2017,'BENIGN',benign,no,189067,0.989709
+cicids2017/Friday-WorkingHours-Morning.pcap_ISCX.csv,CICIDS2017,'Bot',excluded_attacks,no,1966,0.010291
+cicids2017/Monday-WorkingHours.pcap_ISCX.csv,CICIDS2017,'BENIGN',benign,no,529918,1.0
+cicids2017/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,CICIDS2017,'BENIGN',benign,no,288566,0.999875
+cicids2017/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,CICIDS2017,'Infiltration',excluded_attacks,no,36,0.000125
+cicids2017/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,CICIDS2017,'BENIGN',benign,no,168186,0.987204
+cicids2017/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,CICIDS2017,'Web Attack \ufffd Brute Force',excluded_attacks,no,1507,0.008846
+cicids2017/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,CICIDS2017,'Web Attack \ufffd XSS',excluded_attacks,no,652,0.003827
+cicids2017/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,CICIDS2017,'Web Attack \ufffd Sql Injection',excluded_attacks,no,21,0.000123
+cicids2017/Tuesday-WorkingHours.pcap_ISCX.csv,CICIDS2017,'BENIGN',benign,no,432074,0.968973
+cicids2017/Tuesday-WorkingHours.pcap_ISCX.csv,CICIDS2017,'FTP-Patator',excluded_attacks,no,7938,0.017802
+cicids2017/Tuesday-WorkingHours.pcap_ISCX.csv,CICIDS2017,'SSH-Patator',excluded_attacks,no,5897,0.013225
+cicids2017/Wednesday-workingHours.pcap_ISCX.csv,CICIDS2017,'BENIGN',benign,no,440031,0.635238
+cicids2017/Wednesday-workingHours.pcap_ISCX.csv,CICIDS2017,'DoS Hulk',excluded_attacks,no,231073,0.333582
+cicids2017/Wednesday-workingHours.pcap_ISCX.csv,CICIDS2017,'DoS GoldenEye',excluded_attacks,no,10293,0.014859
+cicids2017/Wednesday-workingHours.pcap_ISCX.csv,CICIDS2017,'DoS slowloris',excluded_attacks,no,5796,0.008367
+cicids2017/Wednesday-workingHours.pcap_ISCX.csv,CICIDS2017,'DoS Slowhttptest',excluded_attacks,no,5499,0.007938
+cicids2017/Wednesday-workingHours.pcap_ISCX.csv,CICIDS2017,'Heartbleed',excluded_attacks,no,11,1.6e-05
+cicids2018/Friday-02-03-2018_TrafficForML_CICFlowMeter.csv,CICIDS2018,'Benign',benign,no,762384,0.727067
+cicids2018/Friday-02-03-2018_TrafficForML_CICFlowMeter.csv,CICIDS2018,'Bot',excluded_attacks,no,286191,0.272933
+cicids2018/Friday-16-02-2018_TrafficForML_CICFlowMeter.csv,CICIDS2018,'DoS attacks-Hulk',excluded_attacks,no,461912,0.440514
+cicids2018/Friday-16-02-2018_TrafficForML_CICFlowMeter.csv,CICIDS2018,'Benign',benign,no,446772,0.426075
+cicids2018/Friday-16-02-2018_TrafficForML_CICFlowMeter.csv,CICIDS2018,'DoS attacks-SlowHTTPTest',excluded_attacks,no,139890,0.13341
+cicids2018/Friday-16-02-2018_TrafficForML_CICFlowMeter.csv,CICIDS2018,'Label',header_copy,no,1,1e-06
+cicids2018/Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,CICIDS2018,'Benign',benign,no,1048009,0.99946
+cicids2018/Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,CICIDS2018,'Brute Force -Web',excluded_attacks,no,362,0.000345
+cicids2018/Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,CICIDS2018,'Brute Force -XSS',excluded_attacks,no,151,0.000144
+cicids2018/Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,CICIDS2018,'SQL Injection',excluded_attacks,no,53,5.1e-05
+cicids2018/Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv,CICIDS2018,'Benign',benign,no,7372557,0.927512
+cicids2018/Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv,CICIDS2018,'DDoS attacks-LOIC-HTTP',positive_ddos,no,576191,0.072488
+cicids2018/Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv,CICIDS2018,'Benign',benign,no,238037,0.718874
+cicids2018/Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv,CICIDS2018,'Infilteration',excluded_attacks,no,93063,0.281051
+cicids2018/Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv,CICIDS2018,'Label',header_copy,no,25,7.6e-05
+cicids2018/Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,CICIDS2018,'Benign',benign,no,996077,0.949934
+cicids2018/Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,CICIDS2018,'DoS attacks-GoldenEye',excluded_attacks,no,41508,0.039585
+cicids2018/Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,CICIDS2018,'DoS attacks-Slowloris',excluded_attacks,no,10990,0.010481
+cicids2018/Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,CICIDS2018,'Benign',benign,no,1048213,0.999655
+cicids2018/Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,CICIDS2018,'Brute Force -Web',excluded_attacks,no,249,0.000237
+cicids2018/Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,CICIDS2018,'Brute Force -XSS',excluded_attacks,no,79,7.5e-05
+cicids2018/Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,CICIDS2018,'SQL Injection',excluded_attacks,no,34,3.2e-05
+cicids2018/Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,CICIDS2018,'Benign',benign,no,667626,0.636698
+cicids2018/Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,CICIDS2018,'FTP-BruteForce',excluded_attacks,no,193360,0.184403
+cicids2018/Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,CICIDS2018,'SSH-Bruteforce',excluded_attacks,no,187589,0.178899
+cicids2018/Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,CICIDS2018,'DDOS attack-HOIC',positive_ddos,no,686012,0.654233
+cicids2018/Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,CICIDS2018,'Benign',benign,no,360833,0.344117
+cicids2018/Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,CICIDS2018,'DDOS attack-LOIC-UDP',positive_ddos,no,1730,0.00165
+cicids2018/Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv,CICIDS2018,'Benign',benign,no,544200,0.887614
+cicids2018/Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv,CICIDS2018,'Infilteration',excluded_attacks,no,68871,0.112332
+cicids2018/Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv,CICIDS2018,'Label',header_copy,no,33,5.4e-05

@@ -1,0 +1,77 @@
+﻿dataset,label,label_is_benign,duration_is_zero,bytes_is_nonfinite,packets_is_nonfinite,rows,share_of_label_rows
+CICDDoS2019,BENIGN,yes,no,no,no,112731,0.990363
+CICDDoS2019,BENIGN,yes,yes,yes,yes,1097,0.009637
+CICDDoS2019,DrDoS_DNS,no,no,no,no,4908665,0.967985
+CICDDoS2019,DrDoS_DNS,no,yes,yes,yes,162346,0.032015
+CICDDoS2019,DrDoS_LDAP,no,no,no,no,2141300,0.982279
+CICDDoS2019,DrDoS_LDAP,no,yes,yes,yes,38630,0.017721
+CICDDoS2019,DrDoS_MSSQL,no,no,no,no,4396046,0.972041
+CICDDoS2019,DrDoS_MSSQL,no,yes,yes,yes,126446,0.027959
+CICDDoS2019,DrDoS_NTP,no,no,no,no,1195690,0.994219
+CICDDoS2019,DrDoS_NTP,no,yes,yes,yes,6952,0.005781
+CICDDoS2019,DrDoS_NetBIOS,no,no,no,no,3963446,0.968281
+CICDDoS2019,DrDoS_NetBIOS,no,yes,yes,yes,129833,0.031719
+CICDDoS2019,DrDoS_SNMP,no,no,no,no,5149261,0.997944
+CICDDoS2019,DrDoS_SNMP,no,yes,yes,yes,10609,0.002056
+CICDDoS2019,DrDoS_SSDP,no,no,no,no,2568569,0.983896
+CICDDoS2019,DrDoS_SSDP,no,yes,yes,yes,42042,0.016104
+CICDDoS2019,DrDoS_UDP,no,no,no,no,3094002,0.987034
+CICDDoS2019,DrDoS_UDP,no,yes,yes,yes,40643,0.012966
+CICDDoS2019,LDAP,no,no,no,no,1872139,0.977556
+CICDDoS2019,LDAP,no,yes,yes,yes,42983,0.022444
+CICDDoS2019,MSSQL,no,no,no,no,5584471,0.964927
+CICDDoS2019,MSSQL,no,yes,yes,yes,202982,0.035073
+CICDDoS2019,NetBIOS,no,no,no,no,3515894,0.961284
+CICDDoS2019,NetBIOS,no,yes,yes,yes,141603,0.038716
+CICDDoS2019,Portmap,no,no,no,no,177197,0.94778
+CICDDoS2019,Portmap,no,yes,yes,yes,9763,0.05222
+CICDDoS2019,Syn,no,no,no,no,5938816,0.917363
+CICDDoS2019,Syn,no,yes,yes,yes,534973,0.082637
+CICDDoS2019,TFTP,no,no,no,no,19515971,0.971786
+CICDDoS2019,TFTP,no,yes,yes,yes,566609,0.028214
+CICDDoS2019,UDP,no,no,no,no,3790298,0.980126
+CICDDoS2019,UDP,no,yes,yes,yes,76857,0.019874
+CICDDoS2019,UDP-lag,no,no,no,no,330079,0.900721
+CICDDoS2019,UDP-lag,no,yes,yes,yes,36382,0.099279
+CICDDoS2019,UDPLag,no,no,no,no,1873,1.0
+CICDDoS2019,WebDDoS,no,no,no,no,439,1.0
+CICIDS2017,BENIGN,yes,no,no,no,2271320,0.999218
+CICIDS2017,BENIGN,yes,yes,yes,yes,1777,0.000782
+CICIDS2017,Bot,no,no,no,no,1956,0.994914
+CICIDS2017,Bot,no,yes,yes,yes,10,0.005086
+CICIDS2017,DDoS,no,no,no,no,128025,0.999984
+CICIDS2017,DDoS,no,yes,yes,yes,2,1.6e-05
+CICIDS2017,DoS GoldenEye,no,no,no,no,10293,1.0
+CICIDS2017,DoS Hulk,no,no,no,no,230124,0.995893
+CICIDS2017,DoS Hulk,no,yes,yes,yes,949,0.004107
+CICIDS2017,DoS Slowhttptest,no,no,no,no,5499,1.0
+CICIDS2017,DoS slowloris,no,no,no,no,5796,1.0
+CICIDS2017,FTP-Patator,no,no,no,no,7935,0.999622
+CICIDS2017,FTP-Patator,no,yes,yes,yes,3,0.000378
+CICIDS2017,Heartbleed,no,no,no,no,11,1.0
+CICIDS2017,Infiltration,no,no,no,no,36,1.0
+CICIDS2017,PortScan,no,no,no,no,158804,0.999207
+CICIDS2017,PortScan,no,yes,yes,yes,126,0.000793
+CICIDS2017,SSH-Patator,no,no,no,no,5897,1.0
+CICIDS2017,Web Attack � Brute Force,no,no,no,no,1507,1.0
+CICIDS2017,Web Attack � Sql Injection,no,no,no,no,21,1.0
+CICIDS2017,Web Attack � XSS,no,no,no,no,652,1.0
+CICIDS2018,Benign,yes,no,no,no,13390249,0.992995
+CICIDS2018,Benign,yes,yes,yes,yes,94459,0.007005
+CICIDS2018,Bot,no,no,no,no,286191,1.0
+CICIDS2018,Brute Force -Web,no,no,no,no,611,1.0
+CICIDS2018,Brute Force -XSS,no,no,no,no,230,1.0
+CICIDS2018,DDOS attack-HOIC,no,no,no,no,686012,1.0
+CICIDS2018,DDOS attack-LOIC-UDP,no,no,no,no,1730,1.0
+CICIDS2018,DDoS attacks-LOIC-HTTP,no,no,no,no,576191,1.0
+CICIDS2018,DoS attacks-GoldenEye,no,no,no,no,41508,1.0
+CICIDS2018,DoS attacks-Hulk,no,no,no,no,461912,1.0
+CICIDS2018,DoS attacks-SlowHTTPTest,no,no,no,no,139890,1.0
+CICIDS2018,DoS attacks-Slowloris,no,no,no,no,10990,1.0
+CICIDS2018,FTP-BruteForce,no,no,no,no,193354,0.999969
+CICIDS2018,FTP-BruteForce,no,yes,yes,yes,6,3.1e-05
+CICIDS2018,Infilteration,no,no,no,no,160639,0.992003
+CICIDS2018,Infilteration,no,yes,yes,yes,1295,0.007997
+CICIDS2018,Label,no,no,no,no,59,1.0
+CICIDS2018,SQL Injection,no,no,no,no,87,1.0
+CICIDS2018,SSH-Bruteforce,no,no,no,no,187589,1.0

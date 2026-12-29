@@ -1,0 +1,18 @@
+{
+ "file": "cicids2017/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+ "dataset": "CICIDS2017",
+ "script_version": "1",
+ "size_bytes": 77123859,
+ "modified_unix": 1795577827.02151,
+ "status": "ok",
+ "detail": "",
+ "records": 225745,
+ "blank_rows": 0,
+ "malformed_rows": 0,
+ "csv_error_rows": 0,
+ "label_counts": {
+  "BENIGN": 97718,
+  "DDoS": 128027
+ },
+ "seconds": 3.9
+}

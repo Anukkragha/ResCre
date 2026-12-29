@@ -1,0 +1,27 @@
+﻿dataset,category,value,rows,share_of_cleaned_rows
+CICDDoS2019,zero (0 or 0.0),,70421492,0.999913
+CICDDoS2019,other number,,0,0.0
+CICDDoS2019,text,,6145,8.7e-05
+CICDDoS2019,missing (empty or NaN),,0,0.0
+CICDDoS2019,+inf,,0,0.0
+CICDDoS2019,-inf,,0,0.0
+CICDDoS2019,text value (top 20),'205.174.165.72/c.php',1906,2.7e-05
+CICDDoS2019,text value (top 20),'ocsp.pki.goog/GTSGIAG3',665,9e-06
+CICDDoS2019,text value (top 20),'ocsp.digicert.com/',503,7e-06
+CICDDoS2019,text value (top 20),'ocsp.comodoca.com/',142,2e-06
+CICDDoS2019,text value (top 20),'drmokhberi.ca/favicon.ico',126,2e-06
+CICDDoS2019,text value (top 20),'detectportal.firefox.com/success.txt',107,2e-06
+CICDDoS2019,text value (top 20),'ocsp.godaddy.com/',106,2e-06
+CICDDoS2019,text value (top 20),'205.174.165.72null',102,1e-06
+CICDDoS2019,text value (top 20),'drmokhberi.ca/wp-content/themes/donovan/assets/css/custom-fonts.css?ver=20180413',89,1e-06
+CICDDoS2019,text value (top 20),'en.drshno.com/',89,1e-06
+CICDDoS2019,text value (top 20),'en.drshno.com/wp-content/themes/enfold/config-templatebuilder/avia-template-builder/assets/fonts/entypo-fontello.woff?v=3',56,1e-06
+CICDDoS2019,text value (top 20),'ocsp.netsolssl.com/',44,1e-06
+CICDDoS2019,text value (top 20),'drmokhberi.ca/2018/04/18/installing-docker-ce-on-ubuntu-17-10-artful-aardvark/',43,1e-06
+CICDDoS2019,text value (top 20),'drmokhberi.ca/2018/07/23/how-to-add-user-in-linux/',43,1e-06
+CICDDoS2019,text value (top 20),'pagead2.googlesyndication.com/pagead/js/adsbygoogle.js',40,1e-06
+CICDDoS2019,text value (top 20),'status.rapidssl.com/',33,0.0
+CICDDoS2019,text value (top 20),'drmokhberi.ca/2018/07/22/how-to-set-up-password-authentication-with-apache-on-ubuntu-16-04/',31,0.0
+CICDDoS2019,text value (top 20),'talebi.ca/wp-content/plugins/spin360/spin360.css?ver=4.9.8',31,0.0
+CICDDoS2019,text value (top 20),'drmokhberi.ca/2017/09/11/config-sftp-server-on-ubuntu/',29,0.0
+CICDDoS2019,text value (top 20),'talebi.ca/resume/',29,0.0

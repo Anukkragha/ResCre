@@ -1,0 +1,4 @@
+﻿dataset,label,label_is_benign,rows,duration_zero,duration_positive,duration_negative,duration_inf,duration_missing,duration_text,zero_duration_share
+CICIDS2018,Benign,yes,238037,2259,235778,0,0,0,0,0.00949
+CICIDS2018,Infilteration,no,93063,660,92403,0,0,0,0,0.007092
+CICIDS2018,Label,no,25,0,0,0,0,0,25,0.0

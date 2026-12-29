@@ -1,0 +1,26 @@
+﻿dataset,allocation_group,quota,method
+CICIDS2017,benign,10000,"benign pool, 10,000 rows by priority"
+CICIDS2017,DDoS,10000,even share
+CICIDS2018,benign,10000,"benign pool, 10,000 rows by priority"
+CICIDS2018,DDOS attack-LOIC-UDP,1730,taken whole
+CICIDS2018,DDOS attack-HOIC,4135,even share
+CICIDS2018,DDoS attacks-LOIC-HTTP,4135,even share
+CICDDoS2019,benign,10000,"benign pool, 10,000 rows by priority"
+CICDDoS2019,WebDDoS,439,taken whole
+CICDDoS2019,DrDoS_DNS,563,"even share, +1 extra"
+CICDDoS2019,DrDoS_LDAP,563,"even share, +1 extra"
+CICDDoS2019,DrDoS_MSSQL,563,"even share, +1 extra"
+CICDDoS2019,DrDoS_NTP,563,"even share, +1 extra"
+CICDDoS2019,DrDoS_NetBIOS,563,"even share, +1 extra"
+CICDDoS2019,DrDoS_SNMP,563,"even share, +1 extra"
+CICDDoS2019,DrDoS_SSDP,563,"even share, +1 extra"
+CICDDoS2019,DrDoS_UDP,562,even share
+CICDDoS2019,LDAP,562,even share
+CICDDoS2019,MSSQL,562,even share
+CICDDoS2019,NetBIOS,562,even share
+CICDDoS2019,Portmap,562,even share
+CICDDoS2019,Syn,562,even share
+CICDDoS2019,TFTP,562,even share
+CICDDoS2019,UDP,562,even share
+CICDDoS2019,UDP-lag,562,even share
+CICDDoS2019,UDPLag,562,even share

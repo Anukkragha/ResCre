@@ -1,0 +1,18 @@
+{
+ "file": "cicddos2019/01-12/Syn.csv",
+ "dataset": "CICDDoS2019",
+ "script_version": "1",
+ "size_bytes": 637312127,
+ "modified_unix": 1796287045.933839,
+ "status": "ok",
+ "detail": "",
+ "records": 1582681,
+ "blank_rows": 0,
+ "malformed_rows": 0,
+ "csv_error_rows": 0,
+ "label_counts": {
+  "Syn": 1582289,
+  "BENIGN": 392
+ },
+ "seconds": 32.3
+}

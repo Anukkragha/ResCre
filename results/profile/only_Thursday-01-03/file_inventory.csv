@@ -1,0 +1,2 @@
+﻿dataset,file,status,failure_detail,size_bytes,sha256,bom_found,column_count,raw_line_count,records_after_header,parsed_rows,malformed_rows,blank_rows,rows_counted_in_chunks,chunks,lines_match,chunks_match,label_sum_match,validation_ok,seconds
+CICIDS2018,cicids2018/Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv,ok,,107842858,b0534c5d7d8b41e03df71c6966c995d116a8ed28e61f377c8b14cdf5d28f4edf,False,80,331126,331125,331125,0,0,331125,2,True,True,True,True,24.1

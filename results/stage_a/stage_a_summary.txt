@@ -1,0 +1,226 @@
+STAGE A AUDIT - SUMMARY
+======================================================================
+RESULT: PASS
+Failed checks: 0   Items for your review: 24   Notes: 0
+Started:  2026-12-23 19:03:08
+Finished: 2026-12-23 20:09:38   (66.5 minutes)
+
+1. FOLDER LAYOUT (approved decision L)
+  cicddos2019/01-12: approved 11, found on disk 11, in the Phase 3 list 11  -> OK
+  cicddos2019/03-11: approved 7, found on disk 7, in the Phase 3 list 7  -> OK
+  cicids2017: approved 8, found on disk 8, in the Phase 3 list 8  -> OK
+  cicids2018: approved 10, found on disk 10, in the Phase 3 list 10  -> OK
+
+2. FILES (36 of 36 read to the end)
+  Same size as Phase 3:              36 of 36
+  Same SHA-256 as Phase 3:           36 of 36
+  Same SHA-256 as Phase 1:           36 of 36
+  Same row count as Phase 3:         36 of 36
+  Same row count as Phase 1:         36 of 36
+  Physical lines match records read: 36 of 36
+
+3. ROW TOTALS (Stage A compared with Phase 1 and Phase 3)
+  CICIDS2017: rows read 2,830,743   expected 2,830,743   OK
+  CICIDS2018: rows read 16,233,002   expected 16,233,002   OK
+  CICDDoS2019: rows read 70,427,637   expected 70,427,637   OK
+  benign rows: 15,871,633   expected 15,871,633   OK
+  positive_ddos rows: 71,705,769   expected 71,705,769   OK
+  excluded_attacks rows: 1,913,921   expected 1,913,921   OK
+  header_copy rows: 59   expected 59   OK
+  negative Flow Duration, benign, CICIDS2017: 115   expected 115   OK
+  negative Flow Duration, benign, CICIDS2018: 14   expected 14   OK
+  negative Flow Duration, benign, CICDDoS2019: 0   expected 0   OK
+
+4. ROWS THE APPROVED RULES WOULD REMOVE (counted only, nothing removed yet)
+  CICIDS2017:
+    repeated header rows (decision 16):                    0
+    negative Flow Duration, benign (decision 17):          115
+    negative Flow Duration, DDoS (no rule; kept, flagged): 0
+    excluded attack rows (out of the binary task):         429,619
+    clean rows for the binary task after removals:         2,401,009
+  CICIDS2018:
+    repeated header rows (decision 16):                    59
+    negative Flow Duration, benign (decision 17):          14
+    negative Flow Duration, DDoS (no rule; kept, flagged): 0
+    excluded attack rows (out of the binary task):         1,484,302
+    clean rows for the binary task after removals:         14,748,627
+  CICDDoS2019:
+    repeated header rows (decision 16):                    0
+    negative Flow Duration, benign (decision 17):          0
+    negative Flow Duration, DDoS (no rule; kept, flagged): 0
+    excluded attack rows (out of the binary task):         0
+    clean rows for the binary task after removals:         70,427,637
+
+5. MISSING AND INFINITE VALUES (all data rows, every column)
+  CICIDS2017:  NaN or empty 1,358   +inf 4,376   -inf 0   (-inf is counted too)
+  CICIDS2018:  NaN or empty 59,721   +inf 131,799   -inf 0   (-inf is counted too)
+  CICDDoS2019:  NaN or empty 249,152   +inf 4,092,348   -inf 0   (-inf is counted too)
+
+6. LABELS
+  CICIDS2017: 15 distinct label texts
+    'BENIGN'  [benign]  rows 2,273,097
+    'Bot'  [excluded_attacks]  rows 1,966
+    'DDoS'  [positive_ddos]  rows 128,027
+    'DoS GoldenEye'  [excluded_attacks]  rows 10,293
+    'DoS Hulk'  [excluded_attacks]  rows 231,073
+    'DoS Slowhttptest'  [excluded_attacks]  rows 5,499
+    'DoS slowloris'  [excluded_attacks]  rows 5,796
+    'FTP-Patator'  [excluded_attacks]  rows 7,938
+    'Heartbleed'  [excluded_attacks]  rows 11
+    'Infiltration'  [excluded_attacks]  rows 36
+    'PortScan'  [excluded_attacks]  rows 158,930
+    'SSH-Patator'  [excluded_attacks]  rows 5,897
+    'Web Attack \ufffd Brute Force'  [excluded_attacks]  rows 1,507
+    'Web Attack \ufffd Sql Injection'  [excluded_attacks]  rows 21
+    'Web Attack \ufffd XSS'  [excluded_attacks]  rows 652
+  CICIDS2018: 16 distinct label texts
+    'Benign'  [benign]  rows 13,484,708
+    'Bot'  [excluded_attacks]  rows 286,191
+    'Brute Force -Web'  [excluded_attacks]  rows 611
+    'Brute Force -XSS'  [excluded_attacks]  rows 230
+    'DDOS attack-HOIC'  [positive_ddos]  rows 686,012
+    'DDOS attack-LOIC-UDP'  [positive_ddos]  rows 1,730
+    'DDoS attacks-LOIC-HTTP'  [positive_ddos]  rows 576,191
+    'DoS attacks-GoldenEye'  [excluded_attacks]  rows 41,508
+    'DoS attacks-Hulk'  [excluded_attacks]  rows 461,912
+    'DoS attacks-SlowHTTPTest'  [excluded_attacks]  rows 139,890
+    'DoS attacks-Slowloris'  [excluded_attacks]  rows 10,990
+    'FTP-BruteForce'  [excluded_attacks]  rows 193,360
+    'Infilteration'  [excluded_attacks]  rows 161,934
+    'Label'  [header_copy]  rows 59
+    'SQL Injection'  [excluded_attacks]  rows 87
+    'SSH-Bruteforce'  [excluded_attacks]  rows 187,589
+  CICDDoS2019: 19 distinct label texts
+    'BENIGN'  [benign]  rows 113,828
+    'DrDoS_DNS'  [positive_ddos]  rows 5,071,011
+    'DrDoS_LDAP'  [positive_ddos]  rows 2,179,930
+    'DrDoS_MSSQL'  [positive_ddos]  rows 4,522,492
+    'DrDoS_NTP'  [positive_ddos]  rows 1,202,642
+    'DrDoS_NetBIOS'  [positive_ddos]  rows 4,093,279
+    'DrDoS_SNMP'  [positive_ddos]  rows 5,159,870
+    'DrDoS_SSDP'  [positive_ddos]  rows 2,610,611
+    'DrDoS_UDP'  [positive_ddos]  rows 3,134,645
+    'LDAP'  [positive_ddos]  rows 1,915,122
+    'MSSQL'  [positive_ddos]  rows 5,787,453
+    'NetBIOS'  [positive_ddos]  rows 3,657,497
+    'Portmap'  [positive_ddos]  rows 186,960
+    'Syn'  [positive_ddos]  rows 6,473,789
+    'TFTP'  [positive_ddos]  rows 20,082,580
+    'UDP'  [positive_ddos]  rows 3,867,155
+    'UDP-lag'  [positive_ddos]  rows 366,461
+    'UDPLag'  [positive_ddos]  rows 1,873
+    'WebDDoS'  [positive_ddos]  rows 439
+
+7. DUPLICATE COLUMN NAME (approval G)
+  CICIDS2017, column 'Fwd Header Length' (columns 35 and 56): IDENTICAL on every row   [rows compared 2,830,743; identical text 2,830,743; different 0]
+
+8. UNNAMED INDEX COLUMN (approval E, observation O6)
+  18 file(s): DOES NOT equal the row number on every row: REVIEW
+
+9. SIMILLARHTTP (approval B: kept in the cleaned data, not a model input)
+  CICDDoS2019: zero (0 or 0.0) = 70,421,492  (99.9913 %)
+  CICDDoS2019: other number = 0  (0.0000 %)
+  CICDDoS2019: text = 6,145  (0.0087 %)
+  CICDDoS2019: missing (empty or NaN) = 0  (0.0000 %)
+  CICDDoS2019: +inf = 0  (0.0000 %)
+  CICDDoS2019: -inf = 0  (0.0000 %)
+  Most common text values (up to 20):
+    '205.174.165.72/c.php'  x 1,906
+    'ocsp.pki.goog/GTSGIAG3'  x 665
+    'ocsp.digicert.com/'  x 503
+    'ocsp.comodoca.com/'  x 142
+    'drmokhberi.ca/favicon.ico'  x 126
+    'detectportal.firefox.com/success.txt'  x 107
+    'ocsp.godaddy.com/'  x 106
+    '205.174.165.72null'  x 102
+    'drmokhberi.ca/wp-content/themes/donovan/assets/css/custom-fonts.css?ver=20180413'  x 89
+    'en.drshno.com/'  x 89
+    'en.drshno.com/wp-content/themes/enfold/config-templatebuilder/avia-template-builder/assets/fonts/entypo-fontello.woff?v=3'  x 56
+    'ocsp.netsolssl.com/'  x 44
+    'drmokhberi.ca/2018/04/18/installing-docker-ce-on-ubuntu-17-10-artful-aardvark/'  x 43
+    'drmokhberi.ca/2018/07/23/how-to-add-user-in-linux/'  x 43
+    'pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'  x 40
+    'status.rapidssl.com/'  x 33
+    'drmokhberi.ca/2018/07/22/how-to-set-up-password-authentication-with-apache-on-ubuntu-16-04/'  x 31
+    'talebi.ca/wp-content/plugins/spin360/spin360.css?ver=4.9.8'  x 31
+    'drmokhberi.ca/2017/09/11/config-sftp-server-on-ubuntu/'  x 29
+    'talebi.ca/resume/'  x 29
+
+10. CONSTANT OR EMPTY COLUMNS (approval F: listed only, nothing dropped)
+  CICIDS2017: 'Bwd PSH Flags'  [numbers]  value 0  NaN/empty 0, +inf 0, -inf 0
+  CICIDS2017: 'Bwd URG Flags'  [numbers]  value 0  NaN/empty 0, +inf 0, -inf 0
+  CICIDS2017: 'Fwd Avg Bytes/Bulk'  [numbers]  value 0  NaN/empty 0, +inf 0, -inf 0
+  CICIDS2017: 'Fwd Avg Packets/Bulk'  [numbers]  value 0  NaN/empty 0, +inf 0, -inf 0
+  CICIDS2017: 'Fwd Avg Bulk Rate'  [numbers]  value 0  NaN/empty 0, +inf 0, -inf 0
+  CICIDS2017: 'Bwd Avg Bytes/Bulk'  [numbers]  value 0  NaN/empty 0, +inf 0, -inf 0
+  CICIDS2017: 'Bwd Avg Packets/Bulk'  [numbers]  value 0  NaN/empty 0, +inf 0, -inf 0
+  CICIDS2017: 'Bwd Avg Bulk Rate'  [numbers]  value 0  NaN/empty 0, +inf 0, -inf 0
+  CICIDS2018: 'Bwd PSH Flags'  [numbers]  value 0  NaN/empty 0, +inf 0, -inf 0
+  CICIDS2018: 'Bwd URG Flags'  [numbers]  value 0  NaN/empty 0, +inf 0, -inf 0
+  CICIDS2018: 'Fwd Byts/b Avg'  [numbers]  value 0  NaN/empty 0, +inf 0, -inf 0
+  CICIDS2018: 'Fwd Pkts/b Avg'  [numbers]  value 0  NaN/empty 0, +inf 0, -inf 0
+  CICIDS2018: 'Fwd Blk Rate Avg'  [numbers]  value 0  NaN/empty 0, +inf 0, -inf 0
+  CICIDS2018: 'Bwd Byts/b Avg'  [numbers]  value 0  NaN/empty 0, +inf 0, -inf 0
+  CICIDS2018: 'Bwd Pkts/b Avg'  [numbers]  value 0  NaN/empty 0, +inf 0, -inf 0
+  CICIDS2018: 'Bwd Blk Rate Avg'  [numbers]  value 0  NaN/empty 0, +inf 0, -inf 0
+  CICDDoS2019: 'Bwd PSH Flags'  [numbers]  value 0  NaN/empty 0, +inf 0, -inf 0
+  CICDDoS2019: 'Fwd URG Flags'  [numbers]  value 0  NaN/empty 0, +inf 0, -inf 0
+  CICDDoS2019: 'Bwd URG Flags'  [numbers]  value 0  NaN/empty 0, +inf 0, -inf 0
+  CICDDoS2019: 'FIN Flag Count'  [numbers]  value 0  NaN/empty 0, +inf 0, -inf 0
+  CICDDoS2019: 'PSH Flag Count'  [numbers]  value 0  NaN/empty 0, +inf 0, -inf 0
+  CICDDoS2019: 'ECE Flag Count'  [numbers]  value 0  NaN/empty 0, +inf 0, -inf 0
+  CICDDoS2019: 'Fwd Avg Bytes/Bulk'  [numbers]  value 0  NaN/empty 0, +inf 0, -inf 0
+  CICDDoS2019: 'Fwd Avg Packets/Bulk'  [numbers]  value 0  NaN/empty 0, +inf 0, -inf 0
+  CICDDoS2019: 'Fwd Avg Bulk Rate'  [numbers]  value 0  NaN/empty 0, +inf 0, -inf 0
+  CICDDoS2019: 'Bwd Avg Bytes/Bulk'  [numbers]  value 0  NaN/empty 0, +inf 0, -inf 0
+  CICDDoS2019: 'Bwd Avg Packets/Bulk'  [numbers]  value 0  NaN/empty 0, +inf 0, -inf 0
+  CICDDoS2019: 'Bwd Avg Bulk Rate'  [numbers]  value 0  NaN/empty 0, +inf 0, -inf 0
+
+11. FAILED CHECKS (must be fixed before Stage B)
+  None.
+
+12. ITEMS FOR YOUR REVIEW (nothing changed for these)
+  - 'cicids2018/Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: header names differ (reference is the most common header in CICIDS2018)'
+  - "column 'Flow ID' is in only 1 of the 10 CICIDS2018 files"
+  - "column 'Src IP' is in only 1 of the 10 CICIDS2018 files"
+  - "column 'Src Port' is in only 1 of the 10 CICIDS2018 files"
+  - "column 'Dst IP' is in only 1 of the 10 CICIDS2018 files"
+  - 'cicddos2019/01-12/DrDoS_DNS.csv: unnamed first column does not equal the row number on every row: review (approval E: drop only after this is confirmed)'
+  - 'cicddos2019/01-12/DrDoS_LDAP.csv: unnamed first column does not equal the row number on every row: review (approval E: drop only after this is confirmed)'
+  - 'cicddos2019/01-12/DrDoS_MSSQL.csv: unnamed first column does not equal the row number on every row: review (approval E: drop only after this is confirmed)'
+  - 'cicddos2019/01-12/DrDoS_NetBIOS.csv: unnamed first column does not equal the row number on every row: review (approval E: drop only after this is confirmed)'
+  - 'cicddos2019/01-12/DrDoS_NTP.csv: unnamed first column does not equal the row number on every row: review (approval E: drop only after this is confirmed)'
+  - 'cicddos2019/01-12/DrDoS_SNMP.csv: unnamed first column does not equal the row number on every row: review (approval E: drop only after this is confirmed)'
+  - 'cicddos2019/01-12/DrDoS_SSDP.csv: unnamed first column does not equal the row number on every row: review (approval E: drop only after this is confirmed)'
+  - 'cicddos2019/01-12/DrDoS_UDP.csv: unnamed first column does not equal the row number on every row: review (approval E: drop only after this is confirmed)'
+  - 'cicddos2019/01-12/Syn.csv: unnamed first column does not equal the row number on every row: review (approval E: drop only after this is confirmed)'
+  - 'cicddos2019/01-12/TFTP.csv: unnamed first column does not equal the row number on every row: review (approval E: drop only after this is confirmed)'
+  - 'cicddos2019/01-12/UDPLag.csv: unnamed first column does not equal the row number on every row: review (approval E: drop only after this is confirmed)'
+  - 'cicddos2019/03-11/LDAP.csv: unnamed first column does not equal the row number on every row: review (approval E: drop only after this is confirmed)'
+  - 'cicddos2019/03-11/MSSQL.csv: unnamed first column does not equal the row number on every row: review (approval E: drop only after this is confirmed)'
+  - 'cicddos2019/03-11/NetBIOS.csv: unnamed first column does not equal the row number on every row: review (approval E: drop only after this is confirmed)'
+  - 'cicddos2019/03-11/Portmap.csv: unnamed first column does not equal the row number on every row: review (approval E: drop only after this is confirmed)'
+  - 'cicddos2019/03-11/Syn.csv: unnamed first column does not equal the row number on every row: review (approval E: drop only after this is confirmed)'
+  - 'cicddos2019/03-11/UDP.csv: unnamed first column does not equal the row number on every row: review (approval E: drop only after this is confirmed)'
+  - 'cicddos2019/03-11/UDPLag.csv: unnamed first column does not equal the row number on every row: review (approval E: drop only after this is confirmed)'
+  - '28 constant or empty column(s) listed in constant_columns.csv. Nothing is dropped until you approve (F).'
+
+13. NOTES
+  None.
+
+FILES WRITTEN TO: D:\ResCre\ddos-research-credit\ddos-research-credit\results\stage_a
+  folder_check.csv
+  extra_csv_files.csv
+  file_counts.csv
+  label_counts.csv
+  removed_rows_log.csv
+  column_summary.csv
+  nonfinite_by_file_column.csv
+  duplicate_columns.csv
+  unnamed_index_check.csv
+  constant_columns.csv
+  simillarhttp_summary.csv
+  scan_errors.csv
+  stage_a_summary.txt
+  run_info.json
+  _checkpoints (saved file results)

@@ -1,0 +1,1948 @@
+{
+ "file": "cicddos2019/01-12/UDPLag.csv",
+ "dataset": "CICDDoS2019",
+ "script_version": "1",
+ "size_bytes": 157968770,
+ "modified_unix": 1796287005.7688663,
+ "status": "ok",
+ "failure_detail": "",
+ "rows_read": 370605,
+ "errors": [],
+ "unknown_label": null,
+ "seconds": 44.9,
+ "header_raw": [
+  "Unnamed: 0",
+  "Flow ID",
+  " Source IP",
+  " Source Port",
+  " Destination IP",
+  " Destination Port",
+  " Protocol",
+  " Timestamp",
+  " Flow Duration",
+  " Total Fwd Packets",
+  " Total Backward Packets",
+  "Total Length of Fwd Packets",
+  " Total Length of Bwd Packets",
+  " Fwd Packet Length Max",
+  " Fwd Packet Length Min",
+  " Fwd Packet Length Mean",
+  " Fwd Packet Length Std",
+  "Bwd Packet Length Max",
+  " Bwd Packet Length Min",
+  " Bwd Packet Length Mean",
+  " Bwd Packet Length Std",
+  "Flow Bytes/s",
+  " Flow Packets/s",
+  " Flow IAT Mean",
+  " Flow IAT Std",
+  " Flow IAT Max",
+  " Flow IAT Min",
+  "Fwd IAT Total",
+  " Fwd IAT Mean",
+  " Fwd IAT Std",
+  " Fwd IAT Max",
+  " Fwd IAT Min",
+  "Bwd IAT Total",
+  " Bwd IAT Mean",
+  " Bwd IAT Std",
+  " Bwd IAT Max",
+  " Bwd IAT Min",
+  "Fwd PSH Flags",
+  " Bwd PSH Flags",
+  " Fwd URG Flags",
+  " Bwd URG Flags",
+  " Fwd Header Length",
+  " Bwd Header Length",
+  "Fwd Packets/s",
+  " Bwd Packets/s",
+  " Min Packet Length",
+  " Max Packet Length",
+  " Packet Length Mean",
+  " Packet Length Std",
+  " Packet Length Variance",
+  "FIN Flag Count",
+  " SYN Flag Count",
+  " RST Flag Count",
+  " PSH Flag Count",
+  " ACK Flag Count",
+  " URG Flag Count",
+  " CWE Flag Count",
+  " ECE Flag Count",
+  " Down/Up Ratio",
+  " Average Packet Size",
+  " Avg Fwd Segment Size",
+  " Avg Bwd Segment Size",
+  " Fwd Header Length.1",
+  "Fwd Avg Bytes/Bulk",
+  " Fwd Avg Packets/Bulk",
+  " Fwd Avg Bulk Rate",
+  " Bwd Avg Bytes/Bulk",
+  " Bwd Avg Packets/Bulk",
+  "Bwd Avg Bulk Rate",
+  "Subflow Fwd Packets",
+  " Subflow Fwd Bytes",
+  " Subflow Bwd Packets",
+  " Subflow Bwd Bytes",
+  "Init_Win_bytes_forward",
+  " Init_Win_bytes_backward",
+  " act_data_pkt_fwd",
+  " min_seg_size_forward",
+  "Active Mean",
+  " Active Std",
+  " Active Max",
+  " Active Min",
+  "Idle Mean",
+  " Idle Std",
+  " Idle Max",
+  " Idle Min",
+  "SimillarHTTP",
+  " Inbound",
+  " Label"
+ ],
+ "header_norm": [
+  "unnamed: 0",
+  "flow id",
+  "source ip",
+  "source port",
+  "destination ip",
+  "destination port",
+  "protocol",
+  "timestamp",
+  "flow duration",
+  "total fwd packets",
+  "total backward packets",
+  "total length of fwd packets",
+  "total length of bwd packets",
+  "fwd packet length max",
+  "fwd packet length min",
+  "fwd packet length mean",
+  "fwd packet length std",
+  "bwd packet length max",
+  "bwd packet length min",
+  "bwd packet length mean",
+  "bwd packet length std",
+  "flow bytes/s",
+  "flow packets/s",
+  "flow iat mean",
+  "flow iat std",
+  "flow iat max",
+  "flow iat min",
+  "fwd iat total",
+  "fwd iat mean",
+  "fwd iat std",
+  "fwd iat max",
+  "fwd iat min",
+  "bwd iat total",
+  "bwd iat mean",
+  "bwd iat std",
+  "bwd iat max",
+  "bwd iat min",
+  "fwd psh flags",
+  "bwd psh flags",
+  "fwd urg flags",
+  "bwd urg flags",
+  "fwd header length",
+  "bwd header length",
+  "fwd packets/s",
+  "bwd packets/s",
+  "min packet length",
+  "max packet length",
+  "packet length mean",
+  "packet length std",
+  "packet length variance",
+  "fin flag count",
+  "syn flag count",
+  "rst flag count",
+  "psh flag count",
+  "ack flag count",
+  "urg flag count",
+  "cwe flag count",
+  "ece flag count",
+  "down/up ratio",
+  "average packet size",
+  "avg fwd segment size",
+  "avg bwd segment size",
+  "fwd header length.1",
+  "fwd avg bytes/bulk",
+  "fwd avg packets/bulk",
+  "fwd avg bulk rate",
+  "bwd avg bytes/bulk",
+  "bwd avg packets/bulk",
+  "bwd avg bulk rate",
+  "subflow fwd packets",
+  "subflow fwd bytes",
+  "subflow bwd packets",
+  "subflow bwd bytes",
+  "init_win_bytes_forward",
+  "init_win_bytes_backward",
+  "act_data_pkt_fwd",
+  "min_seg_size_forward",
+  "active mean",
+  "active std",
+  "active max",
+  "active min",
+  "idle mean",
+  "idle std",
+  "idle max",
+  "idle min",
+  "simillarhttp",
+  "inbound",
+  "label"
+ ],
+ "column_keys": [
+  "unnamed: 0",
+  "flow id",
+  "source ip",
+  "source port",
+  "destination ip",
+  "destination port",
+  "protocol",
+  "timestamp",
+  "flow duration",
+  "total fwd packets",
+  "total backward packets",
+  "total length of fwd packets",
+  "total length of bwd packets",
+  "fwd packet length max",
+  "fwd packet length min",
+  "fwd packet length mean",
+  "fwd packet length std",
+  "bwd packet length max",
+  "bwd packet length min",
+  "bwd packet length mean",
+  "bwd packet length std",
+  "flow bytes/s",
+  "flow packets/s",
+  "flow iat mean",
+  "flow iat std",
+  "flow iat max",
+  "flow iat min",
+  "fwd iat total",
+  "fwd iat mean",
+  "fwd iat std",
+  "fwd iat max",
+  "fwd iat min",
+  "bwd iat total",
+  "bwd iat mean",
+  "bwd iat std",
+  "bwd iat max",
+  "bwd iat min",
+  "fwd psh flags",
+  "bwd psh flags",
+  "fwd urg flags",
+  "bwd urg flags",
+  "fwd header length",
+  "bwd header length",
+  "fwd packets/s",
+  "bwd packets/s",
+  "min packet length",
+  "max packet length",
+  "packet length mean",
+  "packet length std",
+  "packet length variance",
+  "fin flag count",
+  "syn flag count",
+  "rst flag count",
+  "psh flag count",
+  "ack flag count",
+  "urg flag count",
+  "cwe flag count",
+  "ece flag count",
+  "down/up ratio",
+  "average packet size",
+  "avg fwd segment size",
+  "avg bwd segment size",
+  "fwd header length.1",
+  "fwd avg bytes/bulk",
+  "fwd avg packets/bulk",
+  "fwd avg bulk rate",
+  "bwd avg bytes/bulk",
+  "bwd avg packets/bulk",
+  "bwd avg bulk rate",
+  "subflow fwd packets",
+  "subflow fwd bytes",
+  "subflow bwd packets",
+  "subflow bwd bytes",
+  "init_win_bytes_forward",
+  "init_win_bytes_backward",
+  "act_data_pkt_fwd",
+  "min_seg_size_forward",
+  "active mean",
+  "active std",
+  "active max",
+  "active min",
+  "idle mean",
+  "idle std",
+  "idle max",
+  "idle min",
+  "simillarhttp",
+  "inbound",
+  "label"
+ ],
+ "column_names": [
+  "Unnamed: 0",
+  "Flow ID",
+  "Source IP",
+  "Source Port",
+  "Destination IP",
+  "Destination Port",
+  "Protocol",
+  "Timestamp",
+  "Flow Duration",
+  "Total Fwd Packets",
+  "Total Backward Packets",
+  "Total Length of Fwd Packets",
+  "Total Length of Bwd Packets",
+  "Fwd Packet Length Max",
+  "Fwd Packet Length Min",
+  "Fwd Packet Length Mean",
+  "Fwd Packet Length Std",
+  "Bwd Packet Length Max",
+  "Bwd Packet Length Min",
+  "Bwd Packet Length Mean",
+  "Bwd Packet Length Std",
+  "Flow Bytes/s",
+  "Flow Packets/s",
+  "Flow IAT Mean",
+  "Flow IAT Std",
+  "Flow IAT Max",
+  "Flow IAT Min",
+  "Fwd IAT Total",
+  "Fwd IAT Mean",
+  "Fwd IAT Std",
+  "Fwd IAT Max",
+  "Fwd IAT Min",
+  "Bwd IAT Total",
+  "Bwd IAT Mean",
+  "Bwd IAT Std",
+  "Bwd IAT Max",
+  "Bwd IAT Min",
+  "Fwd PSH Flags",
+  "Bwd PSH Flags",
+  "Fwd URG Flags",
+  "Bwd URG Flags",
+  "Fwd Header Length",
+  "Bwd Header Length",
+  "Fwd Packets/s",
+  "Bwd Packets/s",
+  "Min Packet Length",
+  "Max Packet Length",
+  "Packet Length Mean",
+  "Packet Length Std",
+  "Packet Length Variance",
+  "FIN Flag Count",
+  "SYN Flag Count",
+  "RST Flag Count",
+  "PSH Flag Count",
+  "ACK Flag Count",
+  "URG Flag Count",
+  "CWE Flag Count",
+  "ECE Flag Count",
+  "Down/Up Ratio",
+  "Average Packet Size",
+  "Avg Fwd Segment Size",
+  "Avg Bwd Segment Size",
+  "Fwd Header Length.1",
+  "Fwd Avg Bytes/Bulk",
+  "Fwd Avg Packets/Bulk",
+  "Fwd Avg Bulk Rate",
+  "Bwd Avg Bytes/Bulk",
+  "Bwd Avg Packets/Bulk",
+  "Bwd Avg Bulk Rate",
+  "Subflow Fwd Packets",
+  "Subflow Fwd Bytes",
+  "Subflow Bwd Packets",
+  "Subflow Bwd Bytes",
+  "Init_Win_bytes_forward",
+  "Init_Win_bytes_backward",
+  "act_data_pkt_fwd",
+  "min_seg_size_forward",
+  "Active Mean",
+  "Active Std",
+  "Active Max",
+  "Active Min",
+  "Idle Mean",
+  "Idle Std",
+  "Idle Max",
+  "Idle Min",
+  "SimillarHTTP",
+  "Inbound",
+  "Label"
+ ],
+ "label_column": 88,
+ "duration_column": 9,
+ "simhttp_column": 86,
+ "duplicate_positions": {},
+ "sha256": "f67708a8462509932759ffed7eb92dca0f423267609d1be38a461708d4ea5b7e",
+ "raw_line_count": 370606,
+ "bom_found": false,
+ "lines_match": true,
+ "header_copies": 0,
+ "header_copy_reasons": {},
+ "label_counts": {
+  "UDP-lag": {
+   "role": "positive_ddos",
+   "rows": 366461,
+   "negative": 0,
+   "removed": 0,
+   "kept": 366461,
+   "trimmed": false
+  },
+  "BENIGN": {
+   "role": "benign",
+   "rows": 3705,
+   "negative": 0,
+   "removed": 0,
+   "kept": 3705,
+   "trimmed": false
+  },
+  "WebDDoS": {
+   "role": "positive_ddos",
+   "rows": 439,
+   "negative": 0,
+   "removed": 0,
+   "kept": 439,
+   "trimmed": false
+  }
+ },
+ "removed_rows": [],
+ "removed_overflow": false,
+ "nonfinite": [
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   36132,
+   271,
+   0
+  ],
+  [
+   0,
+   36403,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "columns": {
+  "unnamed: 0": {
+   "name": "Unnamed: 0",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 370604.0,
+   "text_examples": []
+  },
+  "flow id": {
+   "name": "Flow ID",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 370605,
+   "finite": 0,
+   "min": null,
+   "max": null,
+   "text_examples": [
+    "172.16.0.5-192.168.50.1-58445-4463-17",
+    "172.16.0.5-192.168.50.1-36908-9914-17",
+    "172.16.0.5-192.168.50.1-41727-32361-17"
+   ]
+  },
+  "source ip": {
+   "name": "Source IP",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 370605,
+   "finite": 0,
+   "min": null,
+   "max": null,
+   "text_examples": [
+    "172.16.0.5"
+   ]
+  },
+  "source port": {
+   "name": "Source Port",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 65532.0,
+   "text_examples": []
+  },
+  "destination ip": {
+   "name": "Destination IP",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 370605,
+   "finite": 0,
+   "min": null,
+   "max": null,
+   "text_examples": [
+    "192.168.50.1"
+   ]
+  },
+  "destination port": {
+   "name": "Destination Port",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 65535.0,
+   "text_examples": []
+  },
+  "protocol": {
+   "name": "Protocol",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 17.0,
+   "text_examples": []
+  },
+  "timestamp": {
+   "name": "Timestamp",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 370605,
+   "finite": 0,
+   "min": null,
+   "max": null,
+   "text_examples": [
+    "2018-12-01 13:04:45.928673",
+    "2018-12-01 13:04:45.928913",
+    "2018-12-01 13:04:45.928915"
+   ]
+  },
+  "flow duration": {
+   "name": "Flow Duration",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 119999992.0,
+   "text_examples": []
+  },
+  "total fwd packets": {
+   "name": "Total Fwd Packets",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 1.0,
+   "max": 8456.0,
+   "text_examples": []
+  },
+  "total backward packets": {
+   "name": "Total Backward Packets",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 421.0,
+   "text_examples": []
+  },
+  "total length of fwd packets": {
+   "name": "Total Length of Fwd Packets",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 67750.0,
+   "text_examples": []
+  },
+  "total length of bwd packets": {
+   "name": "Total Length of Bwd Packets",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 670016.0,
+   "text_examples": []
+  },
+  "fwd packet length max": {
+   "name": "Fwd Packet Length Max",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 3087.0,
+   "text_examples": []
+  },
+  "fwd packet length min": {
+   "name": "Fwd Packet Length Min",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 1715.0,
+   "text_examples": []
+  },
+  "fwd packet length mean": {
+   "name": "Fwd Packet Length Mean",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 2595.555555555556,
+   "text_examples": []
+  },
+  "fwd packet length std": {
+   "name": "Fwd Packet Length Std",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 1168.847509301363,
+   "text_examples": []
+  },
+  "bwd packet length max": {
+   "name": "Bwd Packet Length Max",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 3500.0,
+   "text_examples": []
+  },
+  "bwd packet length min": {
+   "name": "Bwd Packet Length Min",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 520.0,
+   "text_examples": []
+  },
+  "bwd packet length mean": {
+   "name": "Bwd Packet Length Mean",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 1946.6666666666672,
+   "text_examples": []
+  },
+  "bwd packet length std": {
+   "name": "Bwd Packet Length Std",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 1469.591780053223,
+   "text_examples": []
+  },
+  "flow bytes/s": {
+   "name": "Flow Bytes/s",
+   "missing": 36132,
+   "plus_inf": 271,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 334202,
+   "min": 0.0,
+   "max": 2944000000.0,
+   "text_examples": []
+  },
+  "flow packets/s": {
+   "name": "Flow Packets/s",
+   "missing": 0,
+   "plus_inf": 36403,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 334202,
+   "min": 0.0776646149325774,
+   "max": 3000000.0,
+   "text_examples": []
+  },
+  "flow iat mean": {
+   "name": "Flow IAT Mean",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 15914398.666666668,
+   "text_examples": []
+  },
+  "flow iat std": {
+   "name": "Flow IAT Std",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 35961975.762509994,
+   "text_examples": []
+  },
+  "flow iat max": {
+   "name": "Flow IAT Max",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 95146794.0,
+   "text_examples": []
+  },
+  "flow iat min": {
+   "name": "Flow IAT Min",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 6369775.0,
+   "text_examples": []
+  },
+  "fwd iat total": {
+   "name": "Fwd IAT Total",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 119999992.0,
+   "text_examples": []
+  },
+  "fwd iat mean": {
+   "name": "Fwd IAT Mean",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 23962226.666666664,
+   "text_examples": []
+  },
+  "fwd iat std": {
+   "name": "Fwd IAT Std",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 41503790.58504687,
+   "text_examples": []
+  },
+  "fwd iat max": {
+   "name": "Fwd IAT Max",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 95146794.0,
+   "text_examples": []
+  },
+  "fwd iat min": {
+   "name": "Fwd IAT Min",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 6369775.0,
+   "text_examples": []
+  },
+  "bwd iat total": {
+   "name": "Bwd IAT Total",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 119999989.0,
+   "text_examples": []
+  },
+  "bwd iat mean": {
+   "name": "Bwd IAT Mean",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 23962148.333333336,
+   "text_examples": []
+  },
+  "bwd iat std": {
+   "name": "Bwd IAT Std",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 41503653.17568281,
+   "text_examples": []
+  },
+  "bwd iat max": {
+   "name": "Bwd IAT Max",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 71886439.0,
+   "text_examples": []
+  },
+  "bwd iat min": {
+   "name": "Bwd IAT Min",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 187.0,
+   "text_examples": []
+  },
+  "fwd psh flags": {
+   "name": "Fwd PSH Flags",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 1.0,
+   "text_examples": []
+  },
+  "bwd psh flags": {
+   "name": "Bwd PSH Flags",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 0.0,
+   "text_examples": []
+  },
+  "fwd urg flags": {
+   "name": "Fwd URG Flags",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 0.0,
+   "text_examples": []
+  },
+  "bwd urg flags": {
+   "name": "Bwd URG Flags",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 0.0,
+   "text_examples": []
+  },
+  "fwd header length": {
+   "name": "Fwd Header Length",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": -21254379500.0,
+   "max": 7192.0,
+   "text_examples": []
+  },
+  "bwd header length": {
+   "name": "Bwd Header Length",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 8444.0,
+   "text_examples": []
+  },
+  "fwd packets/s": {
+   "name": "Fwd Packets/s",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 3000000.0,
+   "text_examples": []
+  },
+  "bwd packets/s": {
+   "name": "Bwd Packets/s",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 2000000.0,
+   "text_examples": []
+  },
+  "min packet length": {
+   "name": "Min Packet Length",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 1472.0,
+   "text_examples": []
+  },
+  "max packet length": {
+   "name": "Max Packet Length",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 3500.0,
+   "text_examples": []
+  },
+  "packet length mean": {
+   "name": "Packet Length Mean",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 2294.285714285714,
+   "text_examples": []
+  },
+  "packet length std": {
+   "name": "Packet Length Std",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 1416.6668730650006,
+   "text_examples": []
+  },
+  "packet length variance": {
+   "name": "Packet Length Variance",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 2006945.0292397668,
+   "text_examples": []
+  },
+  "fin flag count": {
+   "name": "FIN Flag Count",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 0.0,
+   "text_examples": []
+  },
+  "syn flag count": {
+   "name": "SYN Flag Count",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 1.0,
+   "text_examples": []
+  },
+  "rst flag count": {
+   "name": "RST Flag Count",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 1.0,
+   "text_examples": []
+  },
+  "psh flag count": {
+   "name": "PSH Flag Count",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 0.0,
+   "text_examples": []
+  },
+  "ack flag count": {
+   "name": "ACK Flag Count",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 1.0,
+   "text_examples": []
+  },
+  "urg flag count": {
+   "name": "URG Flag Count",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 1.0,
+   "text_examples": []
+  },
+  "cwe flag count": {
+   "name": "CWE Flag Count",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 1.0,
+   "text_examples": []
+  },
+  "ece flag count": {
+   "name": "ECE Flag Count",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 0.0,
+   "text_examples": []
+  },
+  "down/up ratio": {
+   "name": "Down/Up Ratio",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 12.0,
+   "text_examples": []
+  },
+  "average packet size": {
+   "name": "Average Packet Size",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 2409.0,
+   "text_examples": []
+  },
+  "avg fwd segment size": {
+   "name": "Avg Fwd Segment Size",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 2595.555555555556,
+   "text_examples": []
+  },
+  "avg bwd segment size": {
+   "name": "Avg Bwd Segment Size",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 1946.666666666667,
+   "text_examples": []
+  },
+  "fwd header length.1": {
+   "name": "Fwd Header Length.1",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": -21254379500.0,
+   "max": 7192.0,
+   "text_examples": []
+  },
+  "fwd avg bytes/bulk": {
+   "name": "Fwd Avg Bytes/Bulk",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 0.0,
+   "text_examples": []
+  },
+  "fwd avg packets/bulk": {
+   "name": "Fwd Avg Packets/Bulk",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 0.0,
+   "text_examples": []
+  },
+  "fwd avg bulk rate": {
+   "name": "Fwd Avg Bulk Rate",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 0.0,
+   "text_examples": []
+  },
+  "bwd avg bytes/bulk": {
+   "name": "Bwd Avg Bytes/Bulk",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 0.0,
+   "text_examples": []
+  },
+  "bwd avg packets/bulk": {
+   "name": "Bwd Avg Packets/Bulk",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 0.0,
+   "text_examples": []
+  },
+  "bwd avg bulk rate": {
+   "name": "Bwd Avg Bulk Rate",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 0.0,
+   "text_examples": []
+  },
+  "subflow fwd packets": {
+   "name": "Subflow Fwd Packets",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 1.0,
+   "max": 8456.0,
+   "text_examples": []
+  },
+  "subflow fwd bytes": {
+   "name": "Subflow Fwd Bytes",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 67750.0,
+   "text_examples": []
+  },
+  "subflow bwd packets": {
+   "name": "Subflow Bwd Packets",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 421.0,
+   "text_examples": []
+  },
+  "subflow bwd bytes": {
+   "name": "Subflow Bwd Bytes",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 670016.0,
+   "text_examples": []
+  },
+  "init_win_bytes_forward": {
+   "name": "Init_Win_bytes_forward",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": -1.0,
+   "max": 65535.0,
+   "text_examples": []
+  },
+  "init_win_bytes_backward": {
+   "name": "Init_Win_bytes_backward",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": -1.0,
+   "max": 65535.0,
+   "text_examples": []
+  },
+  "act_data_pkt_fwd": {
+   "name": "act_data_pkt_fwd",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 94.0,
+   "text_examples": []
+  },
+  "min_seg_size_forward": {
+   "name": "min_seg_size_forward",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": -1062718975.0,
+   "max": 1472.0,
+   "text_examples": []
+  },
+  "active mean": {
+   "name": "Active Mean",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 18300116.0,
+   "text_examples": []
+  },
+  "active std": {
+   "name": "Active Std",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 22840639.7359794,
+   "text_examples": []
+  },
+  "active max": {
+   "name": "Active Max",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 53761691.0,
+   "text_examples": []
+  },
+  "active min": {
+   "name": "Active Min",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 14619917.0,
+   "text_examples": []
+  },
+  "idle mean": {
+   "name": "Idle Mean",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 95146794.0,
+   "text_examples": []
+  },
+  "idle std": {
+   "name": "Idle Std",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 33338860.0240007,
+   "text_examples": []
+  },
+  "idle max": {
+   "name": "Idle Max",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 95146794.0,
+   "text_examples": []
+  },
+  "idle min": {
+   "name": "Idle Min",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 95146794.0,
+   "text_examples": []
+  },
+  "simillarhttp": {
+   "name": "SimillarHTTP",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 266,
+   "finite": 370339,
+   "min": 0.0,
+   "max": 0.0,
+   "text_examples": [
+    "205.174.165.72/c.php",
+    "205.174.165.72null",
+    "talebi.ca/making-ssh-connection-in-cisco/"
+   ]
+  },
+  "inbound": {
+   "name": "Inbound",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 370605,
+   "min": 0.0,
+   "max": 1.0,
+   "text_examples": []
+  },
+  "label": {
+   "name": "Label",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 370605,
+   "finite": 0,
+   "min": null,
+   "max": null,
+   "text_examples": [
+    "UDP-lag"
+   ]
+  }
+ },
+ "simhttp": {
+  "0": 370339,
+  "205.174.165.72/c.php": 89,
+  "205.174.165.72null": 10,
+  "talebi.ca/making-ssh-connection-in-cisco/": 3,
+  "talebi.ca/wp-content/themes/enfold/js/aviapopup/magnific-popup.css?ver=1": 1,
+  "talebi.ca/wp-includes/js/jquery/jquery.js?ver=1.12.4": 1,
+  "talebi.ca/wp-includes/js/jquery/jquery-migrate.min.js?ver=1.4.1": 1,
+  "talebi.ca/wp-content/plugins/spin360/scripts/spritespin.min.js?ver=4.9.8": 1,
+  "talebi.ca/wp-content/themes/enfold/js/avia-compat.js?ver=2": 1,
+  "talebi.ca/wp-content/themes/enfold/js/avia.js?ver=3": 1,
+  "talebi.ca/wp-includes/js/wp-embed.min.js?ver=4.9.8": 1,
+  "talebi.ca/category/network/": 1,
+  "talebi.ca/wp-content/themes/enfold/css/print.css?ver=1": 1,
+  "ocsp.digicert.com/": 16,
+  "detectportal.firefox.com/success.txt": 3,
+  "ar.drshno.com/": 1,
+  "ar.drshno.com/wp-content/themes/enfold/css/grid.css?ver=2": 1,
+  "ar.drshno.com/favicon.ico": 2,
+  "ar.drshno.com/wp-content/uploads/2015/12/sa7.jpg": 1,
+  "ocsp.pki.goog/GTSGIAG3": 24,
+  "drmokhberi.ca/2018/07/23/how-to-add-user-in-linux/": 3,
+  "drmokhberi.ca/wp-content/themes/donovan/assets/css/custom-fonts.css?ver=20180413": 7,
+  "drmokhberi.ca/favicon.ico": 9,
+  "205.174.165.72:80/": 3,
+  "205.174.165.72/favicon.ico": 1,
+  "talebi.ca/wp-content/themes/enfold/css/layout.css?ver=2": 1,
+  "talebi.ca/wp-content/themes/enfold/images/background-images/grain_top.png": 1,
+  "talebi.ca/wp-content/themes/enfold/config-templatebuilder/avia-template-builder/assets/fonts/entypo-fontello.woff?v=3": 1,
+  "talebi.ca/wp-content/uploads/2016/01/hamid.png": 1,
+  "talebi.ca/cowrie-honeypot-on-ubuntu/": 2,
+  "talebi.ca/wp-content/plugins/spin360/spin360.css?ver=4.9.8": 2,
+  "2.gravatar.com/avatar/?s=40&d=mm&r=g": 2,
+  "2.gravatar.com/avatar/?s=48&d=mm&r=g": 1,
+  "talebi.ca/wp-content/plugins/wpdiscuz/utils/captcha/captcha.php?key=c5c02c0b1410ca": 1,
+  "talebi.ca/wp-content/plugins/wpdiscuz/utils/captcha/captcha.php?key=c5c02c0b141363": 1,
+  "ocsp.comodoca.com/": 4,
+  "205.174.165.72/c.php?ip=192.168.11.3": 1,
+  "205.174.165.72/c.php?ip=10.79.144.31": 1,
+  "talebi.ca/wp-content/uploads/2017/09/index-80x80.jpeg": 1,
+  "ocsp.netsolssl.com/": 2,
+  "pagead2.googlesyndication.com/pagead/js/adsbygoogle.js": 1,
+  "drmokhberi.ca/2018/07/22/how-to-set-up-password-authentication-with-apache-on-ubuntu-16-04/": 3,
+  "talebi.ca/wp-content/uploads/2017/09/honeypot_big_logo-c551a80e-845x321.png": 2,
+  "talebi.ca/wp-content/plugins/wpdiscuz/utils/captcha/captcha.php?key=c5c02c1b3a7c5c": 1,
+  "1.gravatar.com/avatar/?s=48&d=mm&r=g": 2,
+  "talebi.ca/wp-content/plugins/wpdiscuz/assets/third-party/font-awesome-5.0.6/webfonts/fa-regular-400.woff2": 1,
+  "talebi.ca/wp-content/plugins/wpdiscuz/assets/third-party/font-awesome-5.0.6/webfonts/fa-solid-900.woff2": 1,
+  "205.174.165.72/c.php?ip=192.168.0.103": 1,
+  "en.drshno.com/": 2,
+  "en.drshno.com/wp-content/themes/enfold/css/print.css?ver=1": 1,
+  "en.drshno.com/wp-content/themes/enfold/config-templatebuilder/avia-template-builder/assets/fonts/entypo-fontello.woff?v=3": 3,
+  "drmokhberi.ca/2017/11/02/rsyslog-and-syslog-in-linux/": 4,
+  "drmokhberi.ca/2018/04/18/installing-docker-ce-on-ubuntu-17-10-artful-aardvark/": 1,
+  "205.174.165.72/c.php?ip=192.168.1.6": 1,
+  "205.174.165.72/c.php?ip=192.168.0.35": 1,
+  "205.174.165.72/c.php?ip=10.40.63.17": 1,
+  "ar.drshno.com/%d9%85%d8%b9%d8%b1%d8%b6-%d8%a7%d9%84%d8%b5%d9%88%d8%b1/%d8%a7%d9%84%d8%ac%d9%85%d8%a7%d9%84/": 1,
+  "ar.drshno.com/wp-content/themes/enfold/css/rtl.css?ver=1": 1,
+  "s3.amazonaws.com/cdn.knightlab.com/libs/juxtapose/latest/css/juxtapose.css?ver=4.9.8": 1,
+  "s3.amazonaws.com/cdn.knightlab.com/libs/juxtapose/latest/js/juxtapose.js?ver=4.9.8": 1,
+  "en.drshno.com/wp-content/uploads/2016/01/9af.jpg": 1,
+  "en.drshno.com/wp-content/uploads/2016/01/11af.jpg": 1,
+  "en.drshno.com/wp-content/uploads/2016/01/11be.jpg": 1,
+  "205.174.165.72/c.php?ip=10.65.181.82": 1,
+  "drmokhberi.ca/2017/09/11/config-sftp-server-on-ubuntu/": 2,
+  "drmokhberi.ca/wp-content/uploads/2018/07/linux_copy.jpg": 1,
+  "pagead2.googlesyndication.com/pagead/gen_204?id=ama_success&c=5&wpc=ca-pub-7038428519218646&w=1280&h=910&eatf=false&reatf=false&a=6%2C1%2C2%2C3%2C7&apv=20181126_142448&afm=0&as_count=0&d_count=0&ng_count=0&am_count=5&atf_count=1&su=drmokhberi.ca&r=0.1": 1,
+  "drmokhberi.ca/wp-content/themes/donovan/assets/icons/genericons-neue.svg": 1,
+  "drmokhberi.ca/wp-content/themes/donovan/assets/fonts/quicksand-v7-latin-ext_latin-regular.woff2": 2,
+  "drmokhberi.ca/wp-content/themes/donovan/assets/fonts/raleway-v12-latin-ext_latin-regular.woff2": 1,
+  "talebi.ca/resume/": 2,
+  "205.174.165.72/c.php?ip=192.168.1.21": 1,
+  "talebi.ca/category/honeypot/": 1,
+  "talebi.ca/wp-content/uploads/dynamic_avia/enfold.css?ver=59b5d5e2e7489": 1,
+  "205.174.165.72/c.php?ip=192.168.0.15": 1,
+  "205.174.165.72/c.php?ip=10.0.0.100": 1,
+  "205.174.165.72/c.php?ip=192.168.0.5": 1,
+  "status.rapidssl.com/": 1,
+  "205.174.165.72/c.php?ip=192.168.0.114": 1,
+  "talebi.ca/conpot-installation-evaluation/": 1,
+  "talebi.ca/wp-content/uploads/2018/04/conpot.jpg": 1,
+  "talebi.ca/wp-content/plugins/wpdiscuz/utils/captcha/captcha.php?key=c5c02c45676430": 1,
+  "talebi.ca/wp-content/plugins/wpdiscuz/utils/captcha/captcha.php?key=c5c02c456766a8": 1,
+  "1.gravatar.com/avatar/?s=40&d=mm&r=g": 1,
+  "205.174.165.72/c.php?ip=10.198.133.247": 1,
+  "en.drshno.com/index.php/hair/hair-diseases/hair-diseases-in-general/": 1,
+  "en.drshno.com/wp-content/uploads/2015/12/sa2-1500x443.jpg": 1,
+  "tile-service.weather.microsoft.com/en-US/livetile/preinstall?region=US&appid=C98EA5B0842DBB9405BBF071E1DA76512D21FE36&FORM=Threshold": 1,
+  "205.174.165.72/c.php?ip=192.168.1.101": 1
+ },
+ "simhttp_overflow": false,
+ "index": {
+  "checked": 370605,
+  "equal_0based": 0,
+  "equal_1based": 1,
+  "not_a_finite_number": 0,
+  "first_value": "186059",
+  "last_value": "317173"
+ },
+ "duplicates": {},
+ "records_after_header": 370605,
+ "blank_rows": 0,
+ "malformed_rows": 0,
+ "csv_error_rows": 0,
+ "errors_not_listed": 0,
+ "config_sha256": "1104ec9a8e8abd18fb8c76295201a7b8cb01c33402d3e2318e64b533daa0e42e"
+}

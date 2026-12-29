@@ -1,0 +1,15 @@
+# Python cache and virtual environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Editor, OS and log files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+data/raw/

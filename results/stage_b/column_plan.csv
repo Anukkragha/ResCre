@@ -1,0 +1,252 @@
+﻿dataset,column,role,reason,files_with_column,files_in_dataset
+CICIDS2017,Destination Port,identifier (dropped),config identifier_columns (decisions 3 and E),8,8
+CICIDS2017,Flow Duration,model input,,8,8
+CICIDS2017,Total Fwd Packets,model input,,8,8
+CICIDS2017,Total Backward Packets,model input,,8,8
+CICIDS2017,Total Length of Fwd Packets,model input,,8,8
+CICIDS2017,Total Length of Bwd Packets,model input,,8,8
+CICIDS2017,Fwd Packet Length Max,model input,,8,8
+CICIDS2017,Fwd Packet Length Min,model input,,8,8
+CICIDS2017,Fwd Packet Length Mean,model input,,8,8
+CICIDS2017,Fwd Packet Length Std,model input,,8,8
+CICIDS2017,Bwd Packet Length Max,model input,,8,8
+CICIDS2017,Bwd Packet Length Min,model input,,8,8
+CICIDS2017,Bwd Packet Length Mean,model input,,8,8
+CICIDS2017,Bwd Packet Length Std,model input,,8,8
+CICIDS2017,Flow Bytes/s,model input,,8,8
+CICIDS2017,Flow Packets/s,model input,,8,8
+CICIDS2017,Flow IAT Mean,model input,,8,8
+CICIDS2017,Flow IAT Std,model input,,8,8
+CICIDS2017,Flow IAT Max,model input,,8,8
+CICIDS2017,Flow IAT Min,model input,,8,8
+CICIDS2017,Fwd IAT Total,model input,,8,8
+CICIDS2017,Fwd IAT Mean,model input,,8,8
+CICIDS2017,Fwd IAT Std,model input,,8,8
+CICIDS2017,Fwd IAT Max,model input,,8,8
+CICIDS2017,Fwd IAT Min,model input,,8,8
+CICIDS2017,Bwd IAT Total,model input,,8,8
+CICIDS2017,Bwd IAT Mean,model input,,8,8
+CICIDS2017,Bwd IAT Std,model input,,8,8
+CICIDS2017,Bwd IAT Max,model input,,8,8
+CICIDS2017,Bwd IAT Min,model input,,8,8
+CICIDS2017,Fwd PSH Flags,model input,,8,8
+CICIDS2017,Bwd PSH Flags,constant (dropped),approved list from Stage A (decision 21),8,8
+CICIDS2017,Fwd URG Flags,model input,,8,8
+CICIDS2017,Bwd URG Flags,constant (dropped),approved list from Stage A (decision 21),8,8
+CICIDS2017,Fwd Header Length,model input,,8,8
+CICIDS2017,Bwd Header Length,model input,,8,8
+CICIDS2017,Fwd Packets/s,model input,,8,8
+CICIDS2017,Bwd Packets/s,model input,,8,8
+CICIDS2017,Min Packet Length,model input,,8,8
+CICIDS2017,Max Packet Length,model input,,8,8
+CICIDS2017,Packet Length Mean,model input,,8,8
+CICIDS2017,Packet Length Std,model input,,8,8
+CICIDS2017,Packet Length Variance,model input,,8,8
+CICIDS2017,FIN Flag Count,model input,,8,8
+CICIDS2017,SYN Flag Count,model input,,8,8
+CICIDS2017,RST Flag Count,model input,,8,8
+CICIDS2017,PSH Flag Count,model input,,8,8
+CICIDS2017,ACK Flag Count,model input,,8,8
+CICIDS2017,URG Flag Count,model input,,8,8
+CICIDS2017,CWE Flag Count,model input,,8,8
+CICIDS2017,ECE Flag Count,model input,,8,8
+CICIDS2017,Down/Up Ratio,model input,,8,8
+CICIDS2017,Average Packet Size,model input,,8,8
+CICIDS2017,Avg Fwd Segment Size,model input,,8,8
+CICIDS2017,Avg Bwd Segment Size,model input,,8,8
+CICIDS2017,Fwd Header Length,repeated column (dropped),"decision 20: second copy, full-row check passed",8,8
+CICIDS2017,Fwd Avg Bytes/Bulk,constant (dropped),approved list from Stage A (decision 21),8,8
+CICIDS2017,Fwd Avg Packets/Bulk,constant (dropped),approved list from Stage A (decision 21),8,8
+CICIDS2017,Fwd Avg Bulk Rate,constant (dropped),approved list from Stage A (decision 21),8,8
+CICIDS2017,Bwd Avg Bytes/Bulk,constant (dropped),approved list from Stage A (decision 21),8,8
+CICIDS2017,Bwd Avg Packets/Bulk,constant (dropped),approved list from Stage A (decision 21),8,8
+CICIDS2017,Bwd Avg Bulk Rate,constant (dropped),approved list from Stage A (decision 21),8,8
+CICIDS2017,Subflow Fwd Packets,model input,,8,8
+CICIDS2017,Subflow Fwd Bytes,model input,,8,8
+CICIDS2017,Subflow Bwd Packets,model input,,8,8
+CICIDS2017,Subflow Bwd Bytes,model input,,8,8
+CICIDS2017,Init_Win_bytes_forward,model input,,8,8
+CICIDS2017,Init_Win_bytes_backward,model input,,8,8
+CICIDS2017,act_data_pkt_fwd,model input,,8,8
+CICIDS2017,min_seg_size_forward,model input,,8,8
+CICIDS2017,Active Mean,model input,,8,8
+CICIDS2017,Active Std,model input,,8,8
+CICIDS2017,Active Max,model input,,8,8
+CICIDS2017,Active Min,model input,,8,8
+CICIDS2017,Idle Mean,model input,,8,8
+CICIDS2017,Idle Std,model input,,8,8
+CICIDS2017,Idle Max,model input,,8,8
+CICIDS2017,Idle Min,model input,,8,8
+CICIDS2017,Label,label (target),Label column; becomes the binary label,8,8
+CICIDS2018,Dst Port,identifier (dropped),config identifier_columns (decisions 3 and E),10,10
+CICIDS2018,Protocol,model input,,10,10
+CICIDS2018,Timestamp,identifier (dropped),config identifier_columns (decisions 3 and E),10,10
+CICIDS2018,Flow Duration,model input,,10,10
+CICIDS2018,Tot Fwd Pkts,model input,,10,10
+CICIDS2018,Tot Bwd Pkts,model input,,10,10
+CICIDS2018,TotLen Fwd Pkts,model input,,10,10
+CICIDS2018,TotLen Bwd Pkts,model input,,10,10
+CICIDS2018,Fwd Pkt Len Max,model input,,10,10
+CICIDS2018,Fwd Pkt Len Min,model input,,10,10
+CICIDS2018,Fwd Pkt Len Mean,model input,,10,10
+CICIDS2018,Fwd Pkt Len Std,model input,,10,10
+CICIDS2018,Bwd Pkt Len Max,model input,,10,10
+CICIDS2018,Bwd Pkt Len Min,model input,,10,10
+CICIDS2018,Bwd Pkt Len Mean,model input,,10,10
+CICIDS2018,Bwd Pkt Len Std,model input,,10,10
+CICIDS2018,Flow Byts/s,model input,,10,10
+CICIDS2018,Flow Pkts/s,model input,,10,10
+CICIDS2018,Flow IAT Mean,model input,,10,10
+CICIDS2018,Flow IAT Std,model input,,10,10
+CICIDS2018,Flow IAT Max,model input,,10,10
+CICIDS2018,Flow IAT Min,model input,,10,10
+CICIDS2018,Fwd IAT Tot,model input,,10,10
+CICIDS2018,Fwd IAT Mean,model input,,10,10
+CICIDS2018,Fwd IAT Std,model input,,10,10
+CICIDS2018,Fwd IAT Max,model input,,10,10
+CICIDS2018,Fwd IAT Min,model input,,10,10
+CICIDS2018,Bwd IAT Tot,model input,,10,10
+CICIDS2018,Bwd IAT Mean,model input,,10,10
+CICIDS2018,Bwd IAT Std,model input,,10,10
+CICIDS2018,Bwd IAT Max,model input,,10,10
+CICIDS2018,Bwd IAT Min,model input,,10,10
+CICIDS2018,Fwd PSH Flags,model input,,10,10
+CICIDS2018,Bwd PSH Flags,constant (dropped),approved list from Stage A (decision 21),10,10
+CICIDS2018,Fwd URG Flags,model input,,10,10
+CICIDS2018,Bwd URG Flags,constant (dropped),approved list from Stage A (decision 21),10,10
+CICIDS2018,Fwd Header Len,model input,,10,10
+CICIDS2018,Bwd Header Len,model input,,10,10
+CICIDS2018,Fwd Pkts/s,model input,,10,10
+CICIDS2018,Bwd Pkts/s,model input,,10,10
+CICIDS2018,Pkt Len Min,model input,,10,10
+CICIDS2018,Pkt Len Max,model input,,10,10
+CICIDS2018,Pkt Len Mean,model input,,10,10
+CICIDS2018,Pkt Len Std,model input,,10,10
+CICIDS2018,Pkt Len Var,model input,,10,10
+CICIDS2018,FIN Flag Cnt,model input,,10,10
+CICIDS2018,SYN Flag Cnt,model input,,10,10
+CICIDS2018,RST Flag Cnt,model input,,10,10
+CICIDS2018,PSH Flag Cnt,model input,,10,10
+CICIDS2018,ACK Flag Cnt,model input,,10,10
+CICIDS2018,URG Flag Cnt,model input,,10,10
+CICIDS2018,CWE Flag Count,model input,,10,10
+CICIDS2018,ECE Flag Cnt,model input,,10,10
+CICIDS2018,Down/Up Ratio,model input,,10,10
+CICIDS2018,Pkt Size Avg,model input,,10,10
+CICIDS2018,Fwd Seg Size Avg,model input,,10,10
+CICIDS2018,Bwd Seg Size Avg,model input,,10,10
+CICIDS2018,Fwd Byts/b Avg,constant (dropped),approved list from Stage A (decision 21),10,10
+CICIDS2018,Fwd Pkts/b Avg,constant (dropped),approved list from Stage A (decision 21),10,10
+CICIDS2018,Fwd Blk Rate Avg,constant (dropped),approved list from Stage A (decision 21),10,10
+CICIDS2018,Bwd Byts/b Avg,constant (dropped),approved list from Stage A (decision 21),10,10
+CICIDS2018,Bwd Pkts/b Avg,constant (dropped),approved list from Stage A (decision 21),10,10
+CICIDS2018,Bwd Blk Rate Avg,constant (dropped),approved list from Stage A (decision 21),10,10
+CICIDS2018,Subflow Fwd Pkts,model input,,10,10
+CICIDS2018,Subflow Fwd Byts,model input,,10,10
+CICIDS2018,Subflow Bwd Pkts,model input,,10,10
+CICIDS2018,Subflow Bwd Byts,model input,,10,10
+CICIDS2018,Init Fwd Win Byts,model input,,10,10
+CICIDS2018,Init Bwd Win Byts,model input,,10,10
+CICIDS2018,Fwd Act Data Pkts,model input,,10,10
+CICIDS2018,Fwd Seg Size Min,model input,,10,10
+CICIDS2018,Active Mean,model input,,10,10
+CICIDS2018,Active Std,model input,,10,10
+CICIDS2018,Active Max,model input,,10,10
+CICIDS2018,Active Min,model input,,10,10
+CICIDS2018,Idle Mean,model input,,10,10
+CICIDS2018,Idle Std,model input,,10,10
+CICIDS2018,Idle Max,model input,,10,10
+CICIDS2018,Idle Min,model input,,10,10
+CICIDS2018,Label,label (target),Label column; becomes the binary label,10,10
+CICIDS2018,Flow ID,identifier (dropped),config identifier_columns (decisions 3 and E),1,10
+CICIDS2018,Src IP,identifier (dropped),config identifier_columns (decisions 3 and E),1,10
+CICIDS2018,Src Port,identifier (dropped),config identifier_columns (decisions 3 and E),1,10
+CICIDS2018,Dst IP,identifier (dropped),config identifier_columns (decisions 3 and E),1,10
+CICDDoS2019,Unnamed: 0,identifier (dropped),config identifier_columns (decisions 3 and E),18,18
+CICDDoS2019,Flow ID,identifier (dropped),config identifier_columns (decisions 3 and E),18,18
+CICDDoS2019,Source IP,identifier (dropped),config identifier_columns (decisions 3 and E),18,18
+CICDDoS2019,Source Port,identifier (dropped),config identifier_columns (decisions 3 and E),18,18
+CICDDoS2019,Destination IP,identifier (dropped),config identifier_columns (decisions 3 and E),18,18
+CICDDoS2019,Destination Port,identifier (dropped),config identifier_columns (decisions 3 and E),18,18
+CICDDoS2019,Protocol,model input,,18,18
+CICDDoS2019,Timestamp,identifier (dropped),config identifier_columns (decisions 3 and E),18,18
+CICDDoS2019,Flow Duration,model input,,18,18
+CICDDoS2019,Total Fwd Packets,model input,,18,18
+CICDDoS2019,Total Backward Packets,model input,,18,18
+CICDDoS2019,Total Length of Fwd Packets,model input,,18,18
+CICDDoS2019,Total Length of Bwd Packets,model input,,18,18
+CICDDoS2019,Fwd Packet Length Max,model input,,18,18
+CICDDoS2019,Fwd Packet Length Min,model input,,18,18
+CICDDoS2019,Fwd Packet Length Mean,model input,,18,18
+CICDDoS2019,Fwd Packet Length Std,model input,,18,18
+CICDDoS2019,Bwd Packet Length Max,model input,,18,18
+CICDDoS2019,Bwd Packet Length Min,model input,,18,18
+CICDDoS2019,Bwd Packet Length Mean,model input,,18,18
+CICDDoS2019,Bwd Packet Length Std,model input,,18,18
+CICDDoS2019,Flow Bytes/s,model input,,18,18
+CICDDoS2019,Flow Packets/s,model input,,18,18
+CICDDoS2019,Flow IAT Mean,model input,,18,18
+CICDDoS2019,Flow IAT Std,model input,,18,18
+CICDDoS2019,Flow IAT Max,model input,,18,18
+CICDDoS2019,Flow IAT Min,model input,,18,18
+CICDDoS2019,Fwd IAT Total,model input,,18,18
+CICDDoS2019,Fwd IAT Mean,model input,,18,18
+CICDDoS2019,Fwd IAT Std,model input,,18,18
+CICDDoS2019,Fwd IAT Max,model input,,18,18
+CICDDoS2019,Fwd IAT Min,model input,,18,18
+CICDDoS2019,Bwd IAT Total,model input,,18,18
+CICDDoS2019,Bwd IAT Mean,model input,,18,18
+CICDDoS2019,Bwd IAT Std,model input,,18,18
+CICDDoS2019,Bwd IAT Max,model input,,18,18
+CICDDoS2019,Bwd IAT Min,model input,,18,18
+CICDDoS2019,Fwd PSH Flags,model input,,18,18
+CICDDoS2019,Bwd PSH Flags,constant (dropped),approved list from Stage A (decision 21),18,18
+CICDDoS2019,Fwd URG Flags,constant (dropped),approved list from Stage A (decision 21),18,18
+CICDDoS2019,Bwd URG Flags,constant (dropped),approved list from Stage A (decision 21),18,18
+CICDDoS2019,Fwd Header Length,model input,,18,18
+CICDDoS2019,Bwd Header Length,model input,,18,18
+CICDDoS2019,Fwd Packets/s,model input,,18,18
+CICDDoS2019,Bwd Packets/s,model input,,18,18
+CICDDoS2019,Min Packet Length,model input,,18,18
+CICDDoS2019,Max Packet Length,model input,,18,18
+CICDDoS2019,Packet Length Mean,model input,,18,18
+CICDDoS2019,Packet Length Std,model input,,18,18
+CICDDoS2019,Packet Length Variance,model input,,18,18
+CICDDoS2019,FIN Flag Count,constant (dropped),approved list from Stage A (decision 21),18,18
+CICDDoS2019,SYN Flag Count,model input,,18,18
+CICDDoS2019,RST Flag Count,model input,,18,18
+CICDDoS2019,PSH Flag Count,constant (dropped),approved list from Stage A (decision 21),18,18
+CICDDoS2019,ACK Flag Count,model input,,18,18
+CICDDoS2019,URG Flag Count,model input,,18,18
+CICDDoS2019,CWE Flag Count,model input,,18,18
+CICDDoS2019,ECE Flag Count,constant (dropped),approved list from Stage A (decision 21),18,18
+CICDDoS2019,Down/Up Ratio,model input,,18,18
+CICDDoS2019,Average Packet Size,model input,,18,18
+CICDDoS2019,Avg Fwd Segment Size,model input,,18,18
+CICDDoS2019,Avg Bwd Segment Size,model input,,18,18
+CICDDoS2019,Fwd Header Length.1,model input,,18,18
+CICDDoS2019,Fwd Avg Bytes/Bulk,constant (dropped),approved list from Stage A (decision 21),18,18
+CICDDoS2019,Fwd Avg Packets/Bulk,constant (dropped),approved list from Stage A (decision 21),18,18
+CICDDoS2019,Fwd Avg Bulk Rate,constant (dropped),approved list from Stage A (decision 21),18,18
+CICDDoS2019,Bwd Avg Bytes/Bulk,constant (dropped),approved list from Stage A (decision 21),18,18
+CICDDoS2019,Bwd Avg Packets/Bulk,constant (dropped),approved list from Stage A (decision 21),18,18
+CICDDoS2019,Bwd Avg Bulk Rate,constant (dropped),approved list from Stage A (decision 21),18,18
+CICDDoS2019,Subflow Fwd Packets,model input,,18,18
+CICDDoS2019,Subflow Fwd Bytes,model input,,18,18
+CICDDoS2019,Subflow Bwd Packets,model input,,18,18
+CICDDoS2019,Subflow Bwd Bytes,model input,,18,18
+CICDDoS2019,Init_Win_bytes_forward,model input,,18,18
+CICDDoS2019,Init_Win_bytes_backward,model input,,18,18
+CICDDoS2019,act_data_pkt_fwd,model input,,18,18
+CICDDoS2019,min_seg_size_forward,model input,,18,18
+CICDDoS2019,Active Mean,model input,,18,18
+CICDDoS2019,Active Std,model input,,18,18
+CICDDoS2019,Active Max,model input,,18,18
+CICDDoS2019,Active Min,model input,,18,18
+CICDDoS2019,Idle Mean,model input,,18,18
+CICDDoS2019,Idle Std,model input,,18,18
+CICDDoS2019,Idle Max,model input,,18,18
+CICDDoS2019,Idle Min,model input,,18,18
+CICDDoS2019,SimillarHTTP,SimillarHTTP (cleaned data only),decision 18: not a model input,18,18
+CICDDoS2019,Inbound,model input,,18,18
+CICDDoS2019,Label,label (target),Label column; becomes the binary label,18,18

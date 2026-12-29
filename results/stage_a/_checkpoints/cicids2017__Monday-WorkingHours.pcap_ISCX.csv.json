@@ -1,0 +1,1759 @@
+{
+ "file": "cicids2017/Monday-WorkingHours.pcap_ISCX.csv",
+ "dataset": "CICIDS2017",
+ "script_version": "1",
+ "size_bytes": 176927918,
+ "modified_unix": 1795577826.0429127,
+ "status": "ok",
+ "failure_detail": "",
+ "rows_read": 529918,
+ "errors": [],
+ "unknown_label": null,
+ "seconds": 34.3,
+ "header_raw": [
+  " Destination Port",
+  " Flow Duration",
+  " Total Fwd Packets",
+  " Total Backward Packets",
+  "Total Length of Fwd Packets",
+  " Total Length of Bwd Packets",
+  " Fwd Packet Length Max",
+  " Fwd Packet Length Min",
+  " Fwd Packet Length Mean",
+  " Fwd Packet Length Std",
+  "Bwd Packet Length Max",
+  " Bwd Packet Length Min",
+  " Bwd Packet Length Mean",
+  " Bwd Packet Length Std",
+  "Flow Bytes/s",
+  " Flow Packets/s",
+  " Flow IAT Mean",
+  " Flow IAT Std",
+  " Flow IAT Max",
+  " Flow IAT Min",
+  "Fwd IAT Total",
+  " Fwd IAT Mean",
+  " Fwd IAT Std",
+  " Fwd IAT Max",
+  " Fwd IAT Min",
+  "Bwd IAT Total",
+  " Bwd IAT Mean",
+  " Bwd IAT Std",
+  " Bwd IAT Max",
+  " Bwd IAT Min",
+  "Fwd PSH Flags",
+  " Bwd PSH Flags",
+  " Fwd URG Flags",
+  " Bwd URG Flags",
+  " Fwd Header Length",
+  " Bwd Header Length",
+  "Fwd Packets/s",
+  " Bwd Packets/s",
+  " Min Packet Length",
+  " Max Packet Length",
+  " Packet Length Mean",
+  " Packet Length Std",
+  " Packet Length Variance",
+  "FIN Flag Count",
+  " SYN Flag Count",
+  " RST Flag Count",
+  " PSH Flag Count",
+  " ACK Flag Count",
+  " URG Flag Count",
+  " CWE Flag Count",
+  " ECE Flag Count",
+  " Down/Up Ratio",
+  " Average Packet Size",
+  " Avg Fwd Segment Size",
+  " Avg Bwd Segment Size",
+  " Fwd Header Length",
+  "Fwd Avg Bytes/Bulk",
+  " Fwd Avg Packets/Bulk",
+  " Fwd Avg Bulk Rate",
+  " Bwd Avg Bytes/Bulk",
+  " Bwd Avg Packets/Bulk",
+  "Bwd Avg Bulk Rate",
+  "Subflow Fwd Packets",
+  " Subflow Fwd Bytes",
+  " Subflow Bwd Packets",
+  " Subflow Bwd Bytes",
+  "Init_Win_bytes_forward",
+  " Init_Win_bytes_backward",
+  " act_data_pkt_fwd",
+  " min_seg_size_forward",
+  "Active Mean",
+  " Active Std",
+  " Active Max",
+  " Active Min",
+  "Idle Mean",
+  " Idle Std",
+  " Idle Max",
+  " Idle Min",
+  " Label"
+ ],
+ "header_norm": [
+  "destination port",
+  "flow duration",
+  "total fwd packets",
+  "total backward packets",
+  "total length of fwd packets",
+  "total length of bwd packets",
+  "fwd packet length max",
+  "fwd packet length min",
+  "fwd packet length mean",
+  "fwd packet length std",
+  "bwd packet length max",
+  "bwd packet length min",
+  "bwd packet length mean",
+  "bwd packet length std",
+  "flow bytes/s",
+  "flow packets/s",
+  "flow iat mean",
+  "flow iat std",
+  "flow iat max",
+  "flow iat min",
+  "fwd iat total",
+  "fwd iat mean",
+  "fwd iat std",
+  "fwd iat max",
+  "fwd iat min",
+  "bwd iat total",
+  "bwd iat mean",
+  "bwd iat std",
+  "bwd iat max",
+  "bwd iat min",
+  "fwd psh flags",
+  "bwd psh flags",
+  "fwd urg flags",
+  "bwd urg flags",
+  "fwd header length",
+  "bwd header length",
+  "fwd packets/s",
+  "bwd packets/s",
+  "min packet length",
+  "max packet length",
+  "packet length mean",
+  "packet length std",
+  "packet length variance",
+  "fin flag count",
+  "syn flag count",
+  "rst flag count",
+  "psh flag count",
+  "ack flag count",
+  "urg flag count",
+  "cwe flag count",
+  "ece flag count",
+  "down/up ratio",
+  "average packet size",
+  "avg fwd segment size",
+  "avg bwd segment size",
+  "fwd header length",
+  "fwd avg bytes/bulk",
+  "fwd avg packets/bulk",
+  "fwd avg bulk rate",
+  "bwd avg bytes/bulk",
+  "bwd avg packets/bulk",
+  "bwd avg bulk rate",
+  "subflow fwd packets",
+  "subflow fwd bytes",
+  "subflow bwd packets",
+  "subflow bwd bytes",
+  "init_win_bytes_forward",
+  "init_win_bytes_backward",
+  "act_data_pkt_fwd",
+  "min_seg_size_forward",
+  "active mean",
+  "active std",
+  "active max",
+  "active min",
+  "idle mean",
+  "idle std",
+  "idle max",
+  "idle min",
+  "label"
+ ],
+ "column_keys": [
+  "destination port",
+  "flow duration",
+  "total fwd packets",
+  "total backward packets",
+  "total length of fwd packets",
+  "total length of bwd packets",
+  "fwd packet length max",
+  "fwd packet length min",
+  "fwd packet length mean",
+  "fwd packet length std",
+  "bwd packet length max",
+  "bwd packet length min",
+  "bwd packet length mean",
+  "bwd packet length std",
+  "flow bytes/s",
+  "flow packets/s",
+  "flow iat mean",
+  "flow iat std",
+  "flow iat max",
+  "flow iat min",
+  "fwd iat total",
+  "fwd iat mean",
+  "fwd iat std",
+  "fwd iat max",
+  "fwd iat min",
+  "bwd iat total",
+  "bwd iat mean",
+  "bwd iat std",
+  "bwd iat max",
+  "bwd iat min",
+  "fwd psh flags",
+  "bwd psh flags",
+  "fwd urg flags",
+  "bwd urg flags",
+  "fwd header length",
+  "bwd header length",
+  "fwd packets/s",
+  "bwd packets/s",
+  "min packet length",
+  "max packet length",
+  "packet length mean",
+  "packet length std",
+  "packet length variance",
+  "fin flag count",
+  "syn flag count",
+  "rst flag count",
+  "psh flag count",
+  "ack flag count",
+  "urg flag count",
+  "cwe flag count",
+  "ece flag count",
+  "down/up ratio",
+  "average packet size",
+  "avg fwd segment size",
+  "avg bwd segment size",
+  "fwd header length (copy 2)",
+  "fwd avg bytes/bulk",
+  "fwd avg packets/bulk",
+  "fwd avg bulk rate",
+  "bwd avg bytes/bulk",
+  "bwd avg packets/bulk",
+  "bwd avg bulk rate",
+  "subflow fwd packets",
+  "subflow fwd bytes",
+  "subflow bwd packets",
+  "subflow bwd bytes",
+  "init_win_bytes_forward",
+  "init_win_bytes_backward",
+  "act_data_pkt_fwd",
+  "min_seg_size_forward",
+  "active mean",
+  "active std",
+  "active max",
+  "active min",
+  "idle mean",
+  "idle std",
+  "idle max",
+  "idle min",
+  "label"
+ ],
+ "column_names": [
+  "Destination Port",
+  "Flow Duration",
+  "Total Fwd Packets",
+  "Total Backward Packets",
+  "Total Length of Fwd Packets",
+  "Total Length of Bwd Packets",
+  "Fwd Packet Length Max",
+  "Fwd Packet Length Min",
+  "Fwd Packet Length Mean",
+  "Fwd Packet Length Std",
+  "Bwd Packet Length Max",
+  "Bwd Packet Length Min",
+  "Bwd Packet Length Mean",
+  "Bwd Packet Length Std",
+  "Flow Bytes/s",
+  "Flow Packets/s",
+  "Flow IAT Mean",
+  "Flow IAT Std",
+  "Flow IAT Max",
+  "Flow IAT Min",
+  "Fwd IAT Total",
+  "Fwd IAT Mean",
+  "Fwd IAT Std",
+  "Fwd IAT Max",
+  "Fwd IAT Min",
+  "Bwd IAT Total",
+  "Bwd IAT Mean",
+  "Bwd IAT Std",
+  "Bwd IAT Max",
+  "Bwd IAT Min",
+  "Fwd PSH Flags",
+  "Bwd PSH Flags",
+  "Fwd URG Flags",
+  "Bwd URG Flags",
+  "Fwd Header Length",
+  "Bwd Header Length",
+  "Fwd Packets/s",
+  "Bwd Packets/s",
+  "Min Packet Length",
+  "Max Packet Length",
+  "Packet Length Mean",
+  "Packet Length Std",
+  "Packet Length Variance",
+  "FIN Flag Count",
+  "SYN Flag Count",
+  "RST Flag Count",
+  "PSH Flag Count",
+  "ACK Flag Count",
+  "URG Flag Count",
+  "CWE Flag Count",
+  "ECE Flag Count",
+  "Down/Up Ratio",
+  "Average Packet Size",
+  "Avg Fwd Segment Size",
+  "Avg Bwd Segment Size",
+  "Fwd Header Length",
+  "Fwd Avg Bytes/Bulk",
+  "Fwd Avg Packets/Bulk",
+  "Fwd Avg Bulk Rate",
+  "Bwd Avg Bytes/Bulk",
+  "Bwd Avg Packets/Bulk",
+  "Bwd Avg Bulk Rate",
+  "Subflow Fwd Packets",
+  "Subflow Fwd Bytes",
+  "Subflow Bwd Packets",
+  "Subflow Bwd Bytes",
+  "Init_Win_bytes_forward",
+  "Init_Win_bytes_backward",
+  "act_data_pkt_fwd",
+  "min_seg_size_forward",
+  "Active Mean",
+  "Active Std",
+  "Active Max",
+  "Active Min",
+  "Idle Mean",
+  "Idle Std",
+  "Idle Max",
+  "Idle Min",
+  "Label"
+ ],
+ "label_column": 79,
+ "duration_column": 2,
+ "simhttp_column": null,
+ "duplicate_positions": {
+  "fwd header length (copy 2)": [
+   35,
+   56,
+   "Fwd Header Length"
+  ]
+ },
+ "sha256": "852c4beb34eda186f32561fa79df7a0747e92e1a6535b01270820dd9ffe17f34",
+ "raw_line_count": 529919,
+ "bom_found": false,
+ "lines_match": true,
+ "header_copies": 0,
+ "header_copy_reasons": {},
+ "label_counts": {
+  "BENIGN": {
+   "role": "benign",
+   "rows": 529918,
+   "negative": 15,
+   "removed": 15,
+   "kept": 529903,
+   "trimmed": false
+  }
+ },
+ "removed_rows": [
+  {
+   "physical_line": 13825,
+   "action": "removed (decision 17)",
+   "reason": "negative Flow Duration in a benign row",
+   "label": "BENIGN",
+   "flow_duration_text": "-1"
+  },
+  {
+   "physical_line": 42061,
+   "action": "removed (decision 17)",
+   "reason": "negative Flow Duration in a benign row",
+   "label": "BENIGN",
+   "flow_duration_text": "-1"
+  },
+  {
+   "physical_line": 78162,
+   "action": "removed (decision 17)",
+   "reason": "negative Flow Duration in a benign row",
+   "label": "BENIGN",
+   "flow_duration_text": "-1"
+  },
+  {
+   "physical_line": 79644,
+   "action": "removed (decision 17)",
+   "reason": "negative Flow Duration in a benign row",
+   "label": "BENIGN",
+   "flow_duration_text": "-1"
+  },
+  {
+   "physical_line": 111445,
+   "action": "removed (decision 17)",
+   "reason": "negative Flow Duration in a benign row",
+   "label": "BENIGN",
+   "flow_duration_text": "-1"
+  },
+  {
+   "physical_line": 130541,
+   "action": "removed (decision 17)",
+   "reason": "negative Flow Duration in a benign row",
+   "label": "BENIGN",
+   "flow_duration_text": "-1"
+  },
+  {
+   "physical_line": 145740,
+   "action": "removed (decision 17)",
+   "reason": "negative Flow Duration in a benign row",
+   "label": "BENIGN",
+   "flow_duration_text": "-1"
+  },
+  {
+   "physical_line": 151672,
+   "action": "removed (decision 17)",
+   "reason": "negative Flow Duration in a benign row",
+   "label": "BENIGN",
+   "flow_duration_text": "-1"
+  },
+  {
+   "physical_line": 249889,
+   "action": "removed (decision 17)",
+   "reason": "negative Flow Duration in a benign row",
+   "label": "BENIGN",
+   "flow_duration_text": "-1"
+  },
+  {
+   "physical_line": 282667,
+   "action": "removed (decision 17)",
+   "reason": "negative Flow Duration in a benign row",
+   "label": "BENIGN",
+   "flow_duration_text": "-1"
+  },
+  {
+   "physical_line": 286679,
+   "action": "removed (decision 17)",
+   "reason": "negative Flow Duration in a benign row",
+   "label": "BENIGN",
+   "flow_duration_text": "-1"
+  },
+  {
+   "physical_line": 311206,
+   "action": "removed (decision 17)",
+   "reason": "negative Flow Duration in a benign row",
+   "label": "BENIGN",
+   "flow_duration_text": "-1"
+  },
+  {
+   "physical_line": 348130,
+   "action": "removed (decision 17)",
+   "reason": "negative Flow Duration in a benign row",
+   "label": "BENIGN",
+   "flow_duration_text": "-1"
+  },
+  {
+   "physical_line": 362908,
+   "action": "removed (decision 17)",
+   "reason": "negative Flow Duration in a benign row",
+   "label": "BENIGN",
+   "flow_duration_text": "-1"
+  },
+  {
+   "physical_line": 451867,
+   "action": "removed (decision 17)",
+   "reason": "negative Flow Duration in a benign row",
+   "label": "BENIGN",
+   "flow_duration_text": "-1"
+  }
+ ],
+ "removed_overflow": false,
+ "nonfinite": [
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   64,
+   373,
+   0
+  ],
+  [
+   0,
+   437,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "columns": {
+  "destination port": {
+   "name": "Destination Port",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 65535.0,
+   "text_examples": []
+  },
+  "flow duration": {
+   "name": "Flow Duration",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 119999987.0,
+   "text_examples": []
+  },
+  "total fwd packets": {
+   "name": "Total Fwd Packets",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 1.0,
+   "max": 219759.0,
+   "text_examples": []
+  },
+  "total backward packets": {
+   "name": "Total Backward Packets",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 291922.0,
+   "text_examples": []
+  },
+  "total length of fwd packets": {
+   "name": "Total Length of Fwd Packets",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 1323378.0,
+   "text_examples": []
+  },
+  "total length of bwd packets": {
+   "name": "Total Length of Bwd Packets",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 655453030.0,
+   "text_examples": []
+  },
+  "fwd packet length max": {
+   "name": "Fwd Packet Length Max",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 23360.0,
+   "text_examples": []
+  },
+  "fwd packet length min": {
+   "name": "Fwd Packet Length Min",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 2293.0,
+   "text_examples": []
+  },
+  "fwd packet length mean": {
+   "name": "Fwd Packet Length Mean",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 4638.9234693878,
+   "text_examples": []
+  },
+  "fwd packet length std": {
+   "name": "Fwd Packet Length Std",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 7125.5968458437,
+   "text_examples": []
+  },
+  "bwd packet length max": {
+   "name": "Bwd Packet Length Max",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 13140.0,
+   "text_examples": []
+  },
+  "bwd packet length min": {
+   "name": "Bwd Packet Length Min",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 2146.0,
+   "text_examples": []
+  },
+  "bwd packet length mean": {
+   "name": "Bwd Packet Length Mean",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 2976.3218390805,
+   "text_examples": []
+  },
+  "bwd packet length std": {
+   "name": "Bwd Packet Length Std",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 2728.5590214128,
+   "text_examples": []
+  },
+  "flow bytes/s": {
+   "name": "Flow Bytes/s",
+   "missing": 64,
+   "plus_inf": 373,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529466,
+   "min": 0.0,
+   "max": 2071000000.0,
+   "text_examples": []
+  },
+  "flow packets/s": {
+   "name": "Flow Packets/s",
+   "missing": 0,
+   "plus_inf": 437,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529466,
+   "min": 0.0167017113,
+   "max": 3000000.0,
+   "text_examples": []
+  },
+  "flow iat mean": {
+   "name": "Flow IAT Mean",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 119748208.0,
+   "text_examples": []
+  },
+  "flow iat std": {
+   "name": "Flow IAT Std",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 84800261.5664079,
+   "text_examples": []
+  },
+  "flow iat max": {
+   "name": "Flow IAT Max",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 119999735.0,
+   "text_examples": []
+  },
+  "flow iat min": {
+   "name": "Flow IAT Min",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": -14.0,
+   "max": 119748208.0,
+   "text_examples": []
+  },
+  "fwd iat total": {
+   "name": "Fwd IAT Total",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 119999987.0,
+   "text_examples": []
+  },
+  "fwd iat mean": {
+   "name": "Fwd IAT Mean",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 119987020.0,
+   "text_examples": []
+  },
+  "fwd iat std": {
+   "name": "Fwd IAT Std",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 84602929.2769822,
+   "text_examples": []
+  },
+  "fwd iat max": {
+   "name": "Fwd IAT Max",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 119999869.0,
+   "text_examples": []
+  },
+  "fwd iat min": {
+   "name": "Fwd IAT Min",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 119987020.0,
+   "text_examples": []
+  },
+  "bwd iat total": {
+   "name": "Bwd IAT Total",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 119999643.0,
+   "text_examples": []
+  },
+  "bwd iat mean": {
+   "name": "Bwd IAT Mean",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 119974145.0,
+   "text_examples": []
+  },
+  "bwd iat std": {
+   "name": "Bwd IAT Std",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 84418013.7826341,
+   "text_examples": []
+  },
+  "bwd iat max": {
+   "name": "Bwd IAT Max",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 119974145.0,
+   "text_examples": []
+  },
+  "bwd iat min": {
+   "name": "Bwd IAT Min",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 119974145.0,
+   "text_examples": []
+  },
+  "fwd psh flags": {
+   "name": "Fwd PSH Flags",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 1.0,
+   "text_examples": []
+  },
+  "bwd psh flags": {
+   "name": "Bwd PSH Flags",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 0.0,
+   "text_examples": []
+  },
+  "fwd urg flags": {
+   "name": "Fwd URG Flags",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 0.0,
+   "text_examples": []
+  },
+  "bwd urg flags": {
+   "name": "Bwd URG Flags",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 0.0,
+   "text_examples": []
+  },
+  "fwd header length": {
+   "name": "Fwd Header Length",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": -1929349973.0,
+   "max": 4644908.0,
+   "text_examples": []
+  },
+  "bwd header length": {
+   "name": "Bwd Header Length",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": -167770490.0,
+   "max": 5838440.0,
+   "text_examples": []
+  },
+  "fwd packets/s": {
+   "name": "Fwd Packets/s",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 3000000.0,
+   "text_examples": []
+  },
+  "bwd packets/s": {
+   "name": "Bwd Packets/s",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 2000000.0,
+   "text_examples": []
+  },
+  "min packet length": {
+   "name": "Min Packet Length",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 1359.0,
+   "text_examples": []
+  },
+  "max packet length": {
+   "name": "Max Packet Length",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 23360.0,
+   "text_examples": []
+  },
+  "packet length mean": {
+   "name": "Packet Length Mean",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 2456.0,
+   "text_examples": []
+  },
+  "packet length std": {
+   "name": "Packet Length Std",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 4414.547151258,
+   "text_examples": []
+  },
+  "packet length variance": {
+   "name": "Packet Length Variance",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 19488226.5506803,
+   "text_examples": []
+  },
+  "fin flag count": {
+   "name": "FIN Flag Count",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 1.0,
+   "text_examples": []
+  },
+  "syn flag count": {
+   "name": "SYN Flag Count",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 1.0,
+   "text_examples": []
+  },
+  "rst flag count": {
+   "name": "RST Flag Count",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 1.0,
+   "text_examples": []
+  },
+  "psh flag count": {
+   "name": "PSH Flag Count",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 1.0,
+   "text_examples": []
+  },
+  "ack flag count": {
+   "name": "ACK Flag Count",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 1.0,
+   "text_examples": []
+  },
+  "urg flag count": {
+   "name": "URG Flag Count",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 1.0,
+   "text_examples": []
+  },
+  "cwe flag count": {
+   "name": "CWE Flag Count",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 0.0,
+   "text_examples": []
+  },
+  "ece flag count": {
+   "name": "ECE Flag Count",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 1.0,
+   "text_examples": []
+  },
+  "down/up ratio": {
+   "name": "Down/Up Ratio",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 108.0,
+   "text_examples": []
+  },
+  "average packet size": {
+   "name": "Average Packet Size",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 3684.0,
+   "text_examples": []
+  },
+  "avg fwd segment size": {
+   "name": "Avg Fwd Segment Size",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 4638.9234693878,
+   "text_examples": []
+  },
+  "avg bwd segment size": {
+   "name": "Avg Bwd Segment Size",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 2976.3218390805,
+   "text_examples": []
+  },
+  "fwd header length (copy 2)": {
+   "name": "Fwd Header Length",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": -1929349973.0,
+   "max": 4644908.0,
+   "text_examples": []
+  },
+  "fwd avg bytes/bulk": {
+   "name": "Fwd Avg Bytes/Bulk",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 0.0,
+   "text_examples": []
+  },
+  "fwd avg packets/bulk": {
+   "name": "Fwd Avg Packets/Bulk",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 0.0,
+   "text_examples": []
+  },
+  "fwd avg bulk rate": {
+   "name": "Fwd Avg Bulk Rate",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 0.0,
+   "text_examples": []
+  },
+  "bwd avg bytes/bulk": {
+   "name": "Bwd Avg Bytes/Bulk",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 0.0,
+   "text_examples": []
+  },
+  "bwd avg packets/bulk": {
+   "name": "Bwd Avg Packets/Bulk",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 0.0,
+   "text_examples": []
+  },
+  "bwd avg bulk rate": {
+   "name": "Bwd Avg Bulk Rate",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 0.0,
+   "text_examples": []
+  },
+  "subflow fwd packets": {
+   "name": "Subflow Fwd Packets",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 1.0,
+   "max": 219759.0,
+   "text_examples": []
+  },
+  "subflow fwd bytes": {
+   "name": "Subflow Fwd Bytes",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 1323378.0,
+   "text_examples": []
+  },
+  "subflow bwd packets": {
+   "name": "Subflow Bwd Packets",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 291922.0,
+   "text_examples": []
+  },
+  "subflow bwd bytes": {
+   "name": "Subflow Bwd Bytes",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 655453030.0,
+   "text_examples": []
+  },
+  "init_win_bytes_forward": {
+   "name": "Init_Win_bytes_forward",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": -1.0,
+   "max": 65535.0,
+   "text_examples": []
+  },
+  "init_win_bytes_backward": {
+   "name": "Init_Win_bytes_backward",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": -1.0,
+   "max": 65535.0,
+   "text_examples": []
+  },
+  "act_data_pkt_fwd": {
+   "name": "act_data_pkt_fwd",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 213557.0,
+   "text_examples": []
+  },
+  "min_seg_size_forward": {
+   "name": "min_seg_size_forward",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": -83885313.0,
+   "max": 126.0,
+   "text_examples": []
+  },
+  "active mean": {
+   "name": "Active Mean",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 101659665.0,
+   "text_examples": []
+  },
+  "active std": {
+   "name": "Active Std",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 64349504.5029073,
+   "text_examples": []
+  },
+  "active max": {
+   "name": "Active Max",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 101659665.0,
+   "text_examples": []
+  },
+  "active min": {
+   "name": "Active Min",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 101659665.0,
+   "text_examples": []
+  },
+  "idle mean": {
+   "name": "Idle Mean",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 119999735.0,
+   "text_examples": []
+  },
+  "idle std": {
+   "name": "Idle Std",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 75145023.2323283,
+   "text_examples": []
+  },
+  "idle max": {
+   "name": "Idle Max",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 119999735.0,
+   "text_examples": []
+  },
+  "idle min": {
+   "name": "Idle Min",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 0,
+   "finite": 529903,
+   "min": 0.0,
+   "max": 119999735.0,
+   "text_examples": []
+  },
+  "label": {
+   "name": "Label",
+   "missing": 0,
+   "plus_inf": 0,
+   "minus_inf": 0,
+   "text": 529903,
+   "finite": 0,
+   "min": null,
+   "max": null,
+   "text_examples": [
+    "BENIGN"
+   ]
+  }
+ },
+ "simhttp": {},
+ "simhttp_overflow": false,
+ "index": null,
+ "duplicates": {
+  "fwd header length (copy 2)": {
+   "rows": 529918,
+   "identical_text": 529918,
+   "numbers_equal_text_differs": 0,
+   "different": 0,
+   "examples": []
+  }
+ },
+ "records_after_header": 529918,
+ "blank_rows": 0,
+ "malformed_rows": 0,
+ "csv_error_rows": 0,
+ "errors_not_listed": 0,
+ "config_sha256": "1104ec9a8e8abd18fb8c76295201a7b8cb01c33402d3e2318e64b533daa0e42e"
+}

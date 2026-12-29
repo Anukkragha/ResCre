@@ -1,0 +1,19 @@
+{
+ "file": "cicids2018/Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv",
+ "dataset": "CICIDS2018",
+ "script_version": "1",
+ "size_bytes": 358223333,
+ "modified_unix": 1539274184.0,
+ "status": "ok",
+ "detail": "",
+ "records": 1048575,
+ "blank_rows": 0,
+ "malformed_rows": 0,
+ "csv_error_rows": 0,
+ "label_counts": {
+  "Benign": 667626,
+  "FTP-BruteForce": 193360,
+  "SSH-Bruteforce": 187589
+ },
+ "seconds": 10.0
+}

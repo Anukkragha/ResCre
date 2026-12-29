@@ -1,0 +1,19 @@
+﻿dataset,file,first_header_name,rows_checked,equal_row_number_from_0,equal_row_number_from_1,not_a_finite_number,first_value,last_value,verdict
+CICDDoS2019,cicddos2019/01-12/DrDoS_DNS.csv,'Unnamed: 0',5074413,0,1,0,'425','2811',DOES NOT equal the row number on every row: REVIEW
+CICDDoS2019,cicddos2019/01-12/DrDoS_LDAP.csv,'Unnamed: 0',2181542,0,1,0,'21010','15050',DOES NOT equal the row number on every row: REVIEW
+CICDDoS2019,cicddos2019/01-12/DrDoS_MSSQL.csv,'Unnamed: 0',4524498,1,2,0,'139','18798',DOES NOT equal the row number on every row: REVIEW
+CICDDoS2019,cicddos2019/01-12/DrDoS_NetBIOS.csv,'Unnamed: 0',4094986,1,1,0,'256565','52624',DOES NOT equal the row number on every row: REVIEW
+CICDDoS2019,cicddos2019/01-12/DrDoS_NTP.csv,'Unnamed: 0',1217007,3,4,0,'0','508',DOES NOT equal the row number on every row: REVIEW
+CICDDoS2019,cicddos2019/01-12/DrDoS_SNMP.csv,'Unnamed: 0',5161377,2,0,0,'109857','23029',DOES NOT equal the row number on every row: REVIEW
+CICDDoS2019,cicddos2019/01-12/DrDoS_SSDP.csv,'Unnamed: 0',2611374,0,3,0,'72','9305',DOES NOT equal the row number on every row: REVIEW
+CICDDoS2019,cicddos2019/01-12/DrDoS_UDP.csv,'Unnamed: 0',3136802,1,2,0,'101418','37097',DOES NOT equal the row number on every row: REVIEW
+CICDDoS2019,cicddos2019/01-12/Syn.csv,'Unnamed: 0',1582681,0,1,0,'281052','791758',DOES NOT equal the row number on every row: REVIEW
+CICDDoS2019,cicddos2019/01-12/TFTP.csv,'Unnamed: 0',20107827,3,0,0,'46970','1274',DOES NOT equal the row number on every row: REVIEW
+CICDDoS2019,cicddos2019/01-12/UDPLag.csv,'Unnamed: 0',370605,0,1,0,'186059','317173',DOES NOT equal the row number on every row: REVIEW
+CICDDoS2019,cicddos2019/03-11/LDAP.csv,'Unnamed: 0',2113234,2,1,0,'13605','16317',DOES NOT equal the row number on every row: REVIEW
+CICDDoS2019,cicddos2019/03-11/MSSQL.csv,'Unnamed: 0',5775786,1,0,0,'98115','42160',DOES NOT equal the row number on every row: REVIEW
+CICDDoS2019,cicddos2019/03-11/NetBIOS.csv,'Unnamed: 0',3455899,2,1,0,'302291','64283',DOES NOT equal the row number on every row: REVIEW
+CICDDoS2019,cicddos2019/03-11/Portmap.csv,'Unnamed: 0',191694,1,1,0,'24','169688',DOES NOT equal the row number on every row: REVIEW
+CICDDoS2019,cicddos2019/03-11/Syn.csv,'Unnamed: 0',4320541,2,1,0,'445444','286260',DOES NOT equal the row number on every row: REVIEW
+CICDDoS2019,cicddos2019/03-11/UDP.csv,'Unnamed: 0',3782206,4,0,0,'15798','47490',DOES NOT equal the row number on every row: REVIEW
+CICDDoS2019,cicddos2019/03-11/UDPLag.csv,'Unnamed: 0',725165,3,4,0,'50880','51957',DOES NOT equal the row number on every row: REVIEW

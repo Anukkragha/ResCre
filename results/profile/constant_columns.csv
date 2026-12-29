@@ -1,0 +1,368 @@
+﻿dataset,file,column_number,column_name_as_in_header,constant_value,value_is_missing_text
+CICDDoS2019,cicddos2019/01-12/DrDoS_DNS.csv,39,' Bwd PSH Flags','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_DNS.csv,40,' Fwd URG Flags','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_DNS.csv,41,' Bwd URG Flags','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_DNS.csv,51,'FIN Flag Count','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_DNS.csv,54,' PSH Flag Count','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_DNS.csv,58,' ECE Flag Count','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_DNS.csv,64,'Fwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_DNS.csv,65,' Fwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_DNS.csv,66,' Fwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_DNS.csv,67,' Bwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_DNS.csv,68,' Bwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_DNS.csv,69,'Bwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_LDAP.csv,39,' Bwd PSH Flags','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_LDAP.csv,40,' Fwd URG Flags','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_LDAP.csv,41,' Bwd URG Flags','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_LDAP.csv,51,'FIN Flag Count','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_LDAP.csv,54,' PSH Flag Count','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_LDAP.csv,58,' ECE Flag Count','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_LDAP.csv,64,'Fwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_LDAP.csv,65,' Fwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_LDAP.csv,66,' Fwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_LDAP.csv,67,' Bwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_LDAP.csv,68,' Bwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_LDAP.csv,69,'Bwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_LDAP.csv,79,' Active Std','0.0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_LDAP.csv,83,' Idle Std','0.0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_MSSQL.csv,39,' Bwd PSH Flags','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_MSSQL.csv,40,' Fwd URG Flags','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_MSSQL.csv,41,' Bwd URG Flags','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_MSSQL.csv,51,'FIN Flag Count','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_MSSQL.csv,54,' PSH Flag Count','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_MSSQL.csv,58,' ECE Flag Count','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_MSSQL.csv,64,'Fwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_MSSQL.csv,65,' Fwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_MSSQL.csv,66,' Fwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_MSSQL.csv,67,' Bwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_MSSQL.csv,68,' Bwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_MSSQL.csv,69,'Bwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_NetBIOS.csv,39,' Bwd PSH Flags','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_NetBIOS.csv,40,' Fwd URG Flags','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_NetBIOS.csv,41,' Bwd URG Flags','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_NetBIOS.csv,51,'FIN Flag Count','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_NetBIOS.csv,54,' PSH Flag Count','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_NetBIOS.csv,58,' ECE Flag Count','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_NetBIOS.csv,64,'Fwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_NetBIOS.csv,65,' Fwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_NetBIOS.csv,66,' Fwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_NetBIOS.csv,67,' Bwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_NetBIOS.csv,68,' Bwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_NetBIOS.csv,69,'Bwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_NTP.csv,39,' Bwd PSH Flags','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_NTP.csv,40,' Fwd URG Flags','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_NTP.csv,41,' Bwd URG Flags','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_NTP.csv,51,'FIN Flag Count','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_NTP.csv,54,' PSH Flag Count','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_NTP.csv,58,' ECE Flag Count','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_NTP.csv,64,'Fwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_NTP.csv,65,' Fwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_NTP.csv,66,' Fwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_NTP.csv,67,' Bwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_NTP.csv,68,' Bwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_NTP.csv,69,'Bwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_SNMP.csv,39,' Bwd PSH Flags','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_SNMP.csv,40,' Fwd URG Flags','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_SNMP.csv,41,' Bwd URG Flags','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_SNMP.csv,51,'FIN Flag Count','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_SNMP.csv,54,' PSH Flag Count','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_SNMP.csv,58,' ECE Flag Count','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_SNMP.csv,64,'Fwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_SNMP.csv,65,' Fwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_SNMP.csv,66,' Fwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_SNMP.csv,67,' Bwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_SNMP.csv,68,' Bwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_SNMP.csv,69,'Bwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_SSDP.csv,39,' Bwd PSH Flags','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_SSDP.csv,40,' Fwd URG Flags','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_SSDP.csv,41,' Bwd URG Flags','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_SSDP.csv,51,'FIN Flag Count','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_SSDP.csv,54,' PSH Flag Count','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_SSDP.csv,58,' ECE Flag Count','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_SSDP.csv,64,'Fwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_SSDP.csv,65,' Fwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_SSDP.csv,66,' Fwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_SSDP.csv,67,' Bwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_SSDP.csv,68,' Bwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_SSDP.csv,69,'Bwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_UDP.csv,39,' Bwd PSH Flags','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_UDP.csv,40,' Fwd URG Flags','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_UDP.csv,41,' Bwd URG Flags','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_UDP.csv,51,'FIN Flag Count','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_UDP.csv,54,' PSH Flag Count','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_UDP.csv,58,' ECE Flag Count','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_UDP.csv,64,'Fwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_UDP.csv,65,' Fwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_UDP.csv,66,' Fwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_UDP.csv,67,' Bwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_UDP.csv,68,' Bwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/DrDoS_UDP.csv,69,'Bwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/01-12/Syn.csv,39,' Bwd PSH Flags','0',False
+CICDDoS2019,cicddos2019/01-12/Syn.csv,40,' Fwd URG Flags','0',False
+CICDDoS2019,cicddos2019/01-12/Syn.csv,41,' Bwd URG Flags','0',False
+CICDDoS2019,cicddos2019/01-12/Syn.csv,51,'FIN Flag Count','0',False
+CICDDoS2019,cicddos2019/01-12/Syn.csv,54,' PSH Flag Count','0',False
+CICDDoS2019,cicddos2019/01-12/Syn.csv,58,' ECE Flag Count','0',False
+CICDDoS2019,cicddos2019/01-12/Syn.csv,64,'Fwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/Syn.csv,65,' Fwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/Syn.csv,66,' Fwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/01-12/Syn.csv,67,' Bwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/Syn.csv,68,' Bwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/Syn.csv,69,'Bwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/01-12/TFTP.csv,39,' Bwd PSH Flags','0',False
+CICDDoS2019,cicddos2019/01-12/TFTP.csv,40,' Fwd URG Flags','0',False
+CICDDoS2019,cicddos2019/01-12/TFTP.csv,41,' Bwd URG Flags','0',False
+CICDDoS2019,cicddos2019/01-12/TFTP.csv,51,'FIN Flag Count','0',False
+CICDDoS2019,cicddos2019/01-12/TFTP.csv,54,' PSH Flag Count','0',False
+CICDDoS2019,cicddos2019/01-12/TFTP.csv,58,' ECE Flag Count','0',False
+CICDDoS2019,cicddos2019/01-12/TFTP.csv,64,'Fwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/TFTP.csv,65,' Fwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/TFTP.csv,66,' Fwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/01-12/TFTP.csv,67,' Bwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/TFTP.csv,68,' Bwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/TFTP.csv,69,'Bwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/01-12/UDPLag.csv,39,' Bwd PSH Flags','0',False
+CICDDoS2019,cicddos2019/01-12/UDPLag.csv,40,' Fwd URG Flags','0',False
+CICDDoS2019,cicddos2019/01-12/UDPLag.csv,41,' Bwd URG Flags','0',False
+CICDDoS2019,cicddos2019/01-12/UDPLag.csv,51,'FIN Flag Count','0',False
+CICDDoS2019,cicddos2019/01-12/UDPLag.csv,54,' PSH Flag Count','0',False
+CICDDoS2019,cicddos2019/01-12/UDPLag.csv,58,' ECE Flag Count','0',False
+CICDDoS2019,cicddos2019/01-12/UDPLag.csv,64,'Fwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/UDPLag.csv,65,' Fwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/UDPLag.csv,66,' Fwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/01-12/UDPLag.csv,67,' Bwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/UDPLag.csv,68,' Bwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/01-12/UDPLag.csv,69,'Bwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/03-11/LDAP.csv,39,' Bwd PSH Flags','0',False
+CICDDoS2019,cicddos2019/03-11/LDAP.csv,40,' Fwd URG Flags','0',False
+CICDDoS2019,cicddos2019/03-11/LDAP.csv,41,' Bwd URG Flags','0',False
+CICDDoS2019,cicddos2019/03-11/LDAP.csv,51,'FIN Flag Count','0',False
+CICDDoS2019,cicddos2019/03-11/LDAP.csv,54,' PSH Flag Count','0',False
+CICDDoS2019,cicddos2019/03-11/LDAP.csv,58,' ECE Flag Count','0',False
+CICDDoS2019,cicddos2019/03-11/LDAP.csv,64,'Fwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/03-11/LDAP.csv,65,' Fwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/03-11/LDAP.csv,66,' Fwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/03-11/LDAP.csv,67,' Bwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/03-11/LDAP.csv,68,' Bwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/03-11/LDAP.csv,69,'Bwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/03-11/MSSQL.csv,39,' Bwd PSH Flags','0',False
+CICDDoS2019,cicddos2019/03-11/MSSQL.csv,40,' Fwd URG Flags','0',False
+CICDDoS2019,cicddos2019/03-11/MSSQL.csv,41,' Bwd URG Flags','0',False
+CICDDoS2019,cicddos2019/03-11/MSSQL.csv,51,'FIN Flag Count','0',False
+CICDDoS2019,cicddos2019/03-11/MSSQL.csv,54,' PSH Flag Count','0',False
+CICDDoS2019,cicddos2019/03-11/MSSQL.csv,58,' ECE Flag Count','0',False
+CICDDoS2019,cicddos2019/03-11/MSSQL.csv,64,'Fwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/03-11/MSSQL.csv,65,' Fwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/03-11/MSSQL.csv,66,' Fwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/03-11/MSSQL.csv,67,' Bwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/03-11/MSSQL.csv,68,' Bwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/03-11/MSSQL.csv,69,'Bwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/03-11/NetBIOS.csv,39,' Bwd PSH Flags','0',False
+CICDDoS2019,cicddos2019/03-11/NetBIOS.csv,40,' Fwd URG Flags','0',False
+CICDDoS2019,cicddos2019/03-11/NetBIOS.csv,41,' Bwd URG Flags','0',False
+CICDDoS2019,cicddos2019/03-11/NetBIOS.csv,51,'FIN Flag Count','0',False
+CICDDoS2019,cicddos2019/03-11/NetBIOS.csv,54,' PSH Flag Count','0',False
+CICDDoS2019,cicddos2019/03-11/NetBIOS.csv,58,' ECE Flag Count','0',False
+CICDDoS2019,cicddos2019/03-11/NetBIOS.csv,64,'Fwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/03-11/NetBIOS.csv,65,' Fwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/03-11/NetBIOS.csv,66,' Fwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/03-11/NetBIOS.csv,67,' Bwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/03-11/NetBIOS.csv,68,' Bwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/03-11/NetBIOS.csv,69,'Bwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/03-11/Portmap.csv,39,' Bwd PSH Flags','0',False
+CICDDoS2019,cicddos2019/03-11/Portmap.csv,40,' Fwd URG Flags','0',False
+CICDDoS2019,cicddos2019/03-11/Portmap.csv,41,' Bwd URG Flags','0',False
+CICDDoS2019,cicddos2019/03-11/Portmap.csv,51,'FIN Flag Count','0',False
+CICDDoS2019,cicddos2019/03-11/Portmap.csv,54,' PSH Flag Count','0',False
+CICDDoS2019,cicddos2019/03-11/Portmap.csv,58,' ECE Flag Count','0',False
+CICDDoS2019,cicddos2019/03-11/Portmap.csv,64,'Fwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/03-11/Portmap.csv,65,' Fwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/03-11/Portmap.csv,66,' Fwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/03-11/Portmap.csv,67,' Bwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/03-11/Portmap.csv,68,' Bwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/03-11/Portmap.csv,69,'Bwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/03-11/Syn.csv,39,' Bwd PSH Flags','0',False
+CICDDoS2019,cicddos2019/03-11/Syn.csv,40,' Fwd URG Flags','0',False
+CICDDoS2019,cicddos2019/03-11/Syn.csv,41,' Bwd URG Flags','0',False
+CICDDoS2019,cicddos2019/03-11/Syn.csv,51,'FIN Flag Count','0',False
+CICDDoS2019,cicddos2019/03-11/Syn.csv,54,' PSH Flag Count','0',False
+CICDDoS2019,cicddos2019/03-11/Syn.csv,58,' ECE Flag Count','0',False
+CICDDoS2019,cicddos2019/03-11/Syn.csv,64,'Fwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/03-11/Syn.csv,65,' Fwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/03-11/Syn.csv,66,' Fwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/03-11/Syn.csv,67,' Bwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/03-11/Syn.csv,68,' Bwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/03-11/Syn.csv,69,'Bwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/03-11/UDP.csv,39,' Bwd PSH Flags','0',False
+CICDDoS2019,cicddos2019/03-11/UDP.csv,40,' Fwd URG Flags','0',False
+CICDDoS2019,cicddos2019/03-11/UDP.csv,41,' Bwd URG Flags','0',False
+CICDDoS2019,cicddos2019/03-11/UDP.csv,51,'FIN Flag Count','0',False
+CICDDoS2019,cicddos2019/03-11/UDP.csv,54,' PSH Flag Count','0',False
+CICDDoS2019,cicddos2019/03-11/UDP.csv,58,' ECE Flag Count','0',False
+CICDDoS2019,cicddos2019/03-11/UDP.csv,64,'Fwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/03-11/UDP.csv,65,' Fwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/03-11/UDP.csv,66,' Fwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/03-11/UDP.csv,67,' Bwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/03-11/UDP.csv,68,' Bwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/03-11/UDP.csv,69,'Bwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/03-11/UDPLag.csv,39,' Bwd PSH Flags','0',False
+CICDDoS2019,cicddos2019/03-11/UDPLag.csv,40,' Fwd URG Flags','0',False
+CICDDoS2019,cicddos2019/03-11/UDPLag.csv,41,' Bwd URG Flags','0',False
+CICDDoS2019,cicddos2019/03-11/UDPLag.csv,51,'FIN Flag Count','0',False
+CICDDoS2019,cicddos2019/03-11/UDPLag.csv,54,' PSH Flag Count','0',False
+CICDDoS2019,cicddos2019/03-11/UDPLag.csv,58,' ECE Flag Count','0',False
+CICDDoS2019,cicddos2019/03-11/UDPLag.csv,64,'Fwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/03-11/UDPLag.csv,65,' Fwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/03-11/UDPLag.csv,66,' Fwd Avg Bulk Rate','0',False
+CICDDoS2019,cicddos2019/03-11/UDPLag.csv,67,' Bwd Avg Bytes/Bulk','0',False
+CICDDoS2019,cicddos2019/03-11/UDPLag.csv,68,' Bwd Avg Packets/Bulk','0',False
+CICDDoS2019,cicddos2019/03-11/UDPLag.csv,69,'Bwd Avg Bulk Rate','0',False
+CICIDS2017,cicids2017/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,32,' Bwd PSH Flags','0',False
+CICIDS2017,cicids2017/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,33,' Fwd URG Flags','0',False
+CICIDS2017,cicids2017/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,34,' Bwd URG Flags','0',False
+CICIDS2017,cicids2017/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,50,' CWE Flag Count','0',False
+CICIDS2017,cicids2017/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,57,'Fwd Avg Bytes/Bulk','0',False
+CICIDS2017,cicids2017/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,58,' Fwd Avg Packets/Bulk','0',False
+CICIDS2017,cicids2017/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,59,' Fwd Avg Bulk Rate','0',False
+CICIDS2017,cicids2017/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,60,' Bwd Avg Bytes/Bulk','0',False
+CICIDS2017,cicids2017/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,61,' Bwd Avg Packets/Bulk','0',False
+CICIDS2017,cicids2017/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,62,'Bwd Avg Bulk Rate','0',False
+CICIDS2017,cicids2017/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,32,' Bwd PSH Flags','0',False
+CICIDS2017,cicids2017/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,33,' Fwd URG Flags','0',False
+CICIDS2017,cicids2017/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,34,' Bwd URG Flags','0',False
+CICIDS2017,cicids2017/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,50,' CWE Flag Count','0',False
+CICIDS2017,cicids2017/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,57,'Fwd Avg Bytes/Bulk','0',False
+CICIDS2017,cicids2017/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,58,' Fwd Avg Packets/Bulk','0',False
+CICIDS2017,cicids2017/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,59,' Fwd Avg Bulk Rate','0',False
+CICIDS2017,cicids2017/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,60,' Bwd Avg Bytes/Bulk','0',False
+CICIDS2017,cicids2017/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,61,' Bwd Avg Packets/Bulk','0',False
+CICIDS2017,cicids2017/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,62,'Bwd Avg Bulk Rate','0',False
+CICIDS2017,cicids2017/Friday-WorkingHours-Morning.pcap_ISCX.csv,32,' Bwd PSH Flags','0',False
+CICIDS2017,cicids2017/Friday-WorkingHours-Morning.pcap_ISCX.csv,33,' Fwd URG Flags','0',False
+CICIDS2017,cicids2017/Friday-WorkingHours-Morning.pcap_ISCX.csv,34,' Bwd URG Flags','0',False
+CICIDS2017,cicids2017/Friday-WorkingHours-Morning.pcap_ISCX.csv,50,' CWE Flag Count','0',False
+CICIDS2017,cicids2017/Friday-WorkingHours-Morning.pcap_ISCX.csv,57,'Fwd Avg Bytes/Bulk','0',False
+CICIDS2017,cicids2017/Friday-WorkingHours-Morning.pcap_ISCX.csv,58,' Fwd Avg Packets/Bulk','0',False
+CICIDS2017,cicids2017/Friday-WorkingHours-Morning.pcap_ISCX.csv,59,' Fwd Avg Bulk Rate','0',False
+CICIDS2017,cicids2017/Friday-WorkingHours-Morning.pcap_ISCX.csv,60,' Bwd Avg Bytes/Bulk','0',False
+CICIDS2017,cicids2017/Friday-WorkingHours-Morning.pcap_ISCX.csv,61,' Bwd Avg Packets/Bulk','0',False
+CICIDS2017,cicids2017/Friday-WorkingHours-Morning.pcap_ISCX.csv,62,'Bwd Avg Bulk Rate','0',False
+CICIDS2017,cicids2017/Monday-WorkingHours.pcap_ISCX.csv,32,' Bwd PSH Flags','0',False
+CICIDS2017,cicids2017/Monday-WorkingHours.pcap_ISCX.csv,33,' Fwd URG Flags','0',False
+CICIDS2017,cicids2017/Monday-WorkingHours.pcap_ISCX.csv,34,' Bwd URG Flags','0',False
+CICIDS2017,cicids2017/Monday-WorkingHours.pcap_ISCX.csv,50,' CWE Flag Count','0',False
+CICIDS2017,cicids2017/Monday-WorkingHours.pcap_ISCX.csv,57,'Fwd Avg Bytes/Bulk','0',False
+CICIDS2017,cicids2017/Monday-WorkingHours.pcap_ISCX.csv,58,' Fwd Avg Packets/Bulk','0',False
+CICIDS2017,cicids2017/Monday-WorkingHours.pcap_ISCX.csv,59,' Fwd Avg Bulk Rate','0',False
+CICIDS2017,cicids2017/Monday-WorkingHours.pcap_ISCX.csv,60,' Bwd Avg Bytes/Bulk','0',False
+CICIDS2017,cicids2017/Monday-WorkingHours.pcap_ISCX.csv,61,' Bwd Avg Packets/Bulk','0',False
+CICIDS2017,cicids2017/Monday-WorkingHours.pcap_ISCX.csv,62,'Bwd Avg Bulk Rate','0',False
+CICIDS2017,cicids2017/Monday-WorkingHours.pcap_ISCX.csv,79,' Label','BENIGN',False
+CICIDS2017,cicids2017/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,32,' Bwd PSH Flags','0',False
+CICIDS2017,cicids2017/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,34,' Bwd URG Flags','0',False
+CICIDS2017,cicids2017/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,57,'Fwd Avg Bytes/Bulk','0',False
+CICIDS2017,cicids2017/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,58,' Fwd Avg Packets/Bulk','0',False
+CICIDS2017,cicids2017/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,59,' Fwd Avg Bulk Rate','0',False
+CICIDS2017,cicids2017/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,60,' Bwd Avg Bytes/Bulk','0',False
+CICIDS2017,cicids2017/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,61,' Bwd Avg Packets/Bulk','0',False
+CICIDS2017,cicids2017/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,62,'Bwd Avg Bulk Rate','0',False
+CICIDS2017,cicids2017/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,32,' Bwd PSH Flags','0',False
+CICIDS2017,cicids2017/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,33,' Fwd URG Flags','0',False
+CICIDS2017,cicids2017/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,34,' Bwd URG Flags','0',False
+CICIDS2017,cicids2017/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,50,' CWE Flag Count','0',False
+CICIDS2017,cicids2017/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,57,'Fwd Avg Bytes/Bulk','0',False
+CICIDS2017,cicids2017/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,58,' Fwd Avg Packets/Bulk','0',False
+CICIDS2017,cicids2017/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,59,' Fwd Avg Bulk Rate','0',False
+CICIDS2017,cicids2017/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,60,' Bwd Avg Bytes/Bulk','0',False
+CICIDS2017,cicids2017/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,61,' Bwd Avg Packets/Bulk','0',False
+CICIDS2017,cicids2017/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,62,'Bwd Avg Bulk Rate','0',False
+CICIDS2017,cicids2017/Tuesday-WorkingHours.pcap_ISCX.csv,32,' Bwd PSH Flags','0',False
+CICIDS2017,cicids2017/Tuesday-WorkingHours.pcap_ISCX.csv,33,' Fwd URG Flags','0',False
+CICIDS2017,cicids2017/Tuesday-WorkingHours.pcap_ISCX.csv,34,' Bwd URG Flags','0',False
+CICIDS2017,cicids2017/Tuesday-WorkingHours.pcap_ISCX.csv,50,' CWE Flag Count','0',False
+CICIDS2017,cicids2017/Tuesday-WorkingHours.pcap_ISCX.csv,57,'Fwd Avg Bytes/Bulk','0',False
+CICIDS2017,cicids2017/Tuesday-WorkingHours.pcap_ISCX.csv,58,' Fwd Avg Packets/Bulk','0',False
+CICIDS2017,cicids2017/Tuesday-WorkingHours.pcap_ISCX.csv,59,' Fwd Avg Bulk Rate','0',False
+CICIDS2017,cicids2017/Tuesday-WorkingHours.pcap_ISCX.csv,60,' Bwd Avg Bytes/Bulk','0',False
+CICIDS2017,cicids2017/Tuesday-WorkingHours.pcap_ISCX.csv,61,' Bwd Avg Packets/Bulk','0',False
+CICIDS2017,cicids2017/Tuesday-WorkingHours.pcap_ISCX.csv,62,'Bwd Avg Bulk Rate','0',False
+CICIDS2017,cicids2017/Wednesday-workingHours.pcap_ISCX.csv,32,' Bwd PSH Flags','0',False
+CICIDS2017,cicids2017/Wednesday-workingHours.pcap_ISCX.csv,33,' Fwd URG Flags','0',False
+CICIDS2017,cicids2017/Wednesday-workingHours.pcap_ISCX.csv,34,' Bwd URG Flags','0',False
+CICIDS2017,cicids2017/Wednesday-workingHours.pcap_ISCX.csv,50,' CWE Flag Count','0',False
+CICIDS2017,cicids2017/Wednesday-workingHours.pcap_ISCX.csv,57,'Fwd Avg Bytes/Bulk','0',False
+CICIDS2017,cicids2017/Wednesday-workingHours.pcap_ISCX.csv,58,' Fwd Avg Packets/Bulk','0',False
+CICIDS2017,cicids2017/Wednesday-workingHours.pcap_ISCX.csv,59,' Fwd Avg Bulk Rate','0',False
+CICIDS2017,cicids2017/Wednesday-workingHours.pcap_ISCX.csv,60,' Bwd Avg Bytes/Bulk','0',False
+CICIDS2017,cicids2017/Wednesday-workingHours.pcap_ISCX.csv,61,' Bwd Avg Packets/Bulk','0',False
+CICIDS2017,cicids2017/Wednesday-workingHours.pcap_ISCX.csv,62,'Bwd Avg Bulk Rate','0',False
+CICIDS2018,cicids2018/Friday-02-03-2018_TrafficForML_CICFlowMeter.csv,34,'Bwd PSH Flags','0',False
+CICIDS2018,cicids2018/Friday-02-03-2018_TrafficForML_CICFlowMeter.csv,35,'Fwd URG Flags','0',False
+CICIDS2018,cicids2018/Friday-02-03-2018_TrafficForML_CICFlowMeter.csv,36,'Bwd URG Flags','0',False
+CICIDS2018,cicids2018/Friday-02-03-2018_TrafficForML_CICFlowMeter.csv,52,'CWE Flag Count','0',False
+CICIDS2018,cicids2018/Friday-02-03-2018_TrafficForML_CICFlowMeter.csv,58,'Fwd Byts/b Avg','0',False
+CICIDS2018,cicids2018/Friday-02-03-2018_TrafficForML_CICFlowMeter.csv,59,'Fwd Pkts/b Avg','0',False
+CICIDS2018,cicids2018/Friday-02-03-2018_TrafficForML_CICFlowMeter.csv,60,'Fwd Blk Rate Avg','0',False
+CICIDS2018,cicids2018/Friday-02-03-2018_TrafficForML_CICFlowMeter.csv,61,'Bwd Byts/b Avg','0',False
+CICIDS2018,cicids2018/Friday-02-03-2018_TrafficForML_CICFlowMeter.csv,62,'Bwd Pkts/b Avg','0',False
+CICIDS2018,cicids2018/Friday-02-03-2018_TrafficForML_CICFlowMeter.csv,63,'Bwd Blk Rate Avg','0',False
+CICIDS2018,cicids2018/Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,34,'Bwd PSH Flags','0',False
+CICIDS2018,cicids2018/Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,35,'Fwd URG Flags','0',False
+CICIDS2018,cicids2018/Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,36,'Bwd URG Flags','0',False
+CICIDS2018,cicids2018/Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,52,'CWE Flag Count','0',False
+CICIDS2018,cicids2018/Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,58,'Fwd Byts/b Avg','0',False
+CICIDS2018,cicids2018/Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,59,'Fwd Pkts/b Avg','0',False
+CICIDS2018,cicids2018/Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,60,'Fwd Blk Rate Avg','0',False
+CICIDS2018,cicids2018/Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,61,'Bwd Byts/b Avg','0',False
+CICIDS2018,cicids2018/Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,62,'Bwd Pkts/b Avg','0',False
+CICIDS2018,cicids2018/Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,63,'Bwd Blk Rate Avg','0',False
+CICIDS2018,cicids2018/Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv,38,'Bwd PSH Flags','0',False
+CICIDS2018,cicids2018/Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv,39,'Fwd URG Flags','0',False
+CICIDS2018,cicids2018/Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv,40,'Bwd URG Flags','0',False
+CICIDS2018,cicids2018/Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv,56,'CWE Flag Count','0',False
+CICIDS2018,cicids2018/Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv,62,'Fwd Byts/b Avg','0',False
+CICIDS2018,cicids2018/Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv,63,'Fwd Pkts/b Avg','0',False
+CICIDS2018,cicids2018/Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv,64,'Fwd Blk Rate Avg','0',False
+CICIDS2018,cicids2018/Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv,65,'Bwd Byts/b Avg','0',False
+CICIDS2018,cicids2018/Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv,66,'Bwd Pkts/b Avg','0',False
+CICIDS2018,cicids2018/Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv,67,'Bwd Blk Rate Avg','0',False
+CICIDS2018,cicids2018/Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,34,'Bwd PSH Flags','0',False
+CICIDS2018,cicids2018/Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,35,'Fwd URG Flags','0',False
+CICIDS2018,cicids2018/Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,36,'Bwd URG Flags','0',False
+CICIDS2018,cicids2018/Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,52,'CWE Flag Count','0',False
+CICIDS2018,cicids2018/Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,58,'Fwd Byts/b Avg','0',False
+CICIDS2018,cicids2018/Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,59,'Fwd Pkts/b Avg','0',False
+CICIDS2018,cicids2018/Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,60,'Fwd Blk Rate Avg','0',False
+CICIDS2018,cicids2018/Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,61,'Bwd Byts/b Avg','0',False
+CICIDS2018,cicids2018/Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,62,'Bwd Pkts/b Avg','0',False
+CICIDS2018,cicids2018/Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,63,'Bwd Blk Rate Avg','0',False
+CICIDS2018,cicids2018/Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,34,'Bwd PSH Flags','0',False
+CICIDS2018,cicids2018/Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,35,'Fwd URG Flags','0',False
+CICIDS2018,cicids2018/Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,36,'Bwd URG Flags','0',False
+CICIDS2018,cicids2018/Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,52,'CWE Flag Count','0',False
+CICIDS2018,cicids2018/Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,58,'Fwd Byts/b Avg','0',False
+CICIDS2018,cicids2018/Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,59,'Fwd Pkts/b Avg','0',False
+CICIDS2018,cicids2018/Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,60,'Fwd Blk Rate Avg','0',False
+CICIDS2018,cicids2018/Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,61,'Bwd Byts/b Avg','0',False
+CICIDS2018,cicids2018/Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,62,'Bwd Pkts/b Avg','0',False
+CICIDS2018,cicids2018/Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,63,'Bwd Blk Rate Avg','0',False
+CICIDS2018,cicids2018/Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,34,'Bwd PSH Flags','0',False
+CICIDS2018,cicids2018/Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,35,'Fwd URG Flags','0',False
+CICIDS2018,cicids2018/Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,36,'Bwd URG Flags','0',False
+CICIDS2018,cicids2018/Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,52,'CWE Flag Count','0',False
+CICIDS2018,cicids2018/Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,58,'Fwd Byts/b Avg','0',False
+CICIDS2018,cicids2018/Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,59,'Fwd Pkts/b Avg','0',False
+CICIDS2018,cicids2018/Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,60,'Fwd Blk Rate Avg','0',False
+CICIDS2018,cicids2018/Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,61,'Bwd Byts/b Avg','0',False
+CICIDS2018,cicids2018/Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,62,'Bwd Pkts/b Avg','0',False
+CICIDS2018,cicids2018/Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,63,'Bwd Blk Rate Avg','0',False
+CICIDS2018,cicids2018/Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,34,'Bwd PSH Flags','0',False
+CICIDS2018,cicids2018/Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,35,'Fwd URG Flags','0',False
+CICIDS2018,cicids2018/Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,36,'Bwd URG Flags','0',False
+CICIDS2018,cicids2018/Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,52,'CWE Flag Count','0',False
+CICIDS2018,cicids2018/Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,58,'Fwd Byts/b Avg','0',False
+CICIDS2018,cicids2018/Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,59,'Fwd Pkts/b Avg','0',False
+CICIDS2018,cicids2018/Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,60,'Fwd Blk Rate Avg','0',False
+CICIDS2018,cicids2018/Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,61,'Bwd Byts/b Avg','0',False
+CICIDS2018,cicids2018/Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,62,'Bwd Pkts/b Avg','0',False
+CICIDS2018,cicids2018/Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,63,'Bwd Blk Rate Avg','0',False
