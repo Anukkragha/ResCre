@@ -1,0 +1,12 @@
+﻿check,expected,found,status,note
+CICDDoS2019: the scores cover exactly the test rows of the split,yes,yes,PASS,
+CICDDoS2019: binary and attack labels agree with the split,yes,yes,PASS,
+"CICDDoS2019: test set has 6,000 rows: 3,000 DDoS and 3,000 benign","6,000 / 3,000 / 3,000","6000 / 3,000 / 3,000",PASS,
+CICDDoS2019: matched test rows equal the Stage C count (O10),2043,2043,PASS,
+CICDDoS2019: matched and unmatched groups add up to the test rows,6000,6000,PASS,
+CICDDoS2019: no matched test row has a training row with a different label (O10),0,0,PASS,
+"CICDDoS2019: KNN, all test rows reproduce the saved Stage F counts and metrics",yes,yes,PASS,
+"CICDDoS2019: LR, all test rows reproduce the saved Stage F counts and metrics",yes,yes,PASS,
+"CICDDoS2019: DT, all test rows reproduce the saved Stage F counts and metrics",yes,yes,PASS,
+"CICDDoS2019: RF, all test rows reproduce the saved Stage F counts and metrics",yes,yes,PASS,
+"CICDDoS2019: SVM, all test rows reproduce the saved Stage F counts and metrics",yes,yes,PASS,

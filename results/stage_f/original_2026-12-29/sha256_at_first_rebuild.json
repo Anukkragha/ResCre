@@ -1,0 +1,14 @@
+{
+  "original:stage_f_summary.txt": "29b79166f2bbd6ae0000208284c2d45f74599530c160fb474e1ba0c0d8ac9984",
+  "original:validation_checks.csv": "75ae948222172d614445b65d562113e1df894e62bd0f62ac8a9032ce168e0da8",
+  "original:run_info.json": "46e383ee582eb48527b3e98115cf8536fbebeecb32fcc98c8e04f459183295ec",
+  "saved:cicids2017/metrics_seed42.csv": "52f1b1608fbf5fbee07dc09a1fbf640885cca9f8c2e59b72276e395ea21e2321",
+  "saved:cicids2017/models_seed42.csv": "f466c5b8cc5874e4f3cc83586371c6a5a81626e8aec111c95b79be5cd6a9158f",
+  "saved:cicids2017/per_label_recall_seed42.csv": "db78928296e8cf12692d34dd2ebc691cefe4dc7482684cdf05e97e6293e96da0",
+  "saved:cicids2018/metrics_seed42.csv": "abf522d83f1288cbbb9b732f1e01acff432a3e83c705230a7aff2ede4438f68e",
+  "saved:cicids2018/models_seed42.csv": "bd755bcfd8d81c99d30beb7bcc5fee65f32094de54d7230e7adf09eaf7511eeb",
+  "saved:cicids2018/per_label_recall_seed42.csv": "5c7fe96e919b2b89570ce52f8ff2ea6fb2a13f165f0a4f68239434d713ddb4f1",
+  "saved:cicddos2019/metrics_seed42.csv": "a53c2d1396f3c90456370f5d8c4fddac83af442584d101e079e7d7fd53bc83db",
+  "saved:cicddos2019/models_seed42.csv": "c15ca8c928cba13eef18509ab5357f97beadd092394c875aa17b4153e763d455",
+  "saved:cicddos2019/per_label_recall_seed42.csv": "e055327a3b77fa3458ffdff12ccd97f5cd4f4e2692d44c261a13fd2a8c0bc8f7"
+}

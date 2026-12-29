@@ -1,0 +1,51 @@
+﻿STAGE F EXTRA: MATCHED AND UNMATCHED TEST ROWS, CICDDoS2019. Status: PASS
+============================================================
+
+Approved 2026-12-29. Descriptive and post hoc. It does not change the main Stage F results, any cut-off, or any model choice.
+Matched = the test row's model inputs equal a training row (Stage C, decision 19, O10). Unmatched = every other test row.
+Cut-off rules as in Stage F: probability above 0.5 for KNN, LR, DT and RF; decision score above 0.0 for SVM.
+scikit-learn 1.8.0. config.yaml SHA-256: ee966bd2bac2f72f15328a073789e26b7f69d4551ee2fcfa0e6899d75fafb36b
+
+1. Rows in each group
+   all: 6,000 (DDoS 3,000, benign 3,000)
+   matched: 2,043 (DDoS 1,778, benign 265)
+   unmatched: 3,957 (DDoS 1,222, benign 2,735)
+
+2. Results per group and model
+   all:
+      KNN (probability above 0.5): PR-AUC 0.9946, attack recall 0.9927, attack precision 0.9900, attack F1 0.9913, macro F1 0.9913, MCC 0.9827, accuracy 0.9913, benign recall 0.9900. Confusion: TN 2,970, FP 30, FN 22, TP 2,978.
+      LR (probability above 0.5): PR-AUC 0.9953, attack recall 0.9650, attack precision 0.9887, attack F1 0.9767, macro F1 0.9770, MCC 0.9543, accuracy 0.9770, benign recall 0.9890. Confusion: TN 2,967, FP 33, FN 105, TP 2,895.
+      DT (probability above 0.5): PR-AUC 0.9897, attack recall 0.9947, attack precision 0.9924, attack F1 0.9935, macro F1 0.9935, MCC 0.9870, accuracy 0.9935, benign recall 0.9923. Confusion: TN 2,977, FP 23, FN 16, TP 2,984.
+      RF (probability above 0.5): PR-AUC 0.9996, attack recall 0.9943, attack precision 0.9960, attack F1 0.9952, macro F1 0.9952, MCC 0.9903, accuracy 0.9952, benign recall 0.9960. Confusion: TN 2,988, FP 12, FN 17, TP 2,983.
+      SVM (decision score above 0.0): PR-AUC 0.9971, attack recall 0.9670, attack precision 0.9962, attack F1 0.9814, macro F1 0.9817, MCC 0.9637, accuracy 0.9817, benign recall 0.9963. Confusion: TN 2,989, FP 11, FN 99, TP 2,901.
+   matched:
+      KNN (probability above 0.5): PR-AUC 1.0000, attack recall 0.9989, attack precision 1.0000, attack F1 0.9994, macro F1 0.9978, MCC 0.9957, accuracy 0.9990, benign recall 1.0000. Confusion: TN 265, FP 0, FN 2, TP 1,776.
+      LR (probability above 0.5): PR-AUC 0.9999, attack recall 0.9938, attack precision 0.9983, attack F1 0.9961, macro F1 0.9850, MCC 0.9702, accuracy 0.9931, benign recall 0.9887. Confusion: TN 262, FP 3, FN 11, TP 1,767.
+      DT (probability above 0.5): PR-AUC 1.0000, attack recall 1.0000, attack precision 1.0000, attack F1 1.0000, macro F1 1.0000, MCC 1.0000, accuracy 1.0000, benign recall 1.0000. Confusion: TN 265, FP 0, FN 0, TP 1,778.
+      RF (probability above 0.5): PR-AUC 1.0000, attack recall 1.0000, attack precision 1.0000, attack F1 1.0000, macro F1 1.0000, MCC 1.0000, accuracy 1.0000, benign recall 1.0000. Confusion: TN 265, FP 0, FN 0, TP 1,778.
+      SVM (decision score above 0.0): PR-AUC 0.9999, attack recall 0.9944, attack precision 1.0000, attack F1 0.9972, macro F1 0.9893, MCC 0.9789, accuracy 0.9951, benign recall 1.0000. Confusion: TN 265, FP 0, FN 10, TP 1,768.
+   unmatched:
+      KNN (probability above 0.5): PR-AUC 0.9859, attack recall 0.9836, attack precision 0.9756, attack F1 0.9796, macro F1 0.9852, MCC 0.9705, accuracy 0.9874, benign recall 0.9890. Confusion: TN 2,705, FP 30, FN 20, TP 1,202.
+      LR (probability above 0.5): PR-AUC 0.9817, attack recall 0.9231, attack precision 0.9741, attack F1 0.9479, macro F1 0.9627, MCC 0.9262, accuracy 0.9687, benign recall 0.9890. Confusion: TN 2,705, FP 30, FN 94, TP 1,128.
+      DT (probability above 0.5): PR-AUC 0.9725, attack recall 0.9869, attack precision 0.9813, attack F1 0.9841, macro F1 0.9885, MCC 0.9770, accuracy 0.9901, benign recall 0.9916. Confusion: TN 2,712, FP 23, FN 16, TP 1,206.
+      RF (probability above 0.5): PR-AUC 0.9984, attack recall 0.9861, attack precision 0.9901, attack F1 0.9881, macro F1 0.9914, MCC 0.9828, accuracy 0.9927, benign recall 0.9956. Confusion: TN 2,723, FP 12, FN 17, TP 1,205.
+      SVM (decision score above 0.0): PR-AUC 0.9874, attack recall 0.9272, attack precision 0.9904, attack F1 0.9577, macro F1 0.9699, MCC 0.9408, accuracy 0.9747, benign recall 0.9960. Confusion: TN 2,724, FP 11, FN 89, TP 1,133.
+
+3. Validation checks
+   [PASS] CICDDoS2019: the scores cover exactly the test rows of the split | expected yes, found yes
+   [PASS] CICDDoS2019: binary and attack labels agree with the split | expected yes, found yes
+   [PASS] CICDDoS2019: test set has 6,000 rows: 3,000 DDoS and 3,000 benign | expected 6,000 / 3,000 / 3,000, found 6000 / 3,000 / 3,000
+   [PASS] CICDDoS2019: matched test rows equal the Stage C count (O10) | expected 2043, found 2043
+   [PASS] CICDDoS2019: matched and unmatched groups add up to the test rows | expected 6000, found 6000
+   [PASS] CICDDoS2019: no matched test row has a training row with a different label (O10) | expected 0, found 0
+   [PASS] CICDDoS2019: KNN, all test rows reproduce the saved Stage F counts and metrics | expected yes, found yes
+   [PASS] CICDDoS2019: LR, all test rows reproduce the saved Stage F counts and metrics | expected yes, found yes
+   [PASS] CICDDoS2019: DT, all test rows reproduce the saved Stage F counts and metrics | expected yes, found yes
+   [PASS] CICDDoS2019: RF, all test rows reproduce the saved Stage F counts and metrics | expected yes, found yes
+   [PASS] CICDDoS2019: SVM, all test rows reproduce the saved Stage F counts and metrics | expected yes, found yes
+
+4. What this analysis is not
+   - Not a main result. The main Stage F results are in metrics_seed42.csv and are unchanged.
+   - No training, refitting or tuning. No cut-off was changed or searched.
+   - Small groups give unstable metrics. Compare the groups descriptively. No significance test is run.
+   - The other two datasets are not included. The approval covers CICDDoS2019 only.

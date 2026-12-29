@@ -1,0 +1,16 @@
+{
+  "script_version": "1",
+  "status": "PASS",
+  "dataset": "CICDDoS2019",
+  "python": "3.14.2",
+  "pandas": "3.0.2",
+  "numpy": "2.4.4",
+  "sklearn": "1.8.0",
+  "probability_cutoff": 0.5,
+  "svm_cutoff": 0.0,
+  "config_sha256": "ee966bd2bac2f72f15328a073789e26b7f69d4551ee2fcfa0e6899d75fafb36b",
+  "score_sha256": "2204ed39a90330ed2744f4bee36bbb66911ec2faabf858358598fdf9dd5b0ecf",
+  "test_mode": false,
+  "seconds": 1.5,
+  "table_written": true
+}

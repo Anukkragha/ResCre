@@ -1,0 +1,19 @@
+{
+  "script_version": "1",
+  "status": "PASS",
+  "python": "3.14.2",
+  "pandas": "3.0.2",
+  "numpy": "2.4.4",
+  "sklearn": "1.8.0",
+  "probability_cutoff": 0.5,
+  "svm_cutoff": 0.0,
+  "config_sha256": "ee966bd2bac2f72f15328a073789e26b7f69d4551ee2fcfa0e6899d75fafb36b",
+  "score_sha256": {
+    "CICIDS2017": "0b662ce35c2f78227fe4b9b27d11c803a5a88628edf98cfee1b223ad5ca6e667",
+    "CICIDS2018": "fb728252c12773362507316692c210ffc885401fee9a583affea845b1ddce858",
+    "CICDDoS2019": "2204ed39a90330ed2744f4bee36bbb66911ec2faabf858358598fdf9dd5b0ecf"
+  },
+  "test_mode": false,
+  "seconds": 1.2,
+  "outputs_written": true
+}

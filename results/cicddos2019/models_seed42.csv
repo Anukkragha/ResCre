@@ -1,0 +1,6 @@
+﻿dataset,model,score_type,training_rows,synthetic_training_rows,test_rows,test_rows_used_in_fit,fit_seconds,predict_seconds,warnings_count,warnings_text,settings,sklearn,numpy,pandas,python
+CICDDoS2019,KNN,probability,14000,0,6000,0,0.001,0.081,0,,"{""n_neighbors"": 5}",1.8.0,2.4.4,3.0.2,3.14.2
+CICDDoS2019,LR,probability,14000,0,6000,0,0.051,0.001,0,,"{""solver"": ""lbfgs""}",1.8.0,2.4.4,3.0.2,3.14.2
+CICDDoS2019,DT,probability,14000,0,6000,0,0.149,0.001,0,,"{""random_state"": 42}",1.8.0,2.4.4,3.0.2,3.14.2
+CICDDoS2019,RF,probability,14000,0,6000,0,1.797,0.025,0,,"{""n_estimators"": 100, ""random_state"": 42}",1.8.0,2.4.4,3.0.2,3.14.2
+CICDDoS2019,SVM,decision_score,14000,0,6000,0,0.568,0.333,0,,"{""C"": 1.0, ""kernel"": ""rbf""}",1.8.0,2.4.4,3.0.2,3.14.2

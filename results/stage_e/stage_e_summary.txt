@@ -1,0 +1,98 @@
+﻿STAGE E REPORT (Gate 4 input). Status: REVIEW
+============================================================
+
+Trained on the training rows only. Scores only for the test rows. No metrics are computed here (Stage F).
+Settings (decisions 10 and 11): KNN 5 neighbours; logistic regression lbfgs; decision tree and random forest seed 42 (forest 100 trees); SVM RBF, C = 1, no training cap.
+scikit-learn 1.8.0, seed 42
+config.yaml SHA-256: ee966bd2bac2f72f15328a073789e26b7f69d4551ee2fcfa0e6899d75fafb36b
+
+1. Per dataset and model (fit seconds, predict seconds, warnings)
+   CICIDS2017: training rows 14,000 (synthetic 0), test rows 6,000
+      KNN (probability): fit 0.004 s, predict 2.866 s, warnings 0
+      LR (probability): fit 0.034 s, predict 0.001 s, warnings 0
+      DT (probability): fit 0.212 s, predict 0.001 s, warnings 0
+      RF (probability): fit 2.153 s, predict 0.099 s, warnings 0
+      SVM (decision_score): fit 0.411 s, predict 0.462 s, warnings 0
+   CICIDS2018: training rows 14,000 (synthetic 0), test rows 6,000
+      KNN (probability): fit 0.002 s, predict 0.08 s, warnings 0
+      LR (probability): fit 0.1 s, predict 0.001 s, warnings 1
+      DT (probability): fit 0.152 s, predict 0.001 s, warnings 0
+      RF (probability): fit 2.0 s, predict 0.019 s, warnings 0
+      SVM (decision_score): fit 0.296 s, predict 0.262 s, warnings 0
+   CICDDoS2019: training rows 14,000 (synthetic 0), test rows 6,000
+      KNN (probability): fit 0.001 s, predict 0.081 s, warnings 0
+      LR (probability): fit 0.051 s, predict 0.001 s, warnings 0
+      DT (probability): fit 0.149 s, predict 0.001 s, warnings 0
+      RF (probability): fit 1.797 s, predict 0.025 s, warnings 0
+      SVM (decision_score): fit 0.568 s, predict 0.333 s, warnings 0
+
+2. Validation checks
+   [PASS] CICIDS2017: training and test files have the same PC input columns | expected yes, found yes
+   [PASS] CICIDS2017: PC input columns = 25 | expected 25, found 25
+   [PASS] CICIDS2017: training rows 7,000 per class, test rows 3,000 per class | expected 7,000 / 7,000 and 3,000 / 3,000, found 7,000 / 7,000 and 3,000 / 3,000
+   [PASS] CICIDS2017: no sample_id is both a training row and a test row | expected 0, found 0
+   [PASS] CICIDS2017: model inputs are finite | expected yes, found yes
+   [PASS] CICIDS2017: no test row was used by any fit | expected 0, found 0
+   [PASS] CICIDS2017: KNN gives one finite score per test row | expected 6000, found 6000
+   [PASS] CICIDS2017: KNN probabilities are between 0 and 1 | expected yes, found yes
+   [PASS] CICIDS2017: KNN raised no warnings | expected 0, found 0
+   [PASS] CICIDS2017: LR gives one finite score per test row | expected 6000, found 6000
+   [PASS] CICIDS2017: LR probabilities are between 0 and 1 | expected yes, found yes
+   [PASS] CICIDS2017: LR raised no warnings | expected 0, found 0
+   [PASS] CICIDS2017: DT gives one finite score per test row | expected 6000, found 6000
+   [PASS] CICIDS2017: DT probabilities are between 0 and 1 | expected yes, found yes
+   [PASS] CICIDS2017: DT raised no warnings | expected 0, found 0
+   [PASS] CICIDS2017: RF gives one finite score per test row | expected 6000, found 6000
+   [PASS] CICIDS2017: RF probabilities are between 0 and 1 | expected yes, found yes
+   [PASS] CICIDS2017: RF raised no warnings | expected 0, found 0
+   [PASS] CICIDS2017: SVM gives one finite score per test row | expected 6000, found 6000
+   [PASS] CICIDS2017: SVM raised no warnings | expected 0, found 0
+   [PASS] CICIDS2018: training and test files have the same PC input columns | expected yes, found yes
+   [PASS] CICIDS2018: PC input columns = 25 | expected 25, found 25
+   [PASS] CICIDS2018: training rows 7,000 per class, test rows 3,000 per class | expected 7,000 / 7,000 and 3,000 / 3,000, found 7,000 / 7,000 and 3,000 / 3,000
+   [PASS] CICIDS2018: no sample_id is both a training row and a test row | expected 0, found 0
+   [PASS] CICIDS2018: model inputs are finite | expected yes, found yes
+   [PASS] CICIDS2018: no test row was used by any fit | expected 0, found 0
+   [PASS] CICIDS2018: KNN gives one finite score per test row | expected 6000, found 6000
+   [PASS] CICIDS2018: KNN probabilities are between 0 and 1 | expected yes, found yes
+   [PASS] CICIDS2018: KNN raised no warnings | expected 0, found 0
+   [PASS] CICIDS2018: LR gives one finite score per test row | expected 6000, found 6000
+   [PASS] CICIDS2018: LR probabilities are between 0 and 1 | expected yes, found yes
+   [REVIEW] CICIDS2018: LR raised warnings | expected 0, found 1  (ConvergenceWarning: lbfgs failed to converge after 100 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=100).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/pre)
+   [PASS] CICIDS2018: DT gives one finite score per test row | expected 6000, found 6000
+   [PASS] CICIDS2018: DT probabilities are between 0 and 1 | expected yes, found yes
+   [PASS] CICIDS2018: DT raised no warnings | expected 0, found 0
+   [PASS] CICIDS2018: RF gives one finite score per test row | expected 6000, found 6000
+   [PASS] CICIDS2018: RF probabilities are between 0 and 1 | expected yes, found yes
+   [PASS] CICIDS2018: RF raised no warnings | expected 0, found 0
+   [PASS] CICIDS2018: SVM gives one finite score per test row | expected 6000, found 6000
+   [PASS] CICIDS2018: SVM raised no warnings | expected 0, found 0
+   [PASS] CICDDoS2019: training and test files have the same PC input columns | expected yes, found yes
+   [PASS] CICDDoS2019: PC input columns = 25 | expected 25, found 25
+   [PASS] CICDDoS2019: training rows 7,000 per class, test rows 3,000 per class | expected 7,000 / 7,000 and 3,000 / 3,000, found 7,000 / 7,000 and 3,000 / 3,000
+   [PASS] CICDDoS2019: no sample_id is both a training row and a test row | expected 0, found 0
+   [PASS] CICDDoS2019: model inputs are finite | expected yes, found yes
+   [PASS] CICDDoS2019: no test row was used by any fit | expected 0, found 0
+   [PASS] CICDDoS2019: KNN gives one finite score per test row | expected 6000, found 6000
+   [PASS] CICDDoS2019: KNN probabilities are between 0 and 1 | expected yes, found yes
+   [PASS] CICDDoS2019: KNN raised no warnings | expected 0, found 0
+   [PASS] CICDDoS2019: LR gives one finite score per test row | expected 6000, found 6000
+   [PASS] CICDDoS2019: LR probabilities are between 0 and 1 | expected yes, found yes
+   [PASS] CICDDoS2019: LR raised no warnings | expected 0, found 0
+   [PASS] CICDDoS2019: DT gives one finite score per test row | expected 6000, found 6000
+   [PASS] CICDDoS2019: DT probabilities are between 0 and 1 | expected yes, found yes
+   [PASS] CICDDoS2019: DT raised no warnings | expected 0, found 0
+   [PASS] CICDDoS2019: RF gives one finite score per test row | expected 6000, found 6000
+   [PASS] CICDDoS2019: RF probabilities are between 0 and 1 | expected yes, found yes
+   [PASS] CICDDoS2019: RF raised no warnings | expected 0, found 0
+   [PASS] CICDDoS2019: SVM gives one finite score per test row | expected 6000, found 6000
+   [PASS] CICDDoS2019: SVM raised no warnings | expected 0, found 0
+
+3. Not done in Stage E (by design)
+   - No evaluation metrics (accuracy, F1, recall, PR-AUC): Stage F.
+   - No tuning and no model selection: every setting is fixed in config.yaml.

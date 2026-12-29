@@ -1,0 +1,134 @@
+﻿STAGE F REPORT (Gate 5 input). Status: PASS
+============================================================
+
+Test rows only. Cut-off rules (approved 2026-12-29): probability above 0.5 for KNN, LR, DT and RF; decision score above 0 for SVM. PR-AUC is computed from the raw scores (average precision).
+scikit-learn 1.8.0. Stage F is run once per dataset.
+config.yaml SHA-256: ee966bd2bac2f72f15328a073789e26b7f69d4551ee2fcfa0e6899d75fafb36b
+
+1. Model warnings carried into these results (O12)
+   CICIDS2018 LR: 1 warning(s) from Stage E, reported as is (Gate 4 decision A, O12): ConvergenceWarning: lbfgs failed to converge after 100 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=100).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/pre
+
+2. Results on the test rows (per dataset and model)
+   CICIDS2017: test rows 6,000 (DDoS 3,000, benign 3,000)
+      KNN (probability above 0.5): PR-AUC 0.9988, attack recall 0.9977, attack precision 0.9973, attack F1 0.9975, macro F1 0.9975, MCC 0.9950, accuracy 0.9975, benign recall 0.9973. Confusion: TN 2,992, FP 8, FN 7, TP 2,993.
+      LR (probability above 0.5): PR-AUC 0.9973, attack recall 0.9990, attack precision 0.9743, attack F1 0.9865, macro F1 0.9863, MCC 0.9730, accuracy 0.9863, benign recall 0.9737. Confusion: TN 2,921, FP 79, FN 3, TP 2,997.
+      DT (probability above 0.5): PR-AUC 0.9968, attack recall 0.9977, attack precision 0.9980, attack F1 0.9978, macro F1 0.9978, MCC 0.9957, accuracy 0.9978, benign recall 0.9980. Confusion: TN 2,994, FP 6, FN 7, TP 2,993.
+      RF (probability above 0.5): PR-AUC 0.9999, attack recall 0.9983, attack precision 0.9993, attack F1 0.9988, macro F1 0.9988, MCC 0.9977, accuracy 0.9988, benign recall 0.9993. Confusion: TN 2,998, FP 2, FN 5, TP 2,995.
+      SVM (decision score above 0.0): PR-AUC 0.9994, attack recall 0.9993, attack precision 0.9621, attack F1 0.9804, macro F1 0.9800, MCC 0.9607, accuracy 0.9800, benign recall 0.9607. Confusion: TN 2,882, FP 118, FN 2, TP 2,998.
+   CICIDS2018: test rows 6,000 (DDoS 3,000, benign 3,000)
+      KNN (probability above 0.5): PR-AUC 0.9997, attack recall 0.9993, attack precision 0.9983, attack F1 0.9988, macro F1 0.9988, MCC 0.9977, accuracy 0.9988, benign recall 0.9983. Confusion: TN 2,995, FP 5, FN 2, TP 2,998.
+      LR (probability above 0.5): PR-AUC 0.9886, attack recall 0.9943, attack precision 0.9281, attack F1 0.9601, macro F1 0.9586, MCC 0.9197, accuracy 0.9587, benign recall 0.9230. Confusion: TN 2,769, FP 231, FN 17, TP 2,983. Stage E warning carried into this result, see O12 and section 1.
+      DT (probability above 0.5): PR-AUC 0.9987, attack recall 0.9987, attack precision 0.9993, attack F1 0.9990, macro F1 0.9990, MCC 0.9980, accuracy 0.9990, benign recall 0.9993. Confusion: TN 2,998, FP 2, FN 4, TP 2,996.
+      RF (probability above 0.5): PR-AUC 0.9998, attack recall 0.9990, attack precision 1.0000, attack F1 0.9995, macro F1 0.9995, MCC 0.9990, accuracy 0.9995, benign recall 1.0000. Confusion: TN 3,000, FP 0, FN 3, TP 2,997.
+      SVM (decision score above 0.0): PR-AUC 0.9852, attack recall 0.9813, attack precision 0.9869, attack F1 0.9841, macro F1 0.9842, MCC 0.9683, accuracy 0.9842, benign recall 0.9870. Confusion: TN 2,961, FP 39, FN 56, TP 2,944.
+   CICDDoS2019: test rows 6,000 (DDoS 3,000, benign 3,000)
+      KNN (probability above 0.5): PR-AUC 0.9946, attack recall 0.9927, attack precision 0.9900, attack F1 0.9913, macro F1 0.9913, MCC 0.9827, accuracy 0.9913, benign recall 0.9900. Confusion: TN 2,970, FP 30, FN 22, TP 2,978.
+      LR (probability above 0.5): PR-AUC 0.9953, attack recall 0.9650, attack precision 0.9887, attack F1 0.9767, macro F1 0.9770, MCC 0.9543, accuracy 0.9770, benign recall 0.9890. Confusion: TN 2,967, FP 33, FN 105, TP 2,895.
+      DT (probability above 0.5): PR-AUC 0.9897, attack recall 0.9947, attack precision 0.9924, attack F1 0.9935, macro F1 0.9935, MCC 0.9870, accuracy 0.9935, benign recall 0.9923. Confusion: TN 2,977, FP 23, FN 16, TP 2,984.
+      RF (probability above 0.5): PR-AUC 0.9996, attack recall 0.9943, attack precision 0.9960, attack F1 0.9952, macro F1 0.9952, MCC 0.9903, accuracy 0.9952, benign recall 0.9960. Confusion: TN 2,988, FP 12, FN 17, TP 2,983.
+      SVM (decision score above 0.0): PR-AUC 0.9971, attack recall 0.9670, attack precision 0.9962, attack F1 0.9814, macro F1 0.9817, MCC 0.9637, accuracy 0.9817, benign recall 0.9963. Confusion: TN 2,989, FP 11, FN 99, TP 2,901.
+   Per-label attack recall: results\<dataset>\per_label_recall_seed42.csv
+
+3. Validation checks
+   [PASS] CICIDS2017: the scores cover exactly the test rows of the split | expected yes, found yes
+   [PASS] CICIDS2017: binary and attack labels agree with the split | expected yes, found yes
+   [PASS] CICIDS2017: test set has 3,000 DDoS and 3,000 benign rows | expected 3,000 / 3,000, found 3,000 / 3,000
+   [PASS] CICIDS2017: one score column per model | expected yes, found yes
+   [PASS] CICIDS2017: KNN scores are finite | expected yes, found yes
+   [PASS] CICIDS2017: KNN probabilities are between 0 and 1 | expected yes, found yes
+   [PASS] CICIDS2017: KNN confusion counts add up to the test rows | expected 6000, found 6000
+   [PASS] CICIDS2017: KNN metrics are defined | expected yes, found yes
+   [PASS] CICIDS2017: KNN per-label DDoS test rows add up to 3,000 | expected 3000, found 3000
+   [PASS] CICIDS2017: LR scores are finite | expected yes, found yes
+   [PASS] CICIDS2017: LR probabilities are between 0 and 1 | expected yes, found yes
+   [PASS] CICIDS2017: LR confusion counts add up to the test rows | expected 6000, found 6000
+   [PASS] CICIDS2017: LR metrics are defined | expected yes, found yes
+   [PASS] CICIDS2017: LR per-label DDoS test rows add up to 3,000 | expected 3000, found 3000
+   [PASS] CICIDS2017: DT scores are finite | expected yes, found yes
+   [PASS] CICIDS2017: DT probabilities are between 0 and 1 | expected yes, found yes
+   [PASS] CICIDS2017: DT confusion counts add up to the test rows | expected 6000, found 6000
+   [PASS] CICIDS2017: DT metrics are defined | expected yes, found yes
+   [PASS] CICIDS2017: DT per-label DDoS test rows add up to 3,000 | expected 3000, found 3000
+   [PASS] CICIDS2017: RF scores are finite | expected yes, found yes
+   [PASS] CICIDS2017: RF probabilities are between 0 and 1 | expected yes, found yes
+   [PASS] CICIDS2017: RF confusion counts add up to the test rows | expected 6000, found 6000
+   [PASS] CICIDS2017: RF metrics are defined | expected yes, found yes
+   [PASS] CICIDS2017: RF per-label DDoS test rows add up to 3,000 | expected 3000, found 3000
+   [PASS] CICIDS2017: SVM scores are finite | expected yes, found yes
+   [PASS] CICIDS2017: SVM confusion counts add up to the test rows | expected 6000, found 6000
+   [PASS] CICIDS2017: SVM metrics are defined | expected yes, found yes
+   [PASS] CICIDS2017: SVM per-label DDoS test rows add up to 3,000 | expected 3000, found 3000
+   [PASS] CICIDS2017: share of DDoS rows in the test set = 0.5 (PR-AUC baseline) | expected 0.5, found 0.5
+   [PASS] CICIDS2018: the scores cover exactly the test rows of the split | expected yes, found yes
+   [PASS] CICIDS2018: binary and attack labels agree with the split | expected yes, found yes
+   [PASS] CICIDS2018: test set has 3,000 DDoS and 3,000 benign rows | expected 3,000 / 3,000, found 3,000 / 3,000
+   [PASS] CICIDS2018: one score column per model | expected yes, found yes
+   [PASS] CICIDS2018: KNN scores are finite | expected yes, found yes
+   [PASS] CICIDS2018: KNN probabilities are between 0 and 1 | expected yes, found yes
+   [PASS] CICIDS2018: KNN confusion counts add up to the test rows | expected 6000, found 6000
+   [PASS] CICIDS2018: KNN metrics are defined | expected yes, found yes
+   [PASS] CICIDS2018: KNN per-label DDoS test rows add up to 3,000 | expected 3000, found 3000
+   [PASS] CICIDS2018: LR scores are finite | expected yes, found yes
+   [PASS] CICIDS2018: LR probabilities are between 0 and 1 | expected yes, found yes
+   [PASS] CICIDS2018: LR confusion counts add up to the test rows | expected 6000, found 6000
+   [PASS] CICIDS2018: LR metrics are defined | expected yes, found yes
+   [PASS] CICIDS2018: LR carries a Stage E warning into these results | expected 0, found 1  (reported as is (Gate 4 decision A, O12): ConvergenceWarning: lbfgs failed to converge after 100 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=100).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/pre)
+   [PASS] CICIDS2018: LR per-label DDoS test rows add up to 3,000 | expected 3000, found 3000
+   [PASS] CICIDS2018: DT scores are finite | expected yes, found yes
+   [PASS] CICIDS2018: DT probabilities are between 0 and 1 | expected yes, found yes
+   [PASS] CICIDS2018: DT confusion counts add up to the test rows | expected 6000, found 6000
+   [PASS] CICIDS2018: DT metrics are defined | expected yes, found yes
+   [PASS] CICIDS2018: DT per-label DDoS test rows add up to 3,000 | expected 3000, found 3000
+   [PASS] CICIDS2018: RF scores are finite | expected yes, found yes
+   [PASS] CICIDS2018: RF probabilities are between 0 and 1 | expected yes, found yes
+   [PASS] CICIDS2018: RF confusion counts add up to the test rows | expected 6000, found 6000
+   [PASS] CICIDS2018: RF metrics are defined | expected yes, found yes
+   [PASS] CICIDS2018: RF per-label DDoS test rows add up to 3,000 | expected 3000, found 3000
+   [PASS] CICIDS2018: SVM scores are finite | expected yes, found yes
+   [PASS] CICIDS2018: SVM confusion counts add up to the test rows | expected 6000, found 6000
+   [PASS] CICIDS2018: SVM metrics are defined | expected yes, found yes
+   [PASS] CICIDS2018: SVM per-label DDoS test rows add up to 3,000 | expected 3000, found 3000
+   [PASS] CICIDS2018: share of DDoS rows in the test set = 0.5 (PR-AUC baseline) | expected 0.5, found 0.5
+   [PASS] CICDDoS2019: the scores cover exactly the test rows of the split | expected yes, found yes
+   [PASS] CICDDoS2019: binary and attack labels agree with the split | expected yes, found yes
+   [PASS] CICDDoS2019: test set has 3,000 DDoS and 3,000 benign rows | expected 3,000 / 3,000, found 3,000 / 3,000
+   [PASS] CICDDoS2019: one score column per model | expected yes, found yes
+   [PASS] CICDDoS2019: KNN scores are finite | expected yes, found yes
+   [PASS] CICDDoS2019: KNN probabilities are between 0 and 1 | expected yes, found yes
+   [PASS] CICDDoS2019: KNN confusion counts add up to the test rows | expected 6000, found 6000
+   [PASS] CICDDoS2019: KNN metrics are defined | expected yes, found yes
+   [PASS] CICDDoS2019: KNN per-label DDoS test rows add up to 3,000 | expected 3000, found 3000
+   [PASS] CICDDoS2019: LR scores are finite | expected yes, found yes
+   [PASS] CICDDoS2019: LR probabilities are between 0 and 1 | expected yes, found yes
+   [PASS] CICDDoS2019: LR confusion counts add up to the test rows | expected 6000, found 6000
+   [PASS] CICDDoS2019: LR metrics are defined | expected yes, found yes
+   [PASS] CICDDoS2019: LR per-label DDoS test rows add up to 3,000 | expected 3000, found 3000
+   [PASS] CICDDoS2019: DT scores are finite | expected yes, found yes
+   [PASS] CICDDoS2019: DT probabilities are between 0 and 1 | expected yes, found yes
+   [PASS] CICDDoS2019: DT confusion counts add up to the test rows | expected 6000, found 6000
+   [PASS] CICDDoS2019: DT metrics are defined | expected yes, found yes
+   [PASS] CICDDoS2019: DT per-label DDoS test rows add up to 3,000 | expected 3000, found 3000
+   [PASS] CICDDoS2019: RF scores are finite | expected yes, found yes
+   [PASS] CICDDoS2019: RF probabilities are between 0 and 1 | expected yes, found yes
+   [PASS] CICDDoS2019: RF confusion counts add up to the test rows | expected 6000, found 6000
+   [PASS] CICDDoS2019: RF metrics are defined | expected yes, found yes
+   [PASS] CICDDoS2019: RF per-label DDoS test rows add up to 3,000 | expected 3000, found 3000
+   [PASS] CICDDoS2019: SVM scores are finite | expected yes, found yes
+   [PASS] CICDDoS2019: SVM confusion counts add up to the test rows | expected 6000, found 6000
+   [PASS] CICDDoS2019: SVM metrics are defined | expected yes, found yes
+   [PASS] CICDDoS2019: SVM per-label DDoS test rows add up to 3,000 | expected 3000, found 3000
+   [PASS] CICDDoS2019: share of DDoS rows in the test set = 0.5 (PR-AUC baseline) | expected 0.5, found 0.5
+
+4. Not done in Stage F (by design)
+   - No training, refitting or tuning. No model was changed after Stage E.
+   - No cut-off other than the approved defaults. No threshold search on the test rows.
